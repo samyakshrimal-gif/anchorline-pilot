@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "at": "2026-12-16T13:50:05+00:00",
+    "kind": "daily",
+    "subject": "Anchorline Capital | Evening briefing, Wednesday, 16 December 2026",
+    "text": "Anchorline Capital | Evening briefing, Wednesday, 16 December 2026\n\nPortfolio: $100,000.00 (+$0.00, +0.00% vs $100,000 start). Cash $100,000.00 (100%).\nCompleted trades: 0 of the committee's minimum 20 (0 winners). Open now: 0. Window: open-ended, runs until the investment head ends it.\n\nNOTHING BOUGHT OR SOLD SINCE THE LAST REPORT - WHY:\n  There was no US trading session since the last report, so the system could not trade.\n  It reads overnight news at the open and trades only if an item clears the bar.\n\nTODAY'S RULES IN FORCE\n  Max 10% per stock (buys at 6%), at least 10% cash, sell within 3 trading days, up to 10 new trades a day, stop-loss 4%.\n\nRUNNING COST\n  2026-12-16: $0.00 actual (LLM 0 calls, 0 tokens, $0.000 at list price)\n\nDashboard: https://anchorline-pilot-eight.vercel.app\nPaper trading only. Not investment advice."
+  }
+]
