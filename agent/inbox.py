@@ -141,6 +141,7 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
         authorised = m["from"] in AUTHORISED_SENDERS
         if not authorised:
             rec["handled"] = "ignored: sender is not authorised to instruct the system"
+            rec["excerpt"] = "(withheld: not from the authorised address)"   # repo is public
         elif not m["auth"]["verified"]:
             rec["handled"] = "quarantined: sender address matched but Gmail could not verify it"
             if not dry:
