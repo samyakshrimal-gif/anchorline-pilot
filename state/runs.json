@@ -445,5 +445,37 @@
     "log": [
       "news source errors: {'sec_8k': 'SEC ticker map unavailable (check User-Agent / rate limit)'}"
     ]
+  },
+  {
+    "at": "2026-12-16T15:40:05+00:00",
+    "et": "2026-12-16 10:40",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 12,
+      "unseen": 12,
+      "window_from": "2026-12-16T15:21:03+00:00"
+    },
+    "news_items": 12,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 99912.22,
+    "ok": true,
+    "llm": {
+      "calls": 9,
+      "failures": 1,
+      "prompt_tokens": 683,
+      "completion_tokens": 186,
+      "errors": [
+        "gemini-flash-latest: daily/minute quota used up",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "batch 1: Gemini failed: gemma-3-27b-it: 404"
+      ]
+    },
+    "log": [
+      "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
+    ]
   }
 ]

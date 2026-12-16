@@ -317,5 +317,137 @@
     "action": "skip",
     "reason": "Analyst price target change.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "DB",
+    "source": "alpaca_news",
+    "headline": "Deutsche Bank Survey Identifies Cyberattacks as Top Market Risk for 2027",
+    "url": "https://themalaysianreserve.com/2026/12/16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says/",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "FIA1S",
+    "source": "alpaca_news",
+    "headline": "Finnair Expands Baltic Network and Increases Frequencies on Key Routes",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_b1b89db3-424c-457f-b6d9-597df4abaa0f",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "ALV",
+    "source": "alpaca_news",
+    "headline": "RBC Capital Markets Raises Allianz Price Target",
+    "url": "https://www.marketscreener.com/news/allianz-price-target-raised-as-rbc-notes-strength-in-diversification-capital-position-ce7850dcd98df420",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "WISA",
+    "source": "alpaca_news",
+    "headline": "WISA Group Plc Revises Financial Reporting Schedule for 2027",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_04c75d5f-09aa-48ab-8d04-8f7c67470900",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "PUUILO",
+    "source": "alpaca_news",
+    "headline": "Puuilo to open a new store in Espoo Kauklahti",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F41_5cf5705d-7dd6-4341-9fd0-2d63ef20f064",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "SPOT",
+    "source": "alpaca_news",
+    "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "SPOT",
+    "source": "alpaca_news",
+    "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422675/0/en/beehiiv-launches-video-podcasts-letting-creators-publish-to-youtube-and-spotify-from-a-single-upload.html",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "VOLV.B",
+    "source": "alpaca_news",
+    "headline": "Volvo Penta Expands Greek Service Network with Meleccon Partnership",
+    "url": "https://www.euro2day.gr/news/enterprises/article/2385050/h-meleccon-entassetai-sto-diktyo-exoysiodothmenon.html",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "SAN",
+    "source": "alpaca_news",
+    "headline": "Santander Climate Fund Co-Leads \u20ac25 Million Series A for QphoX",
+    "url": "https://www.einpresswire.com/article/962835919/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "NYAX",
+    "source": "alpaca_news",
+    "headline": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422490/0/en/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group.html",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "ABBN",
+    "source": "alpaca_news",
+    "headline": "ABB Appoints Usain Bolt as Chief Outrun Officer",
+    "url": "https://www.einpresswire.com/article/962940624/effective-immediately-abb-appoints-usain-bolt-as-chief-outrun-officer",
+    "score": 0.21,
+    "action": "skip",
+    "reason": "Marketing stunt, lacks material financial impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T15:40:32+00:00",
+    "symbol": "NVS",
+    "source": "alpaca_news",
+    "headline": "Citi Analysts Project Growth for Novartis in 2027",
+    "url": "https://www.moomoo.com/news/post/1007764009/novartis-s-long-term-outlook-is-improving-market-talk",
+    "score": 0.275,
+    "action": "skip",
+    "reason": "Analyst commentary, not a primary material corporate event.",
+    "why_not": "analyst: skip"
   }
 ]
