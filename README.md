@@ -3,14 +3,16 @@
 An autonomous system that reads public company news and filings, opens short-term
 positions in US stocks **only** when a specific news event justifies one, and closes
 them within three trading days. It runs in an Alpaca **paper** account ($100,000 of
-pretend money) from 14 to 18 December 2026, with nobody at the controls.
+pretend money) through the test window, **16 to 23 December 2026** (moved from 14–18 Dec;
+set by the repository variables `PILOT_START` / `PILOT_END`), with nobody at the controls.
 
 *A learning exercise. Paper money only. Not investment advice.*
 
 ## How it works
 
 ```
-GitHub Actions (every 15 min in US market hours, hourly otherwise)
+GitHub Actions "loop" run (every ~9 min in US market hours, ~29 min otherwise;
+re-dispatches itself every 5h40m; cron runs act as a watchdog that restarts it)
    │
    ├─ 1. Inbox      Gmail IMAP → verified mail from the authorised address changes the rules
    ├─ 2. Reconcile  Alpaca positions/orders → trades.json (stop or target hits are detected)
@@ -38,6 +40,25 @@ GitHub Actions (every 15 min in US market hours, hourly otherwise)
 | Every trade has a checkable written reason | The reason and news link are stored per trade, shown on the dashboard and sent in the evening email. |
 | The system chooses its sources and how far to trust them | Three sources, each with a prior trust level that is updated after every closed trade, per source and per event type. |
 | Follow emailed changes to the conditions | `agent/inbox.py` (see below). |
+
+## Safety checks on decisions
+
+- Gemini (free tier) reads news in batches of 10 with a hard time limit per batch and
+  four fallback models. If all fail, a conservative rule set decides, and that is shown
+  on every affected trade.
+- Long-only sanity check: a "buy" is overridden if the model expects the price to fall,
+  describes the news as bad, or the headline is negative.
+- Emailed rule changes are parsed by the LLM **and** by a deterministic parser, so a
+  numeric limit (e.g. "keep 30% in cash") is always enforced, not just noted.
+
+## Testing
+
+- `python -m pytest -q`: 18 offline tests with a fake broker, including a full simulated day.
+- `python -m agent.e2e_test` (or push a change to `.github/e2e-trigger`): an end-to-end
+  check against the real services: live news, real LLM decisions, every risk rule on the
+  live account, an order placed and cancelled at the broker, rule-change and phishing
+  emails, learning, and the report email (sent only to the system's own inbox). Results:
+  `state/e2e_report.json`. Last run: 26/26 checks passed.
 
 ## Email handling and safety
 
