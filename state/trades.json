@@ -76,7 +76,9 @@
     },
     "entry_order_id": "2e8d2698-a9db-4fdd-a72a-8ec04d8c1e25",
     "entry_filled_at": "2026-12-16T16:08:40.096548098Z",
-    "cost": 5660.96
+    "cost": 5660.96,
+    "last_price": 433.794,
+    "unrealised_pl": -21.638006
   },
   {
     "id": "T20261216-CLBT",
@@ -112,7 +114,9 @@
     },
     "entry_order_id": "d7223471-0b3b-40b6-a68b-2b0544aaf752",
     "entry_filled_at": "2026-12-16T16:08:41.409960424Z",
-    "cost": 5929.0
+    "cost": 5929.0,
+    "last_price": 11.015,
+    "unrealised_pl": 8.085
   },
   {
     "id": "T20261216-GILD",
@@ -148,7 +152,9 @@
     },
     "entry_order_id": "77b02a7c-4af7-4301-ae58-177268e4d94e",
     "entry_filled_at": "2026-12-16T16:08:43.599006496Z",
-    "cost": 5779.77
+    "cost": 5779.77,
+    "last_price": 155.93,
+    "unrealised_pl": -10.36
   },
   {
     "id": "T20261216-RCL",
@@ -184,6 +190,44 @@
     },
     "entry_order_id": "ebca73bc-03c1-425d-9b34-b4ad3b48ee33",
     "entry_filled_at": "2026-12-16T16:08:46.088085532Z",
-    "cost": 5844.02
+    "cost": 5844.02,
+    "last_price": 307.475,
+    "unrealised_pl": -1.995
+  },
+  {
+    "id": "T20261216-AAPL",
+    "symbol": "AAPL",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-16",
+    "entry_time": "2026-12-16T16:17:53+00:00",
+    "qty": 18,
+    "entry_price": 324.61,
+    "planned_cost": 5842.8,
+    "take_profit": 347.32,
+    "stop_loss": 311.62,
+    "score": 0.6275,
+    "conviction": 0.75,
+    "source_trust": 0.4,
+    "event_type": "contract",
+    "decided_by": "llm",
+    "reason": "Apple signed a major $8.5 billion domestic memory supply agreement with Micron for upcoming 5G modems.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+      "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+      "published": "2026-12-16T16:01:38Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 10.0,
+      "target_position_pct": 6.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "59c64db6-7859-4329-a5fa-22b69d913118",
+    "entry_filled_at": "2026-12-16T16:17:55.368804957Z",
+    "cost": 5842.98
   }
 ]

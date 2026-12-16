@@ -735,5 +735,27 @@
     "action": "skip",
     "reason": "Security incident reports are negative news; long-only strategy avoids bad news.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T16:17:56+00:00",
+    "symbol": "T",
+    "source": "alpaca_news",
+    "headline": "AT&T Challenges SpaceX and Grain Management in FCC Filing Regarding 800-MHz Licenses",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Regulatory filings and disputes create uncertainty rather than immediate upward momentum.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T16:17:56+00:00",
+    "symbol": "SPCX",
+    "source": "alpaca_news",
+    "headline": "SpaceX Rebuts AT&T Allegations in FCC Spectrum License Dispute",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Regulatory dispute response lacks clear catalyst for immediate price gain.",
+    "why_not": "analyst: skip"
   }
 ]
