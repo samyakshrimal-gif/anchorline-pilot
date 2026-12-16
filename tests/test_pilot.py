@@ -259,3 +259,13 @@ def test_internal_workspace_mail_verified(monkeypatch):
     spoof = em.message_from_string("Authentication-Results: mx.google.com; spf=fail; dkim=none; dmarc=fail\n"
                                    "From: squad_1@pg27.mesaschool.co\nSubject: x\n\nbody")
     assert not mailer.auth_verdict(spoof, "pg27.mesaschool.co")["verified"]
+
+
+def test_sanity_check_blocks_buy_on_bad_news():
+    item = {"headline": "Barrick evacuates staff from Reko Diq mine after militant attack", "source": "alpaca_news"}
+    d = {"action": "buy", "conviction": 0.7, "direction": "up",
+         "reason": "Evacuating personnel is a material negative operational disruption."}
+    assert scoring.sanity_check(d, item)["action"] == "skip"
+    assert scoring.sanity_check({**d, "direction": "down", "reason": "x"}, {"headline": "x"})["action"] == "skip"
+    good = {"action": "buy", "direction": "up", "reason": "Raised full-year guidance above consensus."}
+    assert scoring.sanity_check(good, {"headline": "Acme raises guidance"})["action"] == "buy"
