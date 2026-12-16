@@ -120,5 +120,7 @@ def fetch_since(since_date_imap, known_ids):
                 "references": msg.get("References"),
                 "body": _body(msg),
                 "auth": auth_verdict(msg, addr.split("@")[-1]),
+                "bulk": bool(msg.get("List-Unsubscribe") or msg.get("List-Id")
+                             or (msg.get("Precedence") or "").lower() in ("bulk", "list", "junk")),
             })
     return out

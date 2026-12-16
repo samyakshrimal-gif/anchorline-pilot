@@ -131,7 +131,9 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
     if not mailer.configured():
         run_log.append("email not configured; inbox skipped")
         return rules, [], []
-    known = {e["message_id"] for e in emails_log}
+    from . import store
+    skipped = store.load("email_ids_skipped.json") or []
+    known = {e["message_id"] for e in emails_log} | set(skipped)
     try:
         msgs = mailer.fetch_since("14-Dec-2026", known)
     except Exception as e:
@@ -141,11 +143,10 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
     actions, new_records = [], []
     unrelated = 0
     for m in msgs:
-        if m["from"] not in AUTHORISED_SENDERS and not RELATED.search(f"{m['subject']} {m['body'][:2000]}"):
-            unrelated += 1
-            emails_log.append({"message_id": m["message_id"], "received_run": now_utc(),
-                               "from": "(unrelated sender)", "subject": "(unrelated email, not logged)",
-                               "handled": "skipped: unrelated to the pilot", "private": True})
+        if m["from"] not in AUTHORISED_SENDERS and (
+                m.get("bulk") or not RELATED.search(f"{m['subject']} {m['body'][:2000]}")):
+            unrelated += 1          # newsletters and personal mail: counted, never published
+            skipped.append(m["message_id"])
             continue
         rec = {"message_id": m["message_id"], "received_run": now_utc(), "from": m["from"],
                "subject": m["subject"], "date": m["date"], "auth": m["auth"],
@@ -171,7 +172,9 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
         new_records.append(rec)
         emails_log.append(rec)
     if unrelated:
-        run_log.append(f"{unrelated} unrelated emails skipped (not logged)")
+        run_log.append(f"{unrelated} unrelated or bulk emails skipped (not logged)")
+    if not dry:
+        store.save("email_ids_skipped.json", skipped[-5000:])
     return rules, actions, new_records
 
 

@@ -232,18 +232,21 @@ def test_report_quiet_day_explains():
 def test_unrelated_mail_not_logged(monkeypatch):
     monkeypatch.setattr(inbox.mailer, "configured", lambda: True)
     monkeypatch.setattr(inbox.mailer, "fetch_since", lambda d, k: [{
-        "message_id": "<z>", "from": "friend@pg27.mesaschool.co", "from_name": "A",
+        "message_id": "<z>", "from": "classmate@pg27.mesaschool.co", "from_name": "A",
         "subject": "Lunch tomorrow?", "date": "", "references": None,
-        "body": "See you at noon", "auth": {"verified": True}}])
+        "body": "See you at noon", "auth": {"verified": True}},
+        {"message_id": "<n>", "from": "news@newsletter.example", "from_name": "N",
+         "subject": "Top stocks to buy", "date": "", "references": None,
+         "body": "Market report", "auth": {"verified": True}, "bulk": True}])
     log, emails = [], []
     inbox.process(emails, copy.deepcopy(DEFAULT_RULES), [], log, dry=True)
-    assert emails[0]["private"] and "Lunch" not in str(emails)
+    assert emails == [] and "2 unrelated" in log[-1]
 
 
 def test_internal_workspace_mail_verified(monkeypatch):
     import email as em
     from agent import mailer
-    monkeypatch.setattr(mailer, "GMAIL_ADDRESS", "samyak_shrimal@pg27.mesaschool.co")
+    monkeypatch.setattr(mailer, "GMAIL_ADDRESS", "pilot-bot@pg27.mesaschool.co")
     msg = em.message_from_string("From: squad_1@pg27.mesaschool.co\nSubject: x\n\nbody")
     assert mailer.auth_verdict(msg, "pg27.mesaschool.co")["verified"]
     spoof = em.message_from_string("Authentication-Results: mx.google.com; spf=fail; dkim=none; dmarc=fail\n"
