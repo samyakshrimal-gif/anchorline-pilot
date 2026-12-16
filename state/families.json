@@ -1,74 +1,88 @@
 {
-  "note": "Illustrative shares: the brief does not give each family's stake, so these are assumed and sum to 100%. Replace with real stakes.",
+  "note": "Fictional family names and contacts for the demo (the brief gives none). Stakes are assumed and sum to 100%.",
   "families": [
     {
       "id": "F01",
-      "name": "Family 01",
+      "name": "Ramalingam family",
+      "contact": "Vasanthi Ramalingam",
       "share_pct": 12
     },
     {
       "id": "F02",
-      "name": "Family 02",
+      "name": "Palanisamy family",
+      "contact": "Karthikeyan Palanisamy",
       "share_pct": 10
     },
     {
       "id": "F03",
-      "name": "Family 03",
+      "name": "Subramaniam family",
+      "contact": "Lakshmi Subramaniam",
       "share_pct": 9
     },
     {
       "id": "F04",
-      "name": "Family 04",
+      "name": "Natarajan family",
+      "contact": "Arun Natarajan",
       "share_pct": 9
     },
     {
       "id": "F05",
-      "name": "Family 05",
+      "name": "Krishnaswamy family",
+      "contact": "Meenakshi Krishnaswamy",
       "share_pct": 8
     },
     {
       "id": "F06",
-      "name": "Family 06",
+      "name": "Duraisamy family",
+      "contact": "Senthil Duraisamy",
       "share_pct": 8
     },
     {
       "id": "F07",
-      "name": "Family 07",
+      "name": "Venkatesan family",
+      "contact": "Priya Venkatesan",
       "share_pct": 7
     },
     {
       "id": "F08",
-      "name": "Family 08",
+      "name": "Arumugam family",
+      "contact": "Selvaraj Arumugam",
       "share_pct": 7
     },
     {
       "id": "F09",
-      "name": "Family 09",
+      "name": "Chandrasekaran family",
+      "contact": "Divya Chandrasekaran",
       "share_pct": 6
     },
     {
       "id": "F10",
-      "name": "Family 10",
+      "name": "Govindarajan family",
+      "contact": "Raghav Govindarajan",
       "share_pct": 6
     },
     {
       "id": "F11",
-      "name": "Family 11",
+      "name": "Thangavel family",
+      "contact": "Kavitha Thangavel",
       "share_pct": 5
     },
     {
       "id": "F12",
-      "name": "Family 12",
+      "name": "Sivakumar family",
+      "contact": "Prakash Sivakumar",
       "share_pct": 5
     },
     {
       "id": "F13",
-      "name": "Family 13",
+      "name": "Elangovan family",
+      "contact": "Nandhini Elangovan",
       "share_pct": 4
     },
     {
       "id": "F14",
-      "name": "Family 14",
+      "name": "Muthusamy family",
+      "contact": "Gokul Muthusamy",
       "share_pct": 4
     }
   ]

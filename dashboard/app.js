@@ -24,10 +24,10 @@ async function loadAll() {
 function showWindow(D) {
   const p = D.meta && D.meta.pilot;
   if (!p) return;
-  const f = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-  const label = `${f(p.start)}\u2013${f(p.end)} 2026`;
+  const f = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  const label = p.end ? `${f(p.start)} \u2013 ${f(p.end)}` : `from ${f(p.start)}, open-ended`;
   window.PILOT_START_LABEL = f(p.start);
-  document.querySelectorAll(".sub").forEach(el => { el.innerHTML = el.innerHTML.replace(/14\u201318 Dec 2026|\d+ \w{3}\u2013\d+ \w{3} 2026/, label); });
+  document.querySelectorAll(".win").forEach(el => { el.textContent = label; });
 }
 
 const $ = s => document.querySelector(s);

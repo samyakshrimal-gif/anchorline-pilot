@@ -46,7 +46,7 @@ jobs:
       DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
       GH_TOKEN: ${{ github.token }}
       PILOT_START: ${{ vars.PILOT_START || '2026-12-16' }}
-      PILOT_END: ${{ vars.PILOT_END || '2026-12-23' }}
+      PILOT_END: ${{ vars.PILOT_END }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -68,8 +68,7 @@ jobs:
             for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && return 0; sleep 5; done
           }
           once() { python -m agent.run || echo "run returned non-zero (see state/runs.json)"; commit; }
-          PILOT_LAST_HOUR="$(echo "$PILOT_END" | tr -d '-')23"
-          pilot_live() { [ "$(date -u +%Y%m%d%H)" -le "$PILOT_LAST_HOUR" ]; }
+          pilot_live() { python -m agent.status; }
           start_loop() { pilot_live && gh workflow run pilot.yml --ref main -f mode=loop && echo "loop dispatched"; }
           loop_running() {
             n=$(gh run list --workflow pilot.yml --status in_progress --json displayTitle,databaseId \

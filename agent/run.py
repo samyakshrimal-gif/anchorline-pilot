@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 
 from . import inbox, learning, llm, mailer, news, report, scoring, store, trader
 from .broker import Alpaca, BrokerError
-from .clock import now_et, hhmm, in_pilot, is_last_day
+from .clock import now_et, hhmm, in_pilot, is_last_day, pilot_end
 from .config import DRY_RUN, PILOT_START, PILOT_END, STARTING_CAPITAL
 
 
@@ -92,15 +92,18 @@ def main():
         clock = b.clock()
         from datetime import date as _d
         c0 = (_d.fromisoformat(PILOT_START) - timedelta(days=14)).isoformat()
-        c1 = (_d.fromisoformat(PILOT_END) + timedelta(days=7)).isoformat()
+        end = pilot_end(rules)
+        c1 = ((_d.fromisoformat(end) if end else _d.fromisoformat(today) + timedelta(days=30))
+              + timedelta(days=7)).isoformat()
         cal = [d["date"] for d in b.calendar(c0, c1)]
         is_trading_day = today in cal
         market_open = bool(clock.get("is_open"))
-        pilot_days = [d for d in cal if PILOT_START <= d <= PILOT_END]
-        days_left = len([d for d in pilot_days if d >= today])
-        last_day = is_last_day(today)
+        pilot_days = [d for d in cal if PILOT_START <= d and (not end or d <= end)]
+        days_left = len([d for d in pilot_days if d >= today]) if end else None
+        last_day = is_last_day(today, rules)
         summary.update(market_open=market_open, trading_day=is_trading_day)
-        meta["pilot"] = {"start": PILOT_START, "end": PILOT_END, "trading_days": pilot_days}
+        meta["pilot"] = {"start": PILOT_START, "end": end or None,
+                         "trading_days": [d for d in pilot_days if d <= today]}
 
         # 1. Inbox: rule changes take effect before anything else this run.
         rules, actions, new_mail = inbox.process(emails, rules, rule_changes, log, dry=DRY_RUN)
@@ -112,6 +115,10 @@ def main():
                 {"from": "other@" + e["from"].split("@")[-1], "handled": e["handled"]}
                 for e in new_mail if not e.get("private")]
         meta.setdefault("pending_actions", []).extend(actions)
+        if pilot_end(rules) != end:      # end date changed by email this run
+            end = pilot_end(rules)
+            last_day = is_last_day(today, rules)
+            days_left = len([d for d in cal if today <= d and (not end or d <= end)]) if end else None
 
         # 2. Reconcile with the broker; learn from anything that closed.
         closed = trader.reconcile(b, trades, log)
@@ -119,7 +126,7 @@ def main():
         account = b.account()
         equity = float(account["equity"])
 
-        if market_open and in_pilot(today):
+        if market_open and in_pilot(today, rules):
             # 3a. Actions requested by email (close all / close some).
             for a in meta.get("pending_actions", []):
                 syms = [t["symbol"] for t in trades if t["status"] == "open"] if a["type"] == "close_all" \
@@ -187,7 +194,7 @@ def main():
 
         # 5. Evening report (before the open), once per trading day of the pilot.
         sent_key = f"report_{today}"
-        if is_trading_day and in_pilot(today) and t_hhmm >= rules["report_time_et"] and not meta.get(sent_key):
+        if is_trading_day and in_pilot(today, rules) and t_hhmm >= rules["report_time_et"] and not meta.get(sent_key):
             if _send_report("daily", account, trades, decisions, rule_changes, emails, sources,
                             costs, meta, rules, today, days_left, log, cal):
                 meta[sent_key] = store.now_utc()

@@ -3,14 +3,14 @@
 <title>Anchorline Pilot · Family view</title>
 <link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
 <body>
-<header><div><h1>Anchorline Capital · Your family's share</h1><div class="sub">For the family's point of contact · paper-money pilot, 14–18 Dec 2026</div></div><nav id="nav"></nav></header>
+<header><div><h1>Anchorline Capital · <span id="famname">Your family</span>'s share</h1><div class="sub">For the family's point of contact · paper-money pilot, <span class="win">Dec 2026</span></div></div><nav id="nav"></nav></header>
 <main>
   <div class="card" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
     <label for="fam" class="muted">Family</label><select id="fam"></select>
     <span class="muted" id="share"></span>
   </div>
   <div class="kpis" id="kpis"></div>
-  <div class="card"><h2>Value of your family's share</h2><p class="note">Your share of the whole pilot portfolio, through the week.</p><div id="eq"></div></div>
+  <div class="card"><h2>Value of your family's share</h2><p class="note">Your share of the whole pilot portfolio since the start.</p><div id="eq"></div></div>
   <div class="card"><h2>What the portfolio did, trade by trade</h2><p class="note">Your family's portion of each completed trade's result.</p><div id="bars"></div></div>
   <div class="card"><h2>Recent trades and why</h2><div class="scroll" id="trades"></div></div>
   <div class="card"><h2>How your money is protected</h2>
@@ -21,7 +21,7 @@
       <li>Every trade is opened because of a specific news event, which you can read in the list above.</li>
     </ul></div>
 </main>
-<footer>Paper money only: no real savings are invested in this pilot. Not investment advice.</footer>
+<footer>Family names and stakes are illustrative. Paper money only: no real savings are invested in this pilot. Not investment advice.</footer>
 <script>
 document.getElementById("nav").innerHTML = nav("family.html");
 let D;
@@ -37,7 +37,8 @@ async function render() {
   }
   const f = fams.find(x => x.id === sel.value) || fams[0] || { share_pct: 100 / 14, name: "Family" };
   const k = f.share_pct / 100, S = summary(D);
-  $("#share").textContent = `${f.share_pct}% of the pilot portfolio (${money(100000 * k, 0)} at the start)`;
+  $("#famname").textContent = f.name || "Your family";
+  $("#share").innerHTML = `Point of contact: <b>${esc(f.contact || "")}</b> &middot; ${f.share_pct}% of the pilot portfolio (${money(100000 * k, 0)} at the start)`;
   $("#kpis").innerHTML = [
     kpi("Your share today", money(S.equity * k), `${signed(S.pnl * k)} (${pct(S.ret)})`, cls(S.pnl)),
     kpi("Started with", money(100000 * k)),

@@ -34,7 +34,7 @@ def env(tmp_path, monkeypatch):
          "headline": "Acme raises full-year guidance on record demand", "summary": "", "url": "https://n/a1",
          "published": "2026-12-16T13:00:00Z", "extra": {}},
         {"id": "b1", "source": "alpaca_news", "publisher": "benzinga", "symbols": ["BETA"],
-         "headline": "Beta Corp awarded $2B defense contract", "summary": "", "url": "https://n/b1",
+         "headline": "Beta Corp raises full-year guidance after record quarter", "summary": "", "url": "https://n/b1",
          "published": "2026-12-16T13:10:00Z", "extra": {}},
         {"id": "z1", "source": "alpaca_news", "publisher": "benzinga", "symbols": ["ZED"],
          "headline": "Why Zed shares are trading higher", "summary": "", "url": "https://n/z1",

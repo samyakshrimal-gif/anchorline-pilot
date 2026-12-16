@@ -184,7 +184,7 @@ def entry_threshold(rules, trades, trading_days_left):
     done = sum(1 for t in trades if t["status"] == "closed")
     live = sum(1 for t in trades if t["status"] in ("open", "pending"))
     need = max(0, rules["target_completed_trades"] - done - live)
-    per_day = need / max(1, trading_days_left)
+    per_day = need / max(1, trading_days_left or 5)   # open-ended window: pace over a week
     base = rules["min_conviction"]
     if per_day > rules["max_new_trades_per_day"] * 0.6:
         return max(rules["conviction_floor"], base - 0.04), need

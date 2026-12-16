@@ -40,15 +40,18 @@ def build(kind, account, trades, decisions, rule_changes, emails, sources, costs
     recent_dec = [d for d in decisions if d.get("at", "") > since_iso]
     cost_rows = sorted(costs.items())[-3:]
 
-    title = {"daily": f"Anchorline pilot - evening report {today}",
-             "final": f"Anchorline pilot - FINAL report {today}"}[kind]
+    from datetime import date as _date
+    nice_day = _date.fromisoformat(today).strftime("%A, %d %B %Y")
+    title = {"daily": f"Anchorline Capital | Evening briefing, {nice_day}",
+             "final": f"Anchorline Capital | Final pilot report, {nice_day}"}[kind]
     L = [title, ""]
     L.append(f"Portfolio: {_money(equity)} ({'+' if pnl >= 0 else ''}{_money(pnl)}, "
              f"{pnl / STARTING_CAPITAL * 100:+.2f}% vs $100,000 start). Cash {_money(cash)} "
              f"({cash / equity * 100:.0f}%).")
     L.append(f"Completed trades: {len(closed_all)} of the committee's minimum "
              f"{rules['target_completed_trades']} ({wins} winners). Open now: {len(open_)}. "
-             f"Trading days left: {days_left}.")
+             + (f"Trading days left: {days_left}." if days_left is not None
+                else "Window: open-ended, runs until the investment head ends it."))
     L.append("")
 
     if not bought and not sold:
@@ -136,6 +139,161 @@ def build(kind, account, trades, decisions, rule_changes, emails, sources, costs
         L.append(f"Dashboard: {DASHBOARD_URL}")
     L.append("Paper trading only. Not investment advice.")
     text = "\n".join(L)
-    html = "<pre style='font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.45'>" + \
-        H.escape(text) + "</pre>"
+
+    # ---- quiet-day explanation reused in HTML ----------------------------------------
+    quiet = []
+    if not bought and not sold:
+        start = L.index("NOTHING BOUGHT OR SOLD SINCE THE LAST REPORT - WHY:") + 1
+        for line in L[start:]:
+            if not line.strip():
+                break
+            quiet.append(line.strip().lstrip("- "))
+    html = render_html(kind, nice_day, equity, cash, pnl, closed_all, wins, open_, bought, sold,
+                       quiet, rules, new_rules, new_mail, moved, cost_rows, days_left, calendar, today)
     return title, text, html
+
+
+# ---------------------------------------------------------------------------------------
+# HTML version: table layout and inline styles so it renders the same in Gmail,
+# Outlook and Apple Mail, on desktop and phone.
+# ---------------------------------------------------------------------------------------
+NAVY, INK, MUTED, LINE, BG, GOOD, BAD, GOLD = "#0f2540", "#1d2733", "#6b7785", "#e4e8ee", "#f4f6f9", "#0b7a3e", "#b3261e", "#b08d3c"
+FONT = "font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;"
+
+
+def _e(x):
+    return H.escape(str(x if x is not None else ""))
+
+
+def _signed(x, money=True):
+    s = f"{abs(x):,.2f}"
+    return ("+" if x >= 0 else "&minus;") + ("$" if money else "") + s
+
+
+def _section(title, inner):
+    return (f'<tr><td style="padding:22px 32px 0 32px;">'
+            f'<div style="{FONT}font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:{GOLD};'
+            f'font-weight:700;border-bottom:1px solid {LINE};padding-bottom:6px;margin-bottom:12px;">{_e(title)}</div>'
+            f'{inner}</td></tr>')
+
+
+def _kpi(label, value, sub="", color=INK):
+    return (f'<td width="25%" valign="top" style="padding:14px 12px;background:#ffffff;border:1px solid {LINE};">'
+            f'<div style="{FONT}font-size:11px;color:{MUTED};text-transform:uppercase;letter-spacing:.8px;">{label}</div>'
+            f'<div style="{FONT}font-size:20px;font-weight:700;color:{color};margin-top:4px;white-space:nowrap;">{value}</div>'
+            f'<div style="{FONT}font-size:12px;color:{MUTED};margin-top:2px;">{sub}</div></td>')
+
+
+def _trade_card(t, sold=False):
+    if sold:
+        col = GOOD if t["pnl"] >= 0 else BAD
+        head = (f'<b>{_e(t["symbol"])}</b> &nbsp;sold at {_money(t["exit_price"])} '
+                f'<span style="color:{col};font-weight:700;">{_signed(t["pnl"])} ({t["pnl_pct"]:+.2f}%)</span>')
+        body = f'Bought at {_money(t["entry_price"])} on {_e(t["entry_date"])}. Exit: {_e(t["exit_reason"])}.'
+    else:
+        head = (f'<b>{_e(t["symbol"])}</b> &nbsp;{t["qty"]:g} shares at {_money(t["entry_price"])} '
+                f'<span style="color:{MUTED};">({_money(t["entry_price"] * t["qty"])}, '
+                f'conviction {t["score"]:.2f})</span>')
+        body = (f'{_e(t["reason"])}<br><span style="color:{MUTED};font-size:12px;">Source: '
+                f'<a href="{_e(t["news"]["url"])}" style="color:{NAVY};">{_e(t["news"]["headline"][:110])}</a> '
+                f'&middot; {_e(t["news"]["source"])} &middot; stop {_money(t["stop_loss"])}, target {_money(t["take_profit"])}</span>')
+    return (f'<div style="{FONT}border-left:3px solid {NAVY};background:{BG};padding:10px 14px;margin-bottom:10px;">'
+            f'<div style="font-size:14px;color:{INK};">{head}</div>'
+            f'<div style="font-size:13px;color:{INK};line-height:1.5;margin-top:4px;">{body}</div></div>')
+
+
+def render_html(kind, nice_day, equity, cash, pnl, closed_all, wins, open_, bought, sold, quiet,
+                rules, new_rules, new_mail, moved, cost_rows, days_left, calendar, today):
+    pc = GOOD if pnl >= 0 else BAD
+    target = rules["target_completed_trades"]
+    rows = []
+    # header
+    rows.append(f'<tr><td style="background:{NAVY};padding:26px 32px;">'
+                f'<div style="{FONT}color:{GOLD};font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;">'
+                f'Anchorline Capital &middot; News-driven pilot</div>'
+                f'<div style="{FONT}color:#ffffff;font-size:22px;font-weight:600;margin-top:6px;">'
+                f'{"Final pilot report" if kind == "final" else "Evening briefing"}</div>'
+                f'<div style="{FONT}color:#c9d3df;font-size:13px;margin-top:4px;">{_e(nice_day)} &middot; prepared before the US open</div>'
+                f'</td></tr>')
+    # summary line
+    headline = (f"The portfolio stands at <b>{_money(equity)}</b>, "
+                f'<span style="color:{pc};font-weight:700;">{_signed(pnl)} ({pnl / STARTING_CAPITAL * 100:+.2f}%)</span> '
+                f"since the $100,000 start. ")
+    if bought or sold:
+        headline += f"Since the last briefing the system bought {len(bought)} and sold {len(sold)} position(s)."
+    else:
+        headline += "No trades were made since the last briefing; the reason is set out below."
+    rows.append(f'<tr><td style="padding:24px 32px 4px 32px;{FONT}font-size:15px;line-height:1.6;color:{INK};">'
+                f'Dear Karthik,<br><br>{headline}</td></tr>')
+    # KPIs
+    rows.append(f'<tr><td style="padding:16px 32px 0 32px;"><table role="presentation" width="100%" cellspacing="0" '
+                f'cellpadding="0" style="border-collapse:collapse;"><tr>'
+                + _kpi("Portfolio", _money(equity).split(".")[0], f'<span style="color:{pc};">{_signed(pnl)}</span>')
+                + _kpi("Cash", f"{cash / equity * 100:.0f}%", f"{_money(cash).split('.')[0]} &middot; min {rules['min_cash_pct']:g}%")
+                + _kpi("Completed trades", f"{len(closed_all)} / {target}", f"{wins} profitable")
+                + _kpi("Open positions", str(len(open_)), "each with a stop-loss")
+                + '</tr></table></td></tr>')
+    # quiet day
+    if quiet:
+        items = "".join(f'<li style="margin:3px 0;">{_e(q)}</li>' for q in quiet)
+        rows.append(_section("Why nothing was traded",
+                             f'<ul style="{FONT}font-size:13px;color:{INK};line-height:1.5;margin:0;padding-left:18px;">{items}</ul>'))
+    if bought:
+        rows.append(_section(f"Bought ({len(bought)})", "".join(_trade_card(t) for t in bought)))
+    if sold:
+        realised = sum(t["pnl"] for t in sold)
+        rows.append(_section(f"Sold ({len(sold)}) · realised {_signed(realised).replace('&minus;', '-')}", "".join(_trade_card(t, True) for t in sold)))
+    if open_:
+        trs = ""
+        for t in open_:
+            day = _day_n(calendar, t["entry_date"], today)
+            plan = ("exits today, from 22:00 IST" if day and day >= int(rules["planned_hold_trading_days"])
+                    else "exits next trading day") if day else ""
+            trs += (f'<tr><td style="padding:7px 8px;border-bottom:1px solid {LINE};"><b>{_e(t["symbol"])}</b></td>'
+                    f'<td style="padding:7px 8px;border-bottom:1px solid {LINE};">{_money(t["entry_price"])}</td>'
+                    f'<td style="padding:7px 8px;border-bottom:1px solid {LINE};">{_money(t["stop_loss"])} / {_money(t["take_profit"])}</td>'
+                    f'<td style="padding:7px 8px;border-bottom:1px solid {LINE};color:{MUTED};">'
+                    f'{"day " + str(day) + " of " + str(rules["max_hold_trading_days"]) + ", " + plan if day else ""}</td></tr>')
+        rows.append(_section("Positions still open", f'<table role="presentation" width="100%" cellspacing="0" cellpadding="0" '
+                             f'style="{FONT}font-size:13px;color:{INK};border-collapse:collapse;">'
+                             f'<tr style="color:{MUTED};font-size:11px;text-transform:uppercase;"><td style="padding:4px 8px;">Stock</td>'
+                             f'<td style="padding:4px 8px;">Entry</td><td style="padding:4px 8px;">Stop / target</td>'
+                             f'<td style="padding:4px 8px;">Plan</td></tr>{trs}</table>'))
+    if new_rules:
+        items = "".join(f'<li style="margin:3px 0;">{_e(r.get("summary") or r["after"])}</li>' for r in new_rules)
+        rows.append(_section("Your instructions, now in effect",
+                             f'<ul style="{FONT}font-size:13px;color:{INK};line-height:1.5;margin:0;padding-left:18px;">{items}</ul>'))
+    if moved:
+        items = "".join(f'<li style="margin:3px 0;">{_e(k)}: trust {h["trust_before"]:.2f} &rarr; {h["trust_after"]:.2f} '
+                        f'after {_e(h["symbol"])} ({h["pnl_pct"]:+.2f}%)</li>' for k, h in moved[-6:])
+        rows.append(_section("What the system learned",
+                             f'<ul style="{FONT}font-size:13px;color:{INK};line-height:1.5;margin:0;padding-left:18px;">{items}</ul>'))
+    # rules + cost in one compact block
+    extra = "".join(f'<br>&bull; {_e(x[:160])}' for x in (rules.get("extra_instructions") or [])[-3:])
+    rules_txt = (f'Max {rules["max_position_pct"]:g}% per stock &middot; at least {rules["min_cash_pct"]:g}% cash &middot; '
+                 f'sold within {rules["max_hold_trading_days"]} trading days &middot; stop-loss {rules["stop_loss_pct"]:g}% &middot; '
+                 f'up to {rules["max_new_trades_per_day"]} new trades a day'
+                 + (' &middot; <b style="color:#b3261e;">TRADING PAUSED</b>' if rules.get("trading_paused") else "") + extra)
+    cost = "".join(f'{_e(d)}: <b>${c.get("total_usd", 0):.2f}</b> ({c.get("llm_calls", 0)} AI calls)<br>' for d, c in cost_rows[-2:])
+    window = (f"{days_left} trading day(s) left" if days_left is not None else "open-ended, runs until you end it")
+    rows.append(_section("Rules in force · running cost",
+                         f'<div style="{FONT}font-size:13px;color:{INK};line-height:1.6;">{rules_txt}'
+                         f'<br><span style="color:{MUTED};">Pilot window: {window}.</span></div>'
+                         + (f'<div style="{FONT}font-size:12px;color:{MUTED};margin-top:8px;">{cost}</div>' if cost else "")))
+    if new_mail:
+        items = "".join(f'<li>{_e(e["from"])}: {_e(e["subject"])}</li>' for e in new_mail[-5:])
+        rows.append(_section("Emails received", f'<ul style="{FONT}font-size:12px;color:{MUTED};margin:0;padding-left:18px;">{items}</ul>'))
+    # CTA + footer
+    if DASHBOARD_URL:
+        rows.append(f'<tr><td align="left" style="padding:26px 32px 4px 32px;">'
+                    f'<a href="{_e(DASHBOARD_URL)}" style="{FONT}background:{NAVY};color:#ffffff;text-decoration:none;'
+                    f'padding:11px 20px;font-size:14px;font-weight:600;display:inline-block;">Open the live dashboard &rarr;</a></td></tr>')
+    rows.append(f'<tr><td style="padding:22px 32px 26px 32px;{FONT}font-size:11px;color:{MUTED};line-height:1.5;">'
+                f'Sent automatically by the Anchorline pilot system. Paper trading only, no real money; not investment advice. '
+                f'Reply to this email to change the pilot&#39;s conditions.</td></tr>')
+    return (f'<!DOCTYPE html><html><body style="margin:0;padding:0;background:{BG};">'
+            f'<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:{BG};">'
+            f'<tr><td align="center" style="padding:24px 10px;">'
+            f'<table role="presentation" width="640" cellspacing="0" cellpadding="0" '
+            f'style="max-width:640px;width:100%;background:#ffffff;border:1px solid {LINE};">'
+            + "".join(rows) + '</table></td></tr></table></body></html>')

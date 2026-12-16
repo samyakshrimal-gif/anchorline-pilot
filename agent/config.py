@@ -12,7 +12,9 @@ STATE = ROOT / "state"
 # ---- Pilot window -----------------------------------------------------------
 # Set as GitHub repository variables PILOT_START / PILOT_END if the test window moves.
 PILOT_START = os.getenv("PILOT_START") or "2026-12-16"   # window moved: starts 16 Dec
-PILOT_END = os.getenv("PILOT_END") or "2026-12-23"     # announced end of the test window
+# Open-ended until told otherwise: the end date can be set by the repository variable
+# PILOT_END or by the investment head by email (rule `pilot_end_date`).
+PILOT_END = os.getenv("PILOT_END") or ""
 TIMEZONE_MARKET = "America/New_York"
 TIMEZONE_FIRM = "Asia/Kolkata"
 STARTING_CAPITAL = 100_000.0
@@ -83,4 +85,5 @@ DEFAULT_RULES = {
     "report_time_et": "08:45",       # = 19:15 IST, before the 20:00 IST open
     "target_completed_trades": 20,
     "extra_instructions": [],        # free-text changes Karthik sends that don't map to a field
+    "pilot_end_date": "",            # last trading day (YYYY-MM-DD); empty = run until told to stop
 }

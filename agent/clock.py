@@ -19,12 +19,20 @@ def hhmm(dt: datetime) -> str:
     return dt.strftime("%H:%M")
 
 
-def in_pilot(date_str: str) -> bool:
-    return PILOT_START <= date_str <= PILOT_END
+def pilot_end(rules=None) -> str:
+    """Effective last trading day: emailed instruction wins, then the repo variable.
+    Empty string means open-ended."""
+    return ((rules or {}).get("pilot_end_date") or PILOT_END or "").strip()
 
 
-def is_last_day(date_str: str) -> bool:
-    return date_str == PILOT_END
+def in_pilot(date_str: str, rules=None) -> bool:
+    end = pilot_end(rules)
+    return PILOT_START <= date_str and (not end or date_str <= end)
+
+
+def is_last_day(date_str: str, rules=None) -> bool:
+    end = pilot_end(rules)
+    return bool(end) and date_str == end
 
 
 def fmt_ist(iso: str) -> str:

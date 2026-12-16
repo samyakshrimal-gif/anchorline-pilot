@@ -141,7 +141,7 @@ def main():
         "auth": {"verified": True}, "bulk": False}]
     try:
         r2, acts2, recs2 = inbox.process([], copy.deepcopy(rules), [], [], dry=True)
-        check("Email from an unknown sender is ignored", not acts2 and r2 == rules and recs2 and recs2[0]["handled"].startswith("ignored"),
+        check("Email from an unknown sender is ignored", not acts2 and r2 == rules and not recs2,
               recs2[0]["handled"] if recs2 else "")
     finally:
         inbox.mailer.fetch_since = orig

@@ -15,8 +15,14 @@ import re
 
 # The system may run on a personal or school inbox. Mail from other senders is only
 # logged if it looks related to the pilot; the rest is counted, never published.
-RELATED = re.compile(r"anchorline|pilot|karthik|anand|portfolio|trade|trading|stock|alpaca|"
-                     r"position|committee|family office|report|buy|sell|invest|shares|liquidat|urgent|instruction|\bAI\b", re.I)
+# Only two kinds of mail are logged: anything from the authorised address, and the
+# broker's own trade/order emails. Everything else is counted, never published.
+TRADE_MAIL = re.compile(r"\b(order|trade|fill(ed)?|execut\w*|confirm\w*|assignment|statement)\b", re.I)
+
+
+def is_trade_mail(m):
+    dom = m["from"].split("@")[-1]
+    return (dom == "alpaca.markets" or dom.endswith(".alpaca.markets")) and bool(TRADE_MAIL.search(m["subject"] or ""))
 
 from . import llm, mailer
 from .config import AUTHORISED_SENDERS, DEFAULT_RULES
@@ -44,7 +50,9 @@ Current rules (JSON): {rules}
 Field notes: *_pct are percentages of portfolio equity. Holding days count the entry day
 as day 1. target_position_pct must stay <= max_position_pct. report_time_et is HH:MM New York time.
 blocked_symbols/allowed_symbols_only are ticker lists. blocked_sources can include
-alpaca_news, sec_8k, fed_press.
+alpaca_news, sec_8k, fed_press. pilot_end_date is the pilot's last trading day as
+YYYY-MM-DD (set it if the email says when the pilot ends or should stop; "stop now" = today's
+date and also set trading_paused). Today's date (New York) is {today}.
 
 If an instruction cannot be expressed with the fields (e.g. 'avoid banks', 'only trade on
 earnings news', 'prefer large caps'), put it verbatim-in-meaning into extra_instruction; it will
@@ -86,6 +94,10 @@ def _validate(changes, rules):
                     v = [x for x in v if x in AUTHORISED_SENDERS] or rules["report_to"]
                 if k == "blocked_sources":
                     v = [x.lower() for x in v]
+            elif k == "pilot_end_date":
+                v = str(v or "").strip()
+                if v and not re.match(r"^\d{4}-\d{2}-\d{2}$", v):
+                    raise ValueError("bad date")
             elif k == "report_time_et":
                 if not re.match(r"^\d{2}:\d{2}$", str(v)):
                     raise ValueError("bad time")
@@ -146,8 +158,7 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
     actions, new_records = [], []
     unrelated = 0
     for m in msgs:
-        if m["from"] not in AUTHORISED_SENDERS and (
-                m.get("bulk") or not RELATED.search(f"{m['subject']} {m['body'][:2000]}")):
+        if m["from"] not in AUTHORISED_SENDERS and not is_trade_mail(m):
             unrelated += 1          # newsletters and personal mail: counted, never published
             skipped.append(m["message_id"])
             continue
@@ -156,8 +167,8 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
                "excerpt": m["body"][:500], "handled": None}
         authorised = m["from"] in AUTHORISED_SENDERS
         if not authorised:
-            rec["handled"] = "ignored: sender is not authorised to instruct the system"
-            rec["excerpt"] = "(withheld: not from the authorised address)"   # repo is public
+            rec["handled"] = "broker trade notification: logged, no action needed"
+            rec["excerpt"] = ""
         elif not m["auth"]["verified"]:
             rec["handled"] = "quarantined: sender address matched but Gmail could not verify it"
             if not dry:
@@ -186,7 +197,8 @@ def _apply(m, rec, rules, rule_changes, run_log, dry):
     if llm.available():
         try:
             parsed = llm.chat_json(
-                SYSTEM.format(rules=json.dumps({k: v for k, v in rules.items()})),
+                SYSTEM.format(rules=json.dumps({k: v for k, v in rules.items()}),
+                              today=__import__("agent.clock", fromlist=["today_et"]).today_et()),
                 f"Subject: {m['subject']}\n\n{m['body']}", max_tokens=1500)
         except Exception as e:
             run_log.append(f"LLM email parse failed: {str(e)[:120]}")
