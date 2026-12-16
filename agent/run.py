@@ -100,6 +100,7 @@ def main():
         days_left = len([d for d in pilot_days if d >= today])
         last_day = is_last_day(today)
         summary.update(market_open=market_open, trading_day=is_trading_day)
+        meta["pilot"] = {"start": PILOT_START, "end": PILOT_END, "trading_days": pilot_days}
 
         # 1. Inbox: rule changes take effect before anything else this run.
         rules, actions, new_mail = inbox.process(emails, rules, rule_changes, log, dry=DRY_RUN)

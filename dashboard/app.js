@@ -17,7 +17,17 @@ async function loadAll() {
     out[f] = null;
   }));
   out.trades = out.trades || []; out.equity = out.equity || []; out.runs = out.runs || [];
+  showWindow(out);
   return out;
+}
+
+function showWindow(D) {
+  const p = D.meta && D.meta.pilot;
+  if (!p) return;
+  const f = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+  const label = `${f(p.start)}\u2013${f(p.end)} 2026`;
+  window.PILOT_START_LABEL = f(p.start);
+  document.querySelectorAll(".sub").forEach(el => { el.innerHTML = el.innerHTML.replace(/14\u201318 Dec 2026|\d+ \w{3}\u2013\d+ \w{3} 2026/, label); });
 }
 
 const $ = s => document.querySelector(s);

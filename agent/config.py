@@ -11,8 +11,8 @@ STATE = ROOT / "state"
 
 # ---- Pilot window -----------------------------------------------------------
 # Set as GitHub repository variables PILOT_START / PILOT_END if the test window moves.
-PILOT_START = os.getenv("PILOT_START") or "2026-12-14"
-PILOT_END = os.getenv("PILOT_END") or "2026-12-18"   # last trading day; flat by its close
+PILOT_START = os.getenv("PILOT_START") or "2026-12-16"   # window moved: starts 16 Dec
+PILOT_END = os.getenv("PILOT_END") or "2026-12-22"     # end not yet announced: 5 trading days assumed
 TIMEZONE_MARKET = "America/New_York"
 TIMEZONE_FIRM = "Asia/Kolkata"
 STARTING_CAPITAL = 100_000.0

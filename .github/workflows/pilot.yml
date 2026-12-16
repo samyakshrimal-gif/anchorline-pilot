@@ -45,8 +45,8 @@ jobs:
       SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'Anchorline Pilot student project (Mesa School)' }}
       DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
       GH_TOKEN: ${{ github.token }}
-      PILOT_START: ${{ vars.PILOT_START || '2026-12-14' }}
-      PILOT_END: ${{ vars.PILOT_END || '2026-12-18' }}
+      PILOT_START: ${{ vars.PILOT_START || '2026-12-16' }}
+      PILOT_END: ${{ vars.PILOT_END || '2026-12-22' }}
     steps:
       - uses: actions/checkout@v4
         with:

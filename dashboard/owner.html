@@ -24,7 +24,7 @@ document.getElementById("nav").innerHTML = nav("owner.html");
 async function render() {
   const D = await loadAll(), S = summary(D);
   $("#big").textContent = money(S.equity, 0);
-  $("#line").innerHTML = `<span class="${cls(S.pnl)}">${signed(S.pnl, 0)} (${pct(S.ret)})</span> <span class="muted">since $100,000 on 14 Dec</span>`;
+  $("#line").innerHTML = `<span class="${cls(S.pnl)}">${signed(S.pnl, 0)} (${pct(S.ret)})</span> <span class="muted">since $100,000 on ${window.PILOT_START_LABEL || "the first day"}</span>`;
   const left = S.target - S.closed.length;
   $("#verdict").innerHTML = `${S.closed.length} trades completed, ${S.wins} profitable. ` +
     (left > 0 ? `${left} more needed for the committee's minimum of ${S.target}.` : `The committee's minimum of ${S.target} trades is met.`) +
