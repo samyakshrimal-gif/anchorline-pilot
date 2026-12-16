@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "at": "2026-12-16T10:45:14+00:00",
+    "et": "2026-12-16 05:45",
+    "dry_run": true,
+    "market_open": false,
+    "trading_day": true,
+    "emails": 9,
+    "equity": 100000.0,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": [
+      "account guard rails: {'closing_transactions_only': False, 'disable_overnight_trading': False, 'fractional_trading': True, 'max_margin_multiplier': '1', 'no_shorting': True, 'ptp_no_exception_entry': False, 'suspend_trade': False, 'trade_confirm_email': 'all'}",
+      "13 unrelated emails skipped (not logged)"
+    ],
+    "healthcheck": {
+      "alpaca": "ok: paper account PA3WBRPXY, equity $100,000.00, cash $100,000.00, status ACTIVE",
+      "alpaca_news": "ok: 10 items in last 24h",
+      "sec_8k": "ok: 69 relevant 8-Ks in last 48h",
+      "imap": "ok: inbox readable",
+      "smtp": "ok: can send",
+      "llm": "FAIL: LLM failed after retries: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+    }
+  }
+]
