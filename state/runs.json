@@ -339,5 +339,35 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-16T14:53:48+00:00",
+    "et": "2026-12-16 09:53",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "WULF"
+    ],
+    "equity": 99993.73,
+    "ok": true,
+    "llm": {
+      "calls": 14,
+      "failures": 2,
+      "prompt_tokens": 1782,
+      "completion_tokens": 872,
+      "errors": [
+        "gemini-flash-latest: daily/minute quota used up",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "batch 2: Gemini failed: gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes ",
+        "gemini-flash-latest: daily/minute quota used up"
+      ]
+    },
+    "log": [
+      "news source errors: {'sec_8k': 'SEC ticker map unavailable (check User-Agent / rate limit)'}"
+    ]
   }
 ]
