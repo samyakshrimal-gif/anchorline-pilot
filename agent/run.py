@@ -11,6 +11,48 @@ from .clock import now_et, hhmm, in_pilot, is_last_day
 from .config import DRY_RUN, PILOT_START, PILOT_END, STARTING_CAPITAL
 
 
+def healthcheck(log):
+    """Dry-run only: prove every connection works, without trading or sending."""
+    import imaplib, smtplib
+    from .config import GMAIL_ADDRESS, GMAIL_APP_PASSWORD
+    checks = {}
+    try:
+        a = Alpaca().account()
+        checks["alpaca"] = f"ok: paper account {a.get('account_number')}, equity ${float(a['equity']):,.2f}, cash ${float(a['cash']):,.2f}, status {a.get('status')}"
+    except Exception as e:
+        checks["alpaca"] = f"FAIL: {str(e)[:200]}"
+    try:
+        n = Alpaca().news((datetime.now(timezone.utc) - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ"), limit=10, pages=1)
+        checks["alpaca_news"] = f"ok: {len(n)} items in last 24h"
+    except Exception as e:
+        checks["alpaca_news"] = f"FAIL: {str(e)[:200]}"
+    try:
+        sec = news.fetch_sec_8k(datetime.now(timezone.utc) - timedelta(hours=48))
+        checks["sec_8k"] = f"ok: {len(sec)} relevant 8-Ks in last 48h"
+    except Exception as e:
+        checks["sec_8k"] = f"FAIL: {str(e)[:200]}"
+    try:
+        with imaplib.IMAP4_SSL("imap.gmail.com", 993) as M:
+            M.login(GMAIL_ADDRESS, GMAIL_APP_PASSWORD)
+            M.select("INBOX")
+        checks["imap"] = "ok: inbox readable"
+    except Exception as e:
+        checks["imap"] = f"FAIL: {str(e)[:200]}"
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as sm:
+            sm.login(GMAIL_ADDRESS, GMAIL_APP_PASSWORD)
+        checks["smtp"] = "ok: can send"
+    except Exception as e:
+        checks["smtp"] = f"FAIL: {str(e)[:200]}"
+    try:
+        out = llm.chat_json("Reply with JSON only.", 'Return {"ok": true, "model_check": "anchorline"}', max_tokens=50)
+        checks["llm"] = f"ok: {llm.usage_cost()['model']} replied {out}"
+    except Exception as e:
+        checks["llm"] = f"FAIL: {str(e)[:300]}"
+    log.append({"healthcheck": checks})
+    return checks
+
+
 def main():
     log = []
     started = store.now_utc()
@@ -162,6 +204,11 @@ def main():
         summary["llm"] = {k: u[k] for k in ("calls", "failures", "prompt_tokens", "completion_tokens")}
         summary["log"] = log[-30:]
         runs.append(summary)
+        if DRY_RUN:
+            summary["healthcheck"] = healthcheck(log)
+            store.save("runs.json", runs[-800:])
+            print(summary)
+            return 0 if summary.get("ok") else 1
         store.save("trades.json", trades)
         store.save("equity.json", equity_hist[-3000:])
         store.save("sources.json", sources)

@@ -7,6 +7,10 @@ on:
     - cron: "7,22,37,52 13-21 * * 1-5"
     # Hourly outside market hours so emailed rule changes are read and acknowledged.
     - cron: "17 0-12,22,23 * * 1-5"
+  # Pushing a change to this file runs a dry run (used to test connections remotely).
+  push:
+    branches: [main]
+    paths: [".github/dry-run-trigger"]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -43,7 +47,7 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'Anchorline Pilot student project anchorline.pilot@gmail.com' }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
-          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+          DRY_RUN: ${{ (github.event_name == 'push' || github.event.inputs.dry_run == 'true') && '1' || '0' }}
         run: python -m agent.run
       - name: Commit state (audit log)
         if: always()
