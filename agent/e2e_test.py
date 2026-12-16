@@ -160,7 +160,7 @@ def main():
     title, text, html = report.build("daily", acct, sim, [], [], [], sources, store.load("costs.json") or {},
                                      "2000-01-01T00:00:00+00:00", rules, now_et().date().isoformat(), len(cal))
     check("Report explains buys with reasons and links" if sim else "Report explains a quiet day",
-          ("BOUGHT" in text and "http" in text) if sim else "NO TRADES" in text)
+          ("BOUGHT" in text and "http" in text) if sim else "NOTHING BOUGHT OR SOLD" in text)
     try:
         mailer.send(GMAIL_ADDRESS, "[TEST - not for Karthik] " + title,
                     "This is an end-to-end test of the evening report, built from trades the system "

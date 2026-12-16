@@ -56,7 +56,7 @@ def at(monkeypatch, y, m, d, hh, mm):
 def test_day_cycle(env):
     b, path, mp = env
     at(mp, 2026, 12, 16, 8, 50); assert run.main() == 0           # pre-open: report built
-    reports = json.load(open(path / "reports.json")); assert reports and "NO TRADES" in reports[0]["text"]
+    reports = json.load(open(path / "reports.json")); assert reports and "NOTHING BOUGHT OR SOLD" in reports[0]["text"]
     at(mp, 2026, 12, 16, 10, 0); assert run.main() == 0           # entries
     trades = json.load(open(path / "trades.json"))
     assert {t["symbol"] for t in trades} == {"ACME", "BETA"}      # 'Why ... trading higher' filtered as noise

@@ -226,7 +226,10 @@ def test_report_quiet_day_explains():
     dec = [{"at": "2026-12-16T15:00:00+00:00", "why_not": "analyst: skip"}]
     title, text, html = report.build("daily", acct, [], dec, [], [], {}, {}, "2026-12-16T00:00:00+00:00",
                                      DEFAULT_RULES, "2026-12-17", 2)
-    assert "NO TRADES" in text and "analyst: skip" in text
+    assert "NOTHING BOUGHT OR SOLD" in text and "not material" in text and "RULES IN FORCE" in text
+    _, text2, _ = report.build("daily", acct, [], [], [], [], {}, {}, "2026-12-16T00:00:00+00:00",
+                               DEFAULT_RULES, "2026-12-16", 6, had_session=False)
+    assert "no US trading session" in text2
 
 
 def test_unrelated_mail_not_logged(monkeypatch):

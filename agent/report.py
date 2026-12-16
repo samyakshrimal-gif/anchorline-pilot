@@ -10,8 +10,23 @@ def _money(x):
     return f"${x:,.2f}"
 
 
+def _plain_why(w):
+    w = w or "analyst: skip"
+    if w.startswith("analyst"):
+        return "news judged not material or already priced in"
+    if w.startswith("score"):
+        return "not convincing enough after weighting by source trust"
+    return w
+
+
+def _day_n(calendar, entry, today):
+    if not calendar:
+        return None
+    return len([d for d in calendar if entry < d <= today]) + 1
+
+
 def build(kind, account, trades, decisions, rule_changes, emails, sources, costs,
-          since_iso, rules, today, days_left):
+          since_iso, rules, today, days_left, had_session=None, calendar=None):
     equity = float(account.get("equity", STARTING_CAPITAL))
     cash = float(account.get("cash", equity))
     pnl = equity - STARTING_CAPITAL
@@ -27,7 +42,7 @@ def build(kind, account, trades, decisions, rule_changes, emails, sources, costs
 
     title = {"daily": f"Anchorline pilot - evening report {today}",
              "final": f"Anchorline pilot - FINAL report {today}"}[kind]
-    L = [title, "=" * len(title), ""]
+    L = [title, ""]
     L.append(f"Portfolio: {_money(equity)} ({'+' if pnl >= 0 else ''}{_money(pnl)}, "
              f"{pnl / STARTING_CAPITAL * 100:+.2f}% vs $100,000 start). Cash {_money(cash)} "
              f"({cash / equity * 100:.0f}%).")
@@ -37,15 +52,24 @@ def build(kind, account, trades, decisions, rule_changes, emails, sources, costs
     L.append("")
 
     if not bought and not sold:
-        L.append("NO TRADES SINCE THE LAST REPORT.")
+        L.append("NOTHING BOUGHT OR SOLD SINCE THE LAST REPORT - WHY:")
         n = len(recent_dec)
         if n:
-            why = Counter(d.get("why_not") or "analyst said skip" for d in recent_dec).most_common(4)
-            L.append(f"The system read {n} news items and filings and none cleared the bar. Main reasons:")
+            why = Counter(_plain_why(d.get("why_not")) for d in recent_dec).most_common(4)
+            L.append(f"  The system read {n} news items and filings; none was strong enough to trade. Main reasons:")
             for w, c in why:
-                L.append(f"  - {w}: {c}")
+                L.append(f"  - {w} ({c})")
+            top = sorted(recent_dec, key=lambda d: d.get("score") or 0, reverse=True)[:2]
+            for d in top:
+                L.append(f"  Closest call: {d.get('symbol')} - {d.get('headline', '')[:90]} "
+                         f"(score {d.get('score', 0):.2f}, needed {rules['min_conviction']:.2f})")
+        elif had_session is False:
+            L.append("  There was no US trading session since the last report, so the system could not trade.")
+            L.append("  It reads overnight news at the open and trades only if an item clears the bar.")
+        elif rules.get("trading_paused"):
+            L.append("  Trading is paused on the investment head's instruction.")
         else:
-            L.append("No qualifying news arrived in the window (or the market was closed).")
+            L.append("  No new company news or filings arrived during trading hours.")
         L.append("")
 
     if bought:
@@ -63,10 +87,23 @@ def build(kind, account, trades, decisions, rule_changes, emails, sources, costs
                      f"{'+' if t['pnl'] >= 0 else ''}{_money(t['pnl'])} ({t['pnl_pct']:+.2f}%). {t['exit_reason']}.")
         L.append("")
     if open_:
-        L.append("STILL OPEN (all exit within the 3-trading-day limit)")
+        L.append("STILL OPEN (each exits within the 3-trading-day limit)")
         for t in open_:
+            day = _day_n(calendar, t["entry_date"], today)
+            when = ("exits today from 11:30 New York (22:00 IST)" if day and day >= int(rules["planned_hold_trading_days"])
+                    else "planned exit next trading day") if day else ""
             L.append(f"  {t['symbol']}: bought {t['entry_date']} @ {_money(t['entry_price'])}, "
-                     f"stop {_money(t['stop_loss'])}, target {_money(t['take_profit'])}")
+                     f"stop {_money(t['stop_loss'])}, target {_money(t['take_profit'])}"
+                     + (f" - trading day {day} of {rules['max_hold_trading_days']}, {when}" if day else ""))
+        L.append("")
+    if kind == "daily":
+        L.append("TODAY'S RULES IN FORCE")
+        L.append(f"  Max {rules['max_position_pct']:g}% per stock (buys at {rules['target_position_pct']:g}%), "
+                 f"at least {rules['min_cash_pct']:g}% cash, sell within {rules['max_hold_trading_days']} trading days, "
+                 f"up to {rules['max_new_trades_per_day']} new trades a day, stop-loss {rules['stop_loss_pct']:g}%."
+                 + (" TRADING PAUSED." if rules.get("trading_paused") else ""))
+        for x in (rules.get("extra_instructions") or [])[-3:]:
+            L.append(f"  Standing instruction: {x[:160]}")
         L.append("")
     if new_rules:
         L.append("CHANGES TO THE PILOT'S CONDITIONS (applied)")

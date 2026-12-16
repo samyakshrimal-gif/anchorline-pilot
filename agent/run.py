@@ -189,11 +189,11 @@ def main():
         sent_key = f"report_{today}"
         if is_trading_day and in_pilot(today) and t_hhmm >= rules["report_time_et"] and not meta.get(sent_key):
             if _send_report("daily", account, trades, decisions, rule_changes, emails, sources,
-                            costs, meta, rules, today, days_left, log):
+                            costs, meta, rules, today, days_left, log, cal):
                 meta[sent_key] = store.now_utc()
         if last_day and t_hhmm >= "16:05" and not meta.get("report_final"):
             if _send_report("final", account, trades, decisions, rule_changes, emails, sources,
-                            costs, meta, rules, today, 0, log):
+                            costs, meta, rules, today, 0, log, cal):
                 meta["report_final"] = store.now_utc()
 
         # 6. Equity snapshot for the dashboard.
@@ -244,10 +244,22 @@ def main():
 
 
 def _send_report(kind, account, trades, decisions, rule_changes, emails, sources, costs,
-                 meta, rules, today, days_left, log):
+                 meta, rules, today, days_left, log, cal=None):
     since = meta.get("last_report_at", PILOT_START + "T00:00:00+00:00")
+    # Was there a US session (09:30-16:00 New York) between the last report and now?
+    from zoneinfo import ZoneInfo
+    et = ZoneInfo("America/New_York")
+    s_dt = datetime.fromisoformat(since).astimezone(et)
+    n_dt = now_et()
+    had_session = False
+    for d in cal or []:
+        o = datetime.fromisoformat(d + "T09:30:00").replace(tzinfo=et)
+        c = datetime.fromisoformat(d + "T16:00:00").replace(tzinfo=et)
+        if o < n_dt and c > s_dt:
+            had_session = True
     title, text, html = report.build(kind, account, trades, decisions, rule_changes, emails,
-                                     sources, costs, since, rules, today, days_left)
+                                     sources, costs, since, rules, today, days_left,
+                                     had_session=had_session, calendar=cal)
     reports = store.load("reports.json") or []
     reports.append({"at": store.now_utc(), "kind": kind, "subject": title, "text": text})
     store.save("reports.json", reports[-30:])
