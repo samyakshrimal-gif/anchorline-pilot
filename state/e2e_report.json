@@ -1,59 +1,47 @@
 {
-  "at": "2026-12-16T11:59:55+00:00",
-  "et": "2026-12-16 06:59",
-  "buy_ideas": [
-    {
-      "symbol": "UNH",
-      "score": 0.73,
-      "conviction": 0.8,
-      "source_trust": 0.6,
-      "event_type": "guidance",
-      "reason": "UnitedHealth raised its fiscal year 2026 adjusted earnings guidance and issued an upbeat 2027 outlook, which is a material fundamental catalyst that is not yet priced in.",
-      "headline": "UnitedHealth Group Announces 2027 Financial Outlook and Updates 2026 Guidance",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-stabil-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051",
-      "source": "alpaca_news"
-    }
-  ],
+  "at": "2026-12-16T12:03:11+00:00",
+  "et": "2026-12-16 07:03",
+  "buy_ideas": [],
   "sample_skips": [
     {
-      "symbol": "BNS",
-      "headline": "Scotiabank Downgrades Duke Energy to Sector Perform",
-      "reason": "Negative or ambiguous language; long-only fallback skips it."
+      "symbol": "WRT1V",
+      "headline": "W\u00e4rtsil\u00e4 to Supply Training Simulators for Disney Cruise Line in Italy",
+      "reason": "Routine supply contract for training simulators is immaterial to W\u00e4rtsil\u00e4's overall revenue."
     },
     {
-      "symbol": "BNS",
-      "headline": "Scotiabank Upgrades American Electric Power to Sector Outperform",
-      "reason": "No recognised catalyst pattern."
+      "symbol": "VALMT",
+      "headline": "Valmet Wins Contract to Deliver Superheater for Finnish Biopower Plant",
+      "reason": "Replacing a single superheater is a standard small-scale commercial contract with no material financial impact."
     },
     {
-      "symbol": "ABX",
-      "headline": "Barrick Mining Evacuates Personnel from Reko Diq Mine Following Militant Attack",
-      "reason": "No recognised catalyst pattern."
+      "symbol": "STERV",
+      "headline": "Change in the composition of Stora Enso's Shareholders' Nomination Board",
+      "reason": "Routine change in the composition of the nomination board carries no price impact."
     },
     {
-      "symbol": "META",
-      "headline": "Meta Platforms Launches Muse AI in India",
-      "reason": "No recognised catalyst pattern."
+      "symbol": "SAMPO",
+      "headline": "Sampo Appoints Tobias van der Meer to Group Executive Committee",
+      "reason": "Internal executive committee appointment is routine and not a stock catalyst."
     },
     {
-      "symbol": "META",
-      "headline": "Nvidia Grants Meta 90-Day Payment Terms for AI Chips",
-      "reason": "No recognised catalyst pattern."
+      "symbol": "QBTS",
+      "headline": "D-Wave Quantum Inc. 8-K: Regulation FD disclosure",
+      "reason": "Bare Item 7.01 Regulation FD disclosure without disclosed details provides no actionable basis for a trade."
     },
     {
-      "symbol": "MSFT",
-      "headline": "Oracle Leases AI Chips Previously Used by Microsoft at a Premium",
-      "reason": "No recognised catalyst pattern."
+      "symbol": "JSPR",
+      "headline": "Jasper Therapeutics, Inc. 8-K: Other events",
+      "reason": "Item 8.01 8-K lacks descriptive details in the filing summary, and the stock is already up over 7%."
     },
     {
-      "symbol": "GOOG",
-      "headline": "Tesco and Alphabet's Wing to Pilot Drone Food Deliveries in the UK",
-      "reason": "No recognised catalyst pattern."
+      "symbol": "BKU",
+      "headline": "BankUnited, Inc. 8-K: Regulation FD disclosure",
+      "reason": "Item 7.01 Regulation FD filing provides no specific material catalyst in the summary."
     },
     {
-      "symbol": "NOW",
-      "headline": "KeyBanc Maintains Underweight Rating and $70 Price Target on ServiceNow",
-      "reason": "No recognised catalyst pattern."
+      "symbol": "AEE",
+      "headline": "AMEREN CORP 8-K: Departure or appointment of directors or officers",
+      "reason": "Routine Item 5.02 executive/director departure or appointment has no material price catalyst."
     }
   ],
   "would_open": [
@@ -71,14 +59,14 @@
   ],
   "would_reject": [],
   "llm_usage": {
-    "calls": 25,
-    "failures": 4,
-    "prompt_tokens": 3633,
-    "completion_tokens": 3782,
+    "calls": 29,
+    "failures": 5,
+    "prompt_tokens": 4751,
+    "completion_tokens": 4437,
     "model_used": "gemini-flash-latest",
     "provider": "gemini",
     "model": "gemini-flash-latest",
-    "list_price_usd": 0.0105,
+    "list_price_usd": 0.0125,
     "actual_usd": 0.0
   },
   "checks": [
@@ -105,12 +93,12 @@
     {
       "check": "News: Alpaca newswire returns items",
       "pass": true,
-      "detail": "{'alpaca_news': 147}"
+      "detail": "{'alpaca_news': 148, 'sec_8k': 70}"
     },
     {
       "check": "News: SEC 8-K feed returns items",
-      "pass": false,
-      "detail": "{'alpaca_news': 147}"
+      "pass": true,
+      "detail": "{'alpaca_news': 148, 'sec_8k': 70}"
     },
     {
       "check": "News sources error-free",
@@ -120,7 +108,7 @@
     {
       "check": "Noise filter removes roundups/recaps",
       "pass": true,
-      "detail": "147 -> 45 items"
+      "detail": "218 -> 45 items"
     },
     {
       "check": "LLM made the decisions (not the fallback)",
@@ -170,7 +158,7 @@
     {
       "check": "Broker accepts and cancels an order (limit $1, never fills)",
       "pass": true,
-      "detail": "order 641f0da3 final status canceled"
+      "detail": "order 92e952c9 final status canceled"
     },
     {
       "check": "Email understood: \"From now on no single stock may be more than 5% of the ...\"",
@@ -213,6 +201,6 @@
       "detail": ""
     }
   ],
-  "passed": 24,
-  "failed": 2
+  "passed": 25,
+  "failed": 1
 }
