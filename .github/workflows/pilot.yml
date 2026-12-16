@@ -42,7 +42,7 @@ jobs:
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
       LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
       LLM_MODEL: ${{ vars.LLM_MODEL }}
-      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'Anchorline Pilot student project (Mesa School)' }}
+      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'AnchorlinePilot research anchorline.pilot.research@gmail.com' }}
       DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
       GH_TOKEN: ${{ github.token }}
       PILOT_START: ${{ vars.PILOT_START || '2026-12-16' }}

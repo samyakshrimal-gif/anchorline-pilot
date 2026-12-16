@@ -71,7 +71,7 @@ def from_alpaca(raw_items):
 def fetch_sec_tickers(session=None):
     s = session or requests
     try:
-        r = s.get(SEC_TICKERS, headers={"User-Agent": SEC_USER_AGENT}, timeout=20)
+        r = s.get(SEC_TICKERS, headers={"User-Agent": SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}, timeout=20)
         r.raise_for_status()
         return {str(v["cik_str"]).zfill(10): v["ticker"].upper() for v in r.json().values()}
     except Exception:
@@ -122,15 +122,13 @@ def parse_sec_atom(xml_text, cik_to_ticker, since: datetime):
 
 
 def fetch_sec_8k(since, session=None):
+    """Raises on failure so the run log shows why SEC returned nothing."""
     s = session or requests
     tickers = fetch_sec_tickers(s)
     if not tickers:
-        return []
-    try:
-        r = s.get(SEC_8K_FEED, headers={"User-Agent": SEC_USER_AGENT}, timeout=20)
-        r.raise_for_status()
-    except Exception:
-        return []
+        raise RuntimeError("SEC ticker map unavailable (check User-Agent / rate limit)")
+    r = s.get(SEC_8K_FEED, headers={"User-Agent": SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}, timeout=20)
+    r.raise_for_status()
     return parse_sec_atom(r.text, tickers, since)
 
 
