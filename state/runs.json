@@ -323,5 +323,21 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-16T14:44:42+00:00",
+    "et": "2026-12-16 09:44",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "equity": 100000.0,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
   }
 ]
