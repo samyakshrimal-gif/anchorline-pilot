@@ -3166,5 +3166,16 @@
     "action": "buy",
     "reason": "CFO Celso L. Goncalves Jr. purchased 50,000 shares of company stock, signaling insider confidence.",
     "why_not": "score 0.56 below bar 0.62"
+  },
+  {
+    "at": "2026-12-16T19:28:27+00:00",
+    "symbol": "AIN",
+    "source": "sec_8k",
+    "headline": "ALBANY INNOVATIVE MATERIALS, INC. /DE/ 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine management changes do not guarantee an immediate upside price move.",
+    "why_not": "analyst: skip"
   }
 ]
