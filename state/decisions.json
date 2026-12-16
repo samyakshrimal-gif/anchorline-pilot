@@ -2308,5 +2308,203 @@
     "action": "skip",
     "reason": "Vague filing lacking material details.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "DPC",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Adjusts Price Target on DPC Holdings PLC",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-dpc-holdings-plc-to-42-from-47-maintains-equalweight-ratin-ce7850dcd888f124",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Analyst price target cut.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "EG",
+    "source": "alpaca_news",
+    "headline": "Citigroup Adjusts Price Target on Everest Group, Ltd.",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-everest-to-435-from-445-ce7850dcd88df424",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Analyst price target lowered.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "RNR",
+    "source": "alpaca_news",
+    "headline": "BofA Securities Adjusts RenaissanceRe Price Target to $466",
+    "url": "https://www.marketscreener.com/news/renaissancere-seen-stepping-up-buybacks-as-property-catastrophe-renewals-ease-bofa-says-ce7850dcda8ff123",
+    "score": 0.27,
+    "action": "skip",
+    "reason": "Analyst price target change.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "GLNG",
+    "source": "alpaca_news",
+    "headline": "Golar LNG Closes $960 Million Refinancing for FLNG Hilli",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422578/0/en/golar-lng-closes-960-million-flng-hilli-refinancing.html",
+    "score": 0.335,
+    "action": "skip",
+    "reason": "Refinancing deal is standard financial management.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "IAG",
+    "source": "alpaca_news",
+    "headline": "UK Aviation Regulator Proposes Heathrow Fee Cap Below Airport's Demands",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/nachrichten/UBERBLICK-am-Morgen-Konjunktur-Zentralbanken-Politik-54957203/?utm_medium=RSS&utm_source=googlenews&utm_content=20261216",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Negative regulatory fee cap proposal.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "SBRY",
+    "source": "alpaca_news",
+    "headline": "Sainsbury's Appoints Kingfisher plc Chair as Chair-Elect",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/sainsbury-s-ernennt-vorsitzende-von-kingfisher-plc-zur-kuenftigen-vorsitzenden-ce7850dcdb8af022",
+    "score": 0.205,
+    "action": "skip",
+    "reason": "Routine chair appointment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "ISP",
+    "source": "alpaca_news",
+    "headline": "Intesa Sanpaolo Initiates Coverage on DNB",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_301fc918-4c3d-4420-95be-f27badc4eed3",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Neutral coverage initiation.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "EZJ",
+    "source": "alpaca_news",
+    "headline": "Apollo's Bid for easyJet Expected to Receive EU Competition Approval",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Ftesla-ansoker-om-tillstand-for-forarlosa-tester-2026-12-16",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Move today exceeds threshold limit.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "EMG",
+    "source": "alpaca_news",
+    "headline": "Man Group PLC Discloses Interest in Vesuvius plc",
+    "url": "https://pluang.com/en/news-feed/man-group-ungkap-penjualan-saham-vesuvius-dalam-tawaran-akuisisi",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure, not material for short-term gains.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "PSO",
+    "source": "alpaca_news",
+    "headline": "Pearson Hosts Roundtable on AI in Education",
+    "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Roundtable discussion event, lacking material financial impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "JD.",
+    "source": "alpaca_news",
+    "headline": "JD Sports Fashion Shares Decline Amid FTSE 100 Market Weakness",
+    "url": "https://www.finanzen.at/nachrichten/aktien/ftse-100-retreats-0-77percent-on-rate-hike-caution-sector-weakness-1036843915",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Broad market decline recap, not a specific company catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "INF",
+    "source": "alpaca_news",
+    "headline": "Technomic, an Informa Company, Launches Ignite AI MCP",
+    "url": "https://www.einpresswire.com/article/962532433/technomic-launches-ignite-ai-mcp-to-bring-foodservice-data-into-the-ai-tools-teams-already-use",
+    "score": 0.27,
+    "action": "skip",
+    "reason": "Product launch is minor relative to Informa's large scale.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "KRX",
+    "source": "alpaca_news",
+    "headline": "Kingspan Announces Primary Sponsorship of Alex Dunne for 2027 IndyCar Season",
+    "url": "https://www.prnewswire.com/es/comunicados-de-prensa/kingspan-apoya-al-campeon-de-formula-2-de-2026-alex-dunne-en-su-paso-a-la-indycar-para-la-temporada-2027-302968170.html",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Sponsorship announcement has negligible financial impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "MRO",
+    "source": "alpaca_news",
+    "headline": "Ninety One UK Limited Discloses Position in Melrose Industries PLC",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70401226-ninety-one-uk-limited-form-8-3-melrose-industries-plc-008.htm",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Standard position disclosure filing.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "SCT",
+    "source": "alpaca_news",
+    "headline": "Softcat plc Announces Results of Annual General Meeting",
+    "url": "https://www.investegate.co.uk/announcement/rns/softcat--sct/result-of-agm/9929289",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Routine AGM results passage.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "OR",
+    "source": "alpaca_news",
+    "headline": "L'Or\u00e9al to Acquire 10% Stake in Giorgio Armani",
+    "url": "https://www.marketscreener.com/news/giorgio-armani-sells-15-stake-to-l-oreal-essilorluxottica-heirs-ce7850dcda80f32d",
+    "score": 0.335,
+    "action": "skip",
+    "reason": "Minority stake acquisition by L'Or\u00e9al is a strategic investment rather than a major immediate value driver.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "IMB",
+    "source": "alpaca_news",
+    "headline": "Altria and Japan Tobacco Increase Takeover Offer for Imperial Brands",
+    "url": "https://www.marketscreener.com/news/altria-japan-tobacco-raise-latest-offer-for-imperial-brands-to-about-48-per-share-ce7850dcda89f521",
+    "score": 0.66,
+    "action": "buy",
+    "reason": "Altria and Japan Tobacco submitted an increased cash takeover offer.",
+    "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-16T18:04:00+00:00",
+    "symbol": "HTWS",
+    "source": "alpaca_news",
+    "headline": "Helios Towers Raises Full-Year Guidance Following Record Leasing Activity",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_72e20c29-f47a-4efd-8347-9d16af5b59cc",
+    "score": 0.6275,
+    "action": "buy",
+    "reason": "Helios Towers raised full-year financial guidance following record mobile tower leasing activity.",
+    "why_not": "not a tradable listed US stock"
   }
 ]
