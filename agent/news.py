@@ -68,14 +68,34 @@ def from_alpaca(raw_items):
     return out
 
 
+LAST_ERR = {}
+
+
 def fetch_sec_tickers(session=None):
+    """CIK -> ticker map. Cached in state/ for a day so SEC is asked at most once a day
+    (re-downloading it every run gets the shared GitHub runner IPs rate-limited)."""
+    import json, time
+    from .config import STATE
+    cache = STATE / "sec_tickers.json"
+    try:
+        if cache.exists() and time.time() - cache.stat().st_mtime < 86400:
+            return json.load(open(cache))
+    except Exception:
+        pass
     s = session or requests
     try:
-        r = s.get(SEC_TICKERS, headers={"User-Agent": SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}, timeout=20)
-        r.raise_for_status()
-        return {str(v["cik_str"]).zfill(10): v["ticker"].upper() for v in r.json().values()}
+        r = s.get(SEC_TICKERS, headers={"User-Agent": SEC_USER_AGENT}, timeout=20)
+        if r.status_code != 200:
+            LAST_ERR["sec_tickers"] = f"HTTP {r.status_code}"
+            raise ValueError(r.status_code)
+        m = {str(v["cik_str"]).zfill(10): v["ticker"].upper() for v in r.json().values()}
+        json.dump(m, open(cache, "w"))
+        return m
     except Exception:
-        return {}
+        try:
+            return json.load(open(cache))          # stale is better than nothing
+        except Exception:
+            return {}
 
 
 def parse_sec_atom(xml_text, cik_to_ticker, since: datetime):
@@ -126,8 +146,8 @@ def fetch_sec_8k(since, session=None):
     s = session or requests
     tickers = fetch_sec_tickers(s)
     if not tickers:
-        raise RuntimeError("SEC ticker map unavailable (check User-Agent / rate limit)")
-    r = s.get(SEC_8K_FEED, headers={"User-Agent": SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}, timeout=20)
+        raise RuntimeError(f"SEC ticker map unavailable ({LAST_ERR.get('sec_tickers', 'no response')})")
+    r = s.get(SEC_8K_FEED, headers={"User-Agent": SEC_USER_AGENT}, timeout=20)
     r.raise_for_status()
     return parse_sec_atom(r.text, tickers, since)
 
@@ -191,6 +211,10 @@ def gather(broker, since: datetime, seen: set, blocked_sources=()):
             items += fetch_fed(since)
         except Exception as e:
             errors["fed_press"] = str(e)[:200]
+    raw = {}
+    for it in items:
+        raw[it["source"]] = raw.get(it["source"], 0) + 1
+    LAST_ERR["raw_counts"] = raw
     fresh, ids = [], set()
     for it in items:
         if it["id"] in seen or it["id"] in ids or not it["headline"]:

@@ -157,6 +157,8 @@ def main():
                 items, errs = news.gather(b, since - timedelta(minutes=10), seen, rules.get("blocked_sources", []))
                 if errs:
                     log.append(f"news source errors: {errs}")
+                summary["news_raw"] = {**news.LAST_ERR.get("raw_counts", {}), "unseen": len(items),
+                                       "window_from": (since - timedelta(minutes=10)).isoformat(timespec="seconds")}
                 items = scoring.prefilter(items)
                 summary["news_items"] = len(items)
                 if items:
