@@ -12,7 +12,9 @@ from .config import LLM_API_KEY, LLM_BASE_URL, LLM_MODEL, LLM_PRICE_PER_M, LLM_P
 
 # If the configured model is retired (404), try these in order and remember the one that works.
 FALLBACK_MODELS = {
-    "gemini": ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest"],
+    # Gemma runs on the same free key with a far larger daily quota: the last-resort model.
+    "gemini": ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest",
+               "gemma-3-27b-it"],
     "groq": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"],
 }
 _models = [LLM_MODEL] + [m for m in FALLBACK_MODELS.get(LLM_PROVIDER, []) if m != LLM_MODEL]
@@ -40,14 +42,22 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
     s = session or requests
     deadline = deadline or (time.monotonic() + 100)
     last = None
+    exhausted = _exhausted_today()
     for model in list(_models):
-        gen = {"temperature": temperature, "maxOutputTokens": max(max_tokens, 1024),
-               "responseMimeType": "application/json"}
-        if "2.5-flash" in model:
-            gen["thinkingConfig"] = {"thinkingBudget": 0}     # fast, no hidden reasoning tokens
-        body = {"systemInstruction": {"parts": [{"text": system}]},
-                "contents": [{"role": "user", "parts": [{"text": user}]}],
-                "generationConfig": gen}
+        if model in exhausted:
+            continue
+        gen = {"temperature": temperature, "maxOutputTokens": max(max_tokens, 1024)}
+        if model.startswith("gemma"):
+            # Gemma takes no system instruction or JSON mode: fold both into the prompt.
+            body = {"contents": [{"role": "user", "parts": [{"text": system + "\n\nRespond with JSON only.\n\n" + user}]}],
+                    "generationConfig": gen}
+        else:
+            gen["responseMimeType"] = "application/json"
+            if "2.5-flash" in model:
+                gen["thinkingConfig"] = {"thinkingBudget": 0}     # fast, no hidden reasoning tokens
+            body = {"systemInstruction": {"parts": [{"text": system}]},
+                    "contents": [{"role": "user", "parts": [{"text": user}]}],
+                    "generationConfig": gen}
         for attempt in range(2):
             remaining = deadline - time.monotonic()
             if remaining < 5:
@@ -70,6 +80,8 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
             if r.status_code == 429 and "quota" in r.text.lower():
                 last = f"{model}: daily/minute quota used up"
                 ERRORS.append(last)
+                if "PerDay" in r.text or "per day" in r.text.lower():
+                    _mark_exhausted(model)              # skip it until Google's daily reset
                 break                                   # move straight to the next model
             if r.status_code in (429, 500, 503):
                 last = f"{model}: {r.status_code} {r.text[:120]}"
@@ -98,6 +110,38 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
                 ERRORS.append(last + " " + text[:100])
                 break
     raise LLMError(f"Gemini failed: {last}")
+
+
+def _quota_file():
+    from .config import STATE
+    return STATE / "llm_quota.json"
+
+
+def _quota_day():
+    # Google's free-tier daily quotas reset at midnight Pacific time.
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+
+
+def _exhausted_today():
+    try:
+        d = json.load(open(_quota_file()))
+        return {m for m, day in d.items() if day == _quota_day()}
+    except Exception:
+        return set()
+
+
+def _mark_exhausted(model):
+    try:
+        try:
+            d = json.load(open(_quota_file()))
+        except Exception:
+            d = {}
+        d[model] = _quota_day()
+        json.dump(d, open(_quota_file(), "w"))
+    except Exception:
+        pass
 
 
 def chat_json(system, user, max_tokens=4000, temperature=0.2, retries=3, session=None, budget_s=100):
