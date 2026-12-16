@@ -67,6 +67,10 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
             if r.status_code == 404:
                 last = f"{model}: 404"
                 break
+            if r.status_code == 429 and "quota" in r.text.lower():
+                last = f"{model}: daily/minute quota used up"
+                ERRORS.append(last)
+                break                                   # move straight to the next model
             if r.status_code in (429, 500, 503):
                 last = f"{model}: {r.status_code} {r.text[:120]}"
                 ERRORS.append(last)

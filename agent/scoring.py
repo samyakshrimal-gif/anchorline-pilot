@@ -67,7 +67,7 @@ Return JSON: {{"decisions": [{{"id": str, "symbol": str, "action": "buy"|"skip",
 Include every item id exactly once."""
 
 
-def prefilter(items, max_items=45):
+def prefilter(items, max_items=30):
     keep = [it for it in items if not NOISE.search(it["headline"])]
     keep.sort(key=lambda it: it.get("published") or "", reverse=True)
     return keep[:max_items]
