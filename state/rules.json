@@ -23,5 +23,6 @@
   "report_time_et": "08:45",
   "target_completed_trades": 20,
   "extra_instructions": [],
-  "pilot_end_date": ""
+  "pilot_end_date": "",
+  "trade_target_date": ""
 }
