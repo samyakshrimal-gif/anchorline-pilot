@@ -1013,5 +1013,37 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-16T19:07:49+00:00",
+    "et": "2026-12-16 14:07",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 131,
+      "sec_8k": 1,
+      "unseen": 132,
+      "window_from": "2026-12-16T18:48:47+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100023.58,
+    "ok": true,
+    "llm": {
+      "calls": 20,
+      "failures": 0,
+      "prompt_tokens": 9031,
+      "completion_tokens": 7399,
+      "errors": [
+        "gemini-3-flash-preview: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-3-flash-preview: unparseable JSON {\n  \"decisions\": [\n    {\n      \"id\": \"alp-145818817\",\n      \"symbol\": \"WT\",\n      \"action\": \"skip\",\n",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-3-flash-preview: unparseable JSON {\n  \"decisions\": [\n    {\n      \"id\": \"alp-145817494\",\n      \"symbol\": \"QBTS\",\n      \"action\": \"buy\","
+      ]
+    },
+    "log": []
   }
 ]
