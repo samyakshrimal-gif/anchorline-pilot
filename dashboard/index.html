@@ -7,7 +7,7 @@
 <main>
   <div id="health"></div>
   <div class="kpis" id="kpis"></div>
-  <div class="card"><h2>Portfolio value</h2><p class="note">Every run (about every 15 minutes in market hours). Dashed line is the $100,000 start.</p><div id="eq"></div></div>
+  <div class="card"><h2>Portfolio value</h2><p class="note">Every run (about every 10 minutes in market hours). Dashed line is the $100,000 start.</p><div id="eq"></div></div>
   <div class="card"><h2>Profit or loss per completed trade</h2><p class="note">Blue gained, red lost. Hover a bar for the exit reason.</p><div id="bars"></div></div>
   <div class="card"><h2>Open positions</h2><p class="note">Each has a broker-side stop-loss and take-profit, and must exit within 3 trading days.</p><div class="scroll" id="open"></div></div>
   <div class="card"><h2>Every trade and its reason</h2><p class="note">Newest first. Follow the news link to check the reason against the source.</p><div class="scroll" id="trades"></div></div>
@@ -82,7 +82,7 @@ async function render() {
   $("#decisions").innerHTML = dec.length ? `<table><tr><th>Stock</th><th>Headline</th><th>Why not</th></tr>${dec.map(d => `<tr><td>${esc(d.symbol)}</td><td><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc((d.headline || "").slice(0, 90))}</a></td><td>${esc(d.why_not)}${d.reason ? `<br><span class="muted">${esc(d.reason.slice(0, 140))}</span>` : ""}</td></tr>`).join("")}</table>` : `<p class="muted">Nothing evaluated yet.</p>`;
 
   const rp = (D.reports || []).slice().reverse();
-  $("#reports").innerHTML = rp.length ? rp.map(r => `<details><summary>${ist(r.at)} · ${esc(r.subject)}</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text)}</pre></details>`).join("") : `<p class="muted">First report goes out at 19:15 IST on the next trading day.</p>`;
+  $("#reports").innerHTML = rp.length ? rp.map(r => `<details><summary>${ist(r.at)} · ${esc(r.subject)}</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text)}</pre></details>`).join("") : `<p class="muted">First report goes out at about 19:15 IST, before the US open.</p>`;
 
   const runs = D.runs.slice(-25).reverse();
   $("#runs").innerHTML = `<table><tr><th>Run</th><th>NY time</th><th>OK</th><th>News</th><th>Opened</th><th>Decided by</th><th>Notes</th></tr>${runs.map(r => `<tr><td>${ist(r.at)}</td><td>${esc(r.et)}</td><td>${r.ok ? "✓" : "✗ " + esc(r.error || "")}</td><td>${r.news_items ?? "–"}</td><td>${esc((r.opened || []).join(", "))}</td><td>${esc(r.decided_by || "")}</td><td class="muted">${esc((r.log || []).slice(-2).join(" | ").slice(0, 200))}</td></tr>`).join("")}</table>`;
