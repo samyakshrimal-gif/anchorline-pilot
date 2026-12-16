@@ -388,5 +388,24 @@
     "log": [
       "news source errors: {'sec_8k': 'SEC ticker map unavailable (check User-Agent / rate limit)'}"
     ]
+  },
+  {
+    "at": "2026-12-16T15:12:33+00:00",
+    "et": "2026-12-16 10:12",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_items": 0,
+    "equity": 100087.78,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": [
+      "news source errors: {'sec_8k': 'SEC ticker map unavailable (check User-Agent / rate limit)'}"
+    ]
   }
 ]
