@@ -639,5 +639,38 @@
     "log": [
       "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
     ]
+  },
+  {
+    "at": "2026-12-16T16:45:22+00:00",
+    "et": "2026-12-16 11:45",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 56,
+      "unseen": 26,
+      "window_from": "2026-12-16T16:26:10+00:00"
+    },
+    "news_items": 26,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 99833.18,
+    "ok": true,
+    "llm": {
+      "calls": 15,
+      "failures": 1,
+      "prompt_tokens": 2933,
+      "completion_tokens": 1085,
+      "errors": [
+        "discovered fallback models: ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview']",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: ReadTimeout",
+        "batch 1: time budget used up (last: gemini-flash-lite-latest: ReadTimeout)",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": [
+      "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
+    ]
   }
 ]
