@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
-    "wins": 2.4,
-    "losses": 3.6,
-    "trades": 1,
-    "pnl": -257.07,
+    "wins": 6.363000000000001,
+    "losses": 6.1535,
+    "trades": 8,
+    "pnl": -31.54,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -12,9 +12,65 @@
         "pnl_pct": -4.32,
         "trust_before": 0.6,
         "trust_after": 0.4
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-AMD",
+        "symbol": "AMD",
+        "pnl_pct": 5.202,
+        "trust_before": 0.4,
+        "trust_after": 0.55
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-CLBT",
+        "symbol": "CLBT",
+        "pnl_pct": 0.182,
+        "trust_before": 0.55,
+        "trust_after": 0.581
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-GILD",
+        "symbol": "GILD",
+        "pnl_pct": -0.621,
+        "trust_before": 0.581,
+        "trust_after": 0.531
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-RCL",
+        "symbol": "RCL",
+        "pnl_pct": -0.361,
+        "trust_before": 0.531,
+        "trust_after": 0.495
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-AAPL",
+        "symbol": "AAPL",
+        "pnl_pct": 0.412,
+        "trust_before": 0.495,
+        "trust_after": 0.528
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-CRTO",
+        "symbol": "CRTO",
+        "pnl_pct": 0.332,
+        "trust_before": 0.528,
+        "trust_after": 0.556
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-TTC",
+        "symbol": "TTC",
+        "pnl_pct": -1.125,
+        "trust_before": 0.556,
+        "trust_after": 0.508
       }
     ],
-    "trust": 0.4
+    "trust": 0.508
   },
   "sec_8k": {
     "wins": 2.2,
@@ -48,5 +104,97 @@
       }
     ],
     "trust": 0.4
+  },
+  "alpaca_news:contract": {
+    "wins": 5.106,
+    "losses": 2.2805,
+    "trades": 3,
+    "pnl": 297.49,
+    "history": [
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-AMD",
+        "symbol": "AMD",
+        "pnl_pct": 5.202,
+        "trust_before": 0.6,
+        "trust_after": 0.733
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-RCL",
+        "symbol": "RCL",
+        "pnl_pct": -0.361,
+        "trust_before": 0.733,
+        "trust_after": 0.659
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-AAPL",
+        "symbol": "AAPL",
+        "pnl_pct": 0.412,
+        "trust_before": 0.659,
+        "trust_after": 0.691
+      }
+    ],
+    "trust": 0.691
+  },
+  "alpaca_news:m&a": {
+    "wins": 3.6569999999999996,
+    "losses": 1.6,
+    "trades": 2,
+    "pnl": 30.42,
+    "history": [
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-CLBT",
+        "symbol": "CLBT",
+        "pnl_pct": 0.182,
+        "trust_before": 0.6,
+        "trust_after": 0.651
+      },
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-CRTO",
+        "symbol": "CRTO",
+        "pnl_pct": 0.332,
+        "trust_before": 0.651,
+        "trust_after": 0.696
+      }
+    ],
+    "trust": 0.696
+  },
+  "alpaca_news:regulatory": {
+    "wins": 2.4,
+    "losses": 2.4105,
+    "trades": 1,
+    "pnl": -35.89,
+    "history": [
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-GILD",
+        "symbol": "GILD",
+        "pnl_pct": -0.621,
+        "trust_before": 0.6,
+        "trust_after": 0.499
+      }
+    ],
+    "trust": 0.499
+  },
+  "alpaca_news:earnings": {
+    "wins": 2.4,
+    "losses": 2.6625,
+    "trades": 1,
+    "pnl": -66.49,
+    "history": [
+      {
+        "at": "2026-12-16T20:41:43+00:00",
+        "trade_id": "T20261216-TTC",
+        "symbol": "TTC",
+        "pnl_pct": -1.125,
+        "trust_before": 0.6,
+        "trust_after": 0.474
+      }
+    ],
+    "trust": 0.474
   }
 }
