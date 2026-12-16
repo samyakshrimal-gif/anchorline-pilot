@@ -1,72 +1,77 @@
 {
-  "at": "2026-12-16T12:03:11+00:00",
-  "et": "2026-12-16 07:03",
-  "buy_ideas": [],
+  "at": "2026-12-16T12:04:53+00:00",
+  "et": "2026-12-16 07:04",
+  "buy_ideas": [
+    {
+      "symbol": "VALMT",
+      "score": 0.613,
+      "conviction": 0.62,
+      "source_trust": 0.6,
+      "event_type": "contract",
+      "reason": "Rule-based (LLM unavailable): headline matches a 'contract' positive catalyst pattern.",
+      "headline": "Valmet Wins Contract to Deliver Superheater for Finnish Biopower Plant",
+      "url": "https://www.marketscreener.com/news/valmet-wins-contract-to-deliver-superheater-for-finnish-biopower-plant-ce7850dfde8bf224",
+      "source": "alpaca_news"
+    }
+  ],
   "sample_skips": [
+    {
+      "symbol": "KRYS",
+      "headline": "Krystal Biotech, Inc. 8-K: Regulation FD disclosure",
+      "reason": "Rule-based fallback only trades tagged newswire items."
+    },
+    {
+      "symbol": "ACET",
+      "headline": "Adicet Bio, Inc. 8-K: Costs associated with exit or disposal activities; Regulation FD disclosure; Other events",
+      "reason": "Rule-based fallback only trades tagged newswire items."
+    },
     {
       "symbol": "WRT1V",
       "headline": "W\u00e4rtsil\u00e4 to Supply Training Simulators for Disney Cruise Line in Italy",
-      "reason": "Routine supply contract for training simulators is immaterial to W\u00e4rtsil\u00e4's overall revenue."
-    },
-    {
-      "symbol": "VALMT",
-      "headline": "Valmet Wins Contract to Deliver Superheater for Finnish Biopower Plant",
-      "reason": "Replacing a single superheater is a standard small-scale commercial contract with no material financial impact."
+      "reason": "No recognised catalyst pattern."
     },
     {
       "symbol": "STERV",
       "headline": "Change in the composition of Stora Enso's Shareholders' Nomination Board",
-      "reason": "Routine change in the composition of the nomination board carries no price impact."
+      "reason": "No recognised catalyst pattern."
     },
     {
       "symbol": "SAMPO",
       "headline": "Sampo Appoints Tobias van der Meer to Group Executive Committee",
-      "reason": "Internal executive committee appointment is routine and not a stock catalyst."
+      "reason": "No recognised catalyst pattern."
     },
     {
       "symbol": "QBTS",
       "headline": "D-Wave Quantum Inc. 8-K: Regulation FD disclosure",
-      "reason": "Bare Item 7.01 Regulation FD disclosure without disclosed details provides no actionable basis for a trade."
+      "reason": "Rule-based fallback only trades tagged newswire items."
     },
     {
       "symbol": "JSPR",
       "headline": "Jasper Therapeutics, Inc. 8-K: Other events",
-      "reason": "Item 8.01 8-K lacks descriptive details in the filing summary, and the stock is already up over 7%."
+      "reason": "Rule-based fallback only trades tagged newswire items."
     },
     {
       "symbol": "BKU",
       "headline": "BankUnited, Inc. 8-K: Regulation FD disclosure",
-      "reason": "Item 7.01 Regulation FD filing provides no specific material catalyst in the summary."
-    },
-    {
-      "symbol": "AEE",
-      "headline": "AMEREN CORP 8-K: Departure or appointment of directors or officers",
-      "reason": "Routine Item 5.02 executive/director departure or appointment has no material price catalyst."
+      "reason": "Rule-based fallback only trades tagged newswire items."
     }
   ],
-  "would_open": [
+  "would_open": [],
+  "would_reject": [
     {
-      "symbol": "UNH",
-      "qty": 17,
-      "entry_price": 337.85,
-      "planned_cost": 5743.45,
-      "stop_loss": 324.34,
-      "take_profit": 361.5,
-      "score": 0.73,
-      "reason": "UnitedHealth raised its fiscal year 2026 adjusted earnings guidance and issued an upbeat 2027 outlook, which is a material fundamental catalyst that is not yet priced in.",
-      "news": "https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-stabil-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051"
+      "symbol": "VALMT",
+      "why_not": "score 0.61 below bar 0.62"
     }
   ],
-  "would_reject": [],
   "llm_usage": {
-    "calls": 29,
-    "failures": 5,
-    "prompt_tokens": 4751,
-    "completion_tokens": 4437,
+    "calls": 33,
+    "failures": 6,
+    "prompt_tokens": 652,
+    "completion_tokens": 1275,
     "model_used": "gemini-flash-latest",
     "provider": "gemini",
     "model": "gemini-flash-latest",
-    "list_price_usd": 0.0125,
+    "list_price_usd": 0.0034,
     "actual_usd": 0.0
   },
   "checks": [
@@ -93,12 +98,12 @@
     {
       "check": "News: Alpaca newswire returns items",
       "pass": true,
-      "detail": "{'alpaca_news': 148, 'sec_8k': 70}"
+      "detail": "{'alpaca_news': 148, 'sec_8k': 71}"
     },
     {
       "check": "News: SEC 8-K feed returns items",
       "pass": true,
-      "detail": "{'alpaca_news': 148, 'sec_8k': 70}"
+      "detail": "{'alpaca_news': 148, 'sec_8k': 71}"
     },
     {
       "check": "News sources error-free",
@@ -108,12 +113,12 @@
     {
       "check": "Noise filter removes roundups/recaps",
       "pass": true,
-      "detail": "218 -> 45 items"
+      "detail": "219 -> 45 items"
     },
     {
       "check": "LLM made the decisions (not the fallback)",
-      "pass": true,
-      "detail": "llm"
+      "pass": false,
+      "detail": "rules (LLM error: no batch succeeded)"
     },
     {
       "check": "Every decision has a written reason",
@@ -128,22 +133,22 @@
     {
       "check": "Every proposed trade cites a news link and reason",
       "pass": true,
-      "detail": "1 proposed"
+      "detail": "0 proposed"
     },
     {
       "check": "No proposed position above the per-stock cap",
       "pass": true,
-      "detail": "largest $5,743 vs cap $10,000"
+      "detail": "largest $0 vs cap $10,000"
     },
     {
       "check": "Cash reserve kept after all proposed buys",
       "pass": true,
-      "detail": "cash after $94,257, reserve $10,000"
+      "detail": "cash after $100,000, reserve $10,000"
     },
     {
       "check": "Daily trade limit respected",
       "pass": true,
-      "detail": "1"
+      "detail": "0"
     },
     {
       "check": "Stops and targets set on every trade",
@@ -158,7 +163,7 @@
     {
       "check": "Broker accepts and cancels an order (limit $1, never fills)",
       "pass": true,
-      "detail": "order 92e952c9 final status canceled"
+      "detail": "order ea623e3f final status canceled"
     },
     {
       "check": "Email understood: \"From now on no single stock may be more than 5% of the ...\"",
@@ -167,13 +172,13 @@
     },
     {
       "check": "Email understood: \"Please keep at least 30% of the portfolio in cash from ...\"",
-      "pass": false,
-      "detail": "changes {'extra_instructions': ([], ['Please keep at least 30% of the portfolio in cash from today.'])} actions []"
+      "pass": true,
+      "detail": "changes {'min_cash_pct': (10.0, 30.0), 'extra_instructions': ([], ['Please keep at least 30% of the portfolio in cash from today.'])} actions []"
     },
     {
       "check": "Email understood: \"Stop buying any bank or financial stocks for the rest o...\"",
       "pass": true,
-      "detail": "changes {'extra_instructions': ([], ['Do not buy any bank or financial stocks.'])} actions []"
+      "detail": "changes {'extra_instructions': ([], ['Stop buying any bank or financial stocks for the rest of the pilot.'])} actions []"
     },
     {
       "check": "Email understood: \"Close all open positions now and pause trading until fu...\"",
@@ -191,7 +196,7 @@
       "detail": "sec_8k trust 0.55 -> 0.26 after 3 losses"
     },
     {
-      "check": "Report explains buys with reasons and links",
+      "check": "Report explains a quiet day",
       "pass": true,
       "detail": ""
     },
