@@ -1,13 +1,13 @@
 {
   "max_position_pct": 10.0,
-  "target_position_pct": 5.5,
+  "target_position_pct": 6.0,
   "min_cash_pct": 10.0,
   "max_hold_trading_days": 3,
   "planned_hold_trading_days": 1,
-  "max_new_trades_per_day": 12,
-  "max_open_positions": 15,
+  "max_new_trades_per_day": 10,
+  "max_open_positions": 14,
   "min_conviction": 0.62,
-  "conviction_floor": 0.55,
+  "conviction_floor": 0.6,
   "stop_loss_pct": 4.0,
   "take_profit_pct": 7.0,
   "min_price": 5.0,
@@ -23,6 +23,6 @@
   "report_time_et": "08:45",
   "target_completed_trades": 20,
   "extra_instructions": [],
-  "trade_target_date": "2026-12-17",
+  "trade_target_date": "2026-12-18",
   "pilot_end_date": ""
 }
