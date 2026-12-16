@@ -1,0 +1,26 @@
+{
+  "alpaca_news": {
+    "wins": 2.4,
+    "losses": 1.6,
+    "trades": 0,
+    "pnl": 0.0,
+    "history": [],
+    "trust": 0.6
+  },
+  "sec_8k": {
+    "wins": 2.2,
+    "losses": 1.7999999999999998,
+    "trades": 0,
+    "pnl": 0.0,
+    "history": [],
+    "trust": 0.55
+  },
+  "fed_press": {
+    "wins": 2.0,
+    "losses": 2.0,
+    "trades": 0,
+    "pnl": 0.0,
+    "history": [],
+    "trust": 0.5
+  }
+}

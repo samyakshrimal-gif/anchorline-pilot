@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anchorline Pilot · Owner summary</title>
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
+<body>
+<header><div><h1>Anchorline Capital · Pilot at a glance</h1><div class="sub">Summary for Mr Anand · paper money, 14–18 Dec 2026</div></div><nav id="nav"></nav></header>
+<main>
+  <div class="card">
+    <div class="muted">Portfolio value</div>
+    <div class="big" id="big">–</div>
+    <div id="line" style="font-size:16px;margin-top:4px"></div>
+    <p id="verdict" style="margin:12px 0 0"></p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div class="card"><h2>How the portfolio moved this week</h2><div id="eq"></div></div>
+  <div class="row2">
+    <div class="card"><h2>Best and worst trades</h2><div id="bw"></div></div>
+    <div class="card"><h2>Risk right now</h2><div id="risk"></div></div>
+  </div>
+</main>
+<footer>Paper money only. Not investment advice.</footer>
+<script>
+document.getElementById("nav").innerHTML = nav("owner.html");
+async function render() {
+  const D = await loadAll(), S = summary(D);
+  $("#big").textContent = money(S.equity, 0);
+  $("#line").innerHTML = `<span class="${cls(S.pnl)}">${signed(S.pnl, 0)} (${pct(S.ret)})</span> <span class="muted">since $100,000 on 14 Dec</span>`;
+  const left = S.target - S.closed.length;
+  $("#verdict").innerHTML = `${S.closed.length} trades completed, ${S.wins} profitable. ` +
+    (left > 0 ? `${left} more needed for the committee's minimum of ${S.target}.` : `The committee's minimum of ${S.target} trades is met.`) +
+    ` ${S.open.length} position${S.open.length === 1 ? "" : "s"} open now.`;
+  const best = S.closed.slice().sort((a, b) => b.pnl - a.pnl);
+  $("#kpis").innerHTML = [
+    kpi("Completed trades", `${S.closed.length}`, `target ${S.target}`),
+    kpi("Hit rate", S.closed.length ? Math.round(S.wins / S.closed.length * 100) + "%" : "–", "trades that made money"),
+    kpi("Realised profit", signed(S.realised, 0), "from closed trades", cls(S.realised)),
+    kpi("Cash held", `${(S.cash / S.equity * 100).toFixed(0)}%`, money(S.cash, 0)),
+  ].join("");
+  lineChart($("#eq"), D.equity);
+  $("#bw").innerHTML = best.length ? `<table>${[...best.slice(0, 3), ...best.slice(-3).reverse()].filter((v, i, a) => a.indexOf(v) === i).map(t => `<tr><td><b>${esc(t.symbol)}</b></td><td class="num ${cls(t.pnl)}">${signed(t.pnl, 0)} (${pct(t.pnl_pct)})</td><td class="muted">${esc(t.event_type)}</td></tr>`).join("")}</table>` : `<p class="muted">No completed trades yet.</p>`;
+  const open = D.trades.filter(t => t.status === "open");
+  const largest = open.map(t => ({ s: t.symbol, v: (t.last_price || t.entry_price) * t.qty })).sort((a, b) => b.v - a.v)[0];
+  const cap = (D.rules && D.rules.max_position_pct) || 10;
+  $("#risk").innerHTML = `<table>
+    <tr><td>Largest single stock</td><td class="num">${largest ? `${esc(largest.s)} ${(largest.v / S.equity * 100).toFixed(1)}%` : "none"}</td><td class="muted">limit ${cap}%</td></tr>
+    <tr><td>Cash</td><td class="num">${(S.cash / S.equity * 100).toFixed(0)}%</td><td class="muted">never below ${(D.rules && D.rules.min_cash_pct) || 10}%</td></tr>
+    <tr><td>Open positions</td><td class="num">${open.length}</td><td class="muted">each with a stop-loss</td></tr>
+    <tr><td>Status</td><td colspan="2">${D.rules && D.rules.trading_paused ? "Trading paused on instruction" : "Running on its own"}</td></tr></table>`;
+}
+render(); setInterval(render, 60000);
+</script>
+</body></html>

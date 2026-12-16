@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anchorline Pilot · Investment head</title>
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
+<body>
+<header><div><h1>Anchorline Capital · News-driven pilot</h1><div class="sub">Paper trading, Alpaca · 14–18 Dec 2026 · full view for the investment head</div></div><nav id="nav"></nav></header>
+<main>
+  <div id="health"></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="card"><h2>Portfolio value</h2><p class="note">Every run (about every 15 minutes in market hours). Dashed line is the $100,000 start.</p><div id="eq"></div></div>
+  <div class="card"><h2>Profit or loss per completed trade</h2><p class="note">Blue gained, red lost. Hover a bar for the exit reason.</p><div id="bars"></div></div>
+  <div class="card"><h2>Open positions</h2><p class="note">Each has a broker-side stop-loss and take-profit, and must exit within 3 trading days.</p><div class="scroll" id="open"></div></div>
+  <div class="card"><h2>Every trade and its reason</h2><p class="note">Newest first. Follow the news link to check the reason against the source.</p><div class="scroll" id="trades"></div></div>
+  <div class="row2">
+    <div class="card"><h2>Cost of running the system, per day</h2><p class="note">Free-tier LLM, GitHub Actions and Vercel: actual spend is $0. List price shows what the same tokens would cost on a paid tier.</p><div id="costs"></div></div>
+    <div class="card"><h2>Source trust (learned)</h2><p class="note">Starts from a prior and moves after every closed trade. A source that keeps leading the system wrong needs more conviction to clear the bar.</p><div id="sources"></div></div>
+  </div>
+  <div class="card"><h2>Changes to the pilot's conditions</h2><p class="note">Applied only from the authorised, verified address. Each shows the email it came from.</p><div class="scroll" id="changes"></div></div>
+  <div class="card"><h2>Current rules</h2><div class="scroll" id="rules"></div></div>
+  <div class="row2">
+    <div class="card"><h2>Emails received</h2><div class="scroll" id="emails"></div></div>
+    <div class="card"><h2>Recent news not traded</h2><p class="note">Why the system passed. Quiet days are visible here.</p><div class="scroll" id="decisions"></div></div>
+  </div>
+  <div class="card"><h2>Evening reports sent</h2><div id="reports"></div></div>
+  <div class="card"><h2>System runs</h2><div class="scroll" id="runs"></div></div>
+</main>
+<footer>Paper money only. Not investment advice. Data refreshes every 60 seconds.</footer>
+<script>
+document.getElementById("nav").innerHTML = nav("index.html");
+async function render() {
+  const D = await loadAll(), S = summary(D);
+  $("#health").innerHTML = healthBanner(D);
+  const todayCost = Object.entries(D.costs || {}).sort().at(-1);
+  $("#kpis").innerHTML = [
+    kpi("Portfolio value", money(S.equity), `${signed(S.pnl)} (${pct(S.ret)})`, cls(S.pnl)),
+    kpi("Cash", money(S.cash, 0), `${(S.cash / S.equity * 100).toFixed(0)}% of portfolio`),
+    kpi("Completed trades", `${S.closed.length} / ${S.target}`, `${S.wins} winners${S.closed.length ? ", " + Math.round(S.wins / S.closed.length * 100) + "% hit rate" : ""}`),
+    kpi("Realised P&L", signed(S.realised), "closed trades only", cls(S.realised)),
+    kpi("Open positions", S.open.length, S.open.map(t => t.symbol).join(", ") || "none"),
+    kpi("Cost today", todayCost ? money(todayCost[1].total_usd || 0) : "$0.00", todayCost ? `${todayCost[1].llm_calls} LLM calls, ${todayCost[1].runs} runs` : ""),
+  ].join("");
+  lineChart($("#eq"), D.equity);
+  pnlBars($("#bars"), S.closed.slice().sort((a, b) => (a.exit_time || "").localeCompare(b.exit_time || "")));
+
+  const newsCell = t => `<td class="reason">${esc(t.reason)}<span class="src"><a href="${esc(t.news.url)}" target="_blank" rel="noopener">${esc(t.news.headline)}</a> · ${esc(t.news.source)} · ${ist(t.news.published)}${(t.supporting_news || []).length ? ` · +${t.supporting_news.length} supporting` : ""}</span></td>`;
+  $("#open").innerHTML = S.open.length ? `<table><tr><th>Stock</th><th>Bought</th><th class="num">Qty</th><th class="num">Entry</th><th class="num">Now</th><th class="num">Unrealised</th><th class="num">Stop / Target</th><th>Reason and news</th></tr>
+    ${S.open.map(t => `<tr><td><b>${esc(t.symbol)}</b></td><td>${ist(t.entry_filled_at || t.entry_time)}</td><td class="num">${t.qty}</td><td class="num">${money(t.entry_price)}</td><td class="num">${t.last_price ? money(t.last_price) : "–"}</td><td class="num ${cls(t.unrealised_pl || 0)}">${t.unrealised_pl != null ? signed(t.unrealised_pl) : "–"}</td><td class="num">${money(t.stop_loss)} / ${money(t.take_profit)}</td>${newsCell(t)}</tr>`).join("")}</table>` : `<p class="muted">No open positions.</p>`;
+
+  const all = D.trades.filter(t => t.status !== "dry_run").slice().sort((a, b) => (b.entry_time || "").localeCompare(a.entry_time || ""));
+  $("#trades").innerHTML = all.length ? `<table><tr><th>Stock</th><th>Status</th><th>Entry</th><th>Exit</th><th class="num">P&amp;L</th><th class="num">Score</th><th>Reason and news</th></tr>
+    ${all.map(t => `<tr><td><b>${esc(t.symbol)}</b><br><span class="pill">${esc(t.event_type)}</span></td>
+      <td>${esc(t.status)}${t.exit_reason ? `<br><span class="muted">${esc(t.exit_reason)}</span>` : ""}</td>
+      <td>${ist(t.entry_filled_at || t.entry_time)}<br>${t.qty} @ ${money(t.entry_price)}</td>
+      <td>${t.exit_time ? ist(t.exit_time) + "<br>@ " + money(t.exit_price) : "–"}</td>
+      <td class="num ${cls(t.pnl || 0)}">${t.pnl != null ? signed(t.pnl) + "<br>" + pct(t.pnl_pct) : "–"}</td>
+      <td class="num">${(t.score || 0).toFixed(2)}<br><span class="muted">conv ${(t.conviction || 0).toFixed(2)} · trust ${(t.source_trust || 0).toFixed(2)}</span></td>
+      ${newsCell(t)}</tr>`).join("")}</table>` : `<p class="muted">No trades yet.</p>`;
+
+  const costs = Object.entries(D.costs || {}).sort().reverse();
+  $("#costs").innerHTML = costs.length ? `<table><tr><th>Day (NY)</th><th class="num">Runs</th><th class="num">LLM calls</th><th class="num">Tokens</th><th class="num">List price</th><th class="num">Actual</th></tr>
+    ${costs.map(([d, c]) => `<tr><td>${d}</td><td class="num">${c.runs}</td><td class="num">${c.llm_calls}</td><td class="num">${(c.tokens || 0).toLocaleString()}</td><td class="num">${money(c.llm_list_usd || 0, 3)}</td><td class="num"><b>${money(c.total_usd || 0)}</b></td></tr>`).join("")}</table><p class="note">Model: ${esc((costs[0][1] || {}).model || "")}</p>` : `<p class="muted">No runs yet.</p>`;
+
+  const src = Object.entries(D.sources || {}).sort((a, b) => a[0].localeCompare(b[0]));
+  $("#sources").innerHTML = src.length ? `<table><tr><th>Source</th><th class="num">Trust</th><th class="num">Trades</th><th class="num">P&amp;L</th><th>Last change</th></tr>
+    ${src.map(([k, v]) => { const h = (v.history || []).at(-1); const tr = v.trust ?? v.wins / (v.wins + v.losses);
+      return `<tr><td>${esc(k)}</td><td class="num">${tr.toFixed(2)}</td><td class="num">${v.trades}</td><td class="num ${cls(v.pnl)}">${signed(v.pnl || 0, 0)}</td><td>${h ? `${h.trust_before.toFixed(2)} → ${h.trust_after.toFixed(2)} after ${esc(h.symbol)}` : "<span class='muted'>prior</span>"}</td></tr>`; }).join("")}</table>` : "";
+
+  const ch = (D.rule_changes || []).slice().reverse();
+  $("#changes").innerHTML = ch.length ? `<table><tr><th>When</th><th>Email</th><th>What changed</th></tr>
+    ${ch.map(c => `<tr><td>${ist(c.at)}</td><td>${esc(c.subject)}<br><span class="muted">${esc((c.email_excerpt || "").slice(0, 220))}</span></td>
+      <td>${esc(c.summary || "")}<br>${Object.entries(c.after || {}).map(([k, v]) => `<span class="pill">${esc(k)}: ${esc(JSON.stringify(c.before[k]))} → ${esc(JSON.stringify(v))}</span>`).join(" ")}${c.extra_instruction ? `<br><span class="muted">Standing instruction: ${esc(c.extra_instruction)}</span>` : ""}</td></tr>`).join("")}</table>` : `<p class="muted">No changes received yet. The pilot runs on its original rules.</p>`;
+
+  const R = D.rules || {};
+  const show = ["max_position_pct", "target_position_pct", "min_cash_pct", "max_hold_trading_days", "planned_hold_trading_days", "max_new_trades_per_day", "max_open_positions", "min_conviction", "stop_loss_pct", "take_profit_pct", "trading_paused", "blocked_symbols", "blocked_sources", "report_time_et"];
+  $("#rules").innerHTML = `<table>${show.filter(k => k in R).map(k => `<tr><td>${esc(k)}</td><td>${esc(JSON.stringify(R[k]))}</td></tr>`).join("")}
+    ${(R.extra_instructions || []).map(x => `<tr><td>standing instruction</td><td>${esc(x)}</td></tr>`).join("")}</table>`;
+
+  const em = (D.emails || []).slice().reverse();
+  $("#emails").innerHTML = em.length ? `<table><tr><th>When</th><th>From</th><th>Subject</th><th>Handled</th></tr>${em.map(e => `<tr><td>${ist(e.received_run)}</td><td>${esc(e.from)}</td><td>${esc(e.subject)}</td><td>${esc(e.handled)}</td></tr>`).join("")}</table>` : `<p class="muted">No emails yet.</p>`;
+
+  const dec = (D.decisions || []).slice(-40).reverse();
+  $("#decisions").innerHTML = dec.length ? `<table><tr><th>Stock</th><th>Headline</th><th>Why not</th></tr>${dec.map(d => `<tr><td>${esc(d.symbol)}</td><td><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc((d.headline || "").slice(0, 90))}</a></td><td>${esc(d.why_not)}${d.reason ? `<br><span class="muted">${esc(d.reason.slice(0, 140))}</span>` : ""}</td></tr>`).join("")}</table>` : `<p class="muted">Nothing evaluated yet.</p>`;
+
+  const rp = (D.reports || []).slice().reverse();
+  $("#reports").innerHTML = rp.length ? rp.map(r => `<details><summary>${ist(r.at)} · ${esc(r.subject)}</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text)}</pre></details>`).join("") : `<p class="muted">First report goes out at 19:15 IST on the next trading day.</p>`;
+
+  const runs = D.runs.slice(-25).reverse();
+  $("#runs").innerHTML = `<table><tr><th>Run</th><th>NY time</th><th>OK</th><th>News</th><th>Opened</th><th>Decided by</th><th>Notes</th></tr>${runs.map(r => `<tr><td>${ist(r.at)}</td><td>${esc(r.et)}</td><td>${r.ok ? "✓" : "✗ " + esc(r.error || "")}</td><td>${r.news_items ?? "–"}</td><td>${esc((r.opened || []).join(", "))}</td><td>${esc(r.decided_by || "")}</td><td class="muted">${esc((r.log || []).slice(-2).join(" | ").slice(0, 200))}</td></tr>`).join("")}</table>`;
+}
+render(); setInterval(render, 60000);
+</script>
+</body></html>

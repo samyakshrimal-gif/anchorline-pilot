@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anchorline Pilot · Family view</title>
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
+<body>
+<header><div><h1>Anchorline Capital · Your family's share</h1><div class="sub">For the family's point of contact · paper-money pilot, 14–18 Dec 2026</div></div><nav id="nav"></nav></header>
+<main>
+  <div class="card" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <label for="fam" class="muted">Family</label><select id="fam"></select>
+    <span class="muted" id="share"></span>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div class="card"><h2>Value of your family's share</h2><p class="note">Your share of the whole pilot portfolio, through the week.</p><div id="eq"></div></div>
+  <div class="card"><h2>What the portfolio did, trade by trade</h2><p class="note">Your family's portion of each completed trade's result.</p><div id="bars"></div></div>
+  <div class="card"><h2>Recent trades and why</h2><div class="scroll" id="trades"></div></div>
+  <div class="card"><h2>How your money is protected</h2>
+    <ul class="muted" style="margin:0;padding-left:18px">
+      <li>No single stock is allowed to be more than <b id="cap">10%</b> of the portfolio.</li>
+      <li>At least <b id="cashr">10%</b> is always kept in cash; the account cannot borrow.</li>
+      <li>Every position has an automatic stop-loss and is sold within 3 trading days.</li>
+      <li>Every trade is opened because of a specific news event, which you can read in the list above.</li>
+    </ul></div>
+</main>
+<footer>Paper money only: no real savings are invested in this pilot. Not investment advice.</footer>
+<script>
+document.getElementById("nav").innerHTML = nav("family.html");
+let D;
+async function render() {
+  D = D || await loadAll();
+  const fams = (D.families && D.families.families) || [];
+  const sel = $("#fam");
+  if (!sel.options.length) {
+    sel.innerHTML = fams.map(f => `<option value="${esc(f.id)}">${esc(f.name)}</option>`).join("");
+    const want = new URLSearchParams(location.search).get("f");
+    if (want) sel.value = want;
+    sel.onchange = () => { history.replaceState(null, "", "?f=" + sel.value); render(); };
+  }
+  const f = fams.find(x => x.id === sel.value) || fams[0] || { share_pct: 100 / 14, name: "Family" };
+  const k = f.share_pct / 100, S = summary(D);
+  $("#share").textContent = `${f.share_pct}% of the pilot portfolio (${money(100000 * k, 0)} at the start)`;
+  $("#kpis").innerHTML = [
+    kpi("Your share today", money(S.equity * k), `${signed(S.pnl * k)} (${pct(S.ret)})`, cls(S.pnl)),
+    kpi("Started with", money(100000 * k)),
+    kpi("Trades completed", S.closed.length, `${S.wins} made money`),
+    kpi("Held in cash", `${(S.cash / S.equity * 100).toFixed(0)}%`, "safety buffer"),
+  ].join("");
+  lineChart($("#eq"), D.equity, { scale: k, label: "Your share" });
+  pnlBars($("#bars"), S.closed.slice().sort((a, b) => (a.exit_time || "").localeCompare(b.exit_time || "")), k);
+  const t = D.trades.filter(x => x.status === "open" || x.status === "closed").sort((a, b) => (b.entry_time || "").localeCompare(a.entry_time || "")).slice(0, 15);
+  $("#trades").innerHTML = t.length ? `<table><tr><th>Stock</th><th>Result for your share</th><th>Why it was bought</th></tr>${t.map(x => `<tr><td><b>${esc(x.symbol)}</b><br><span class="muted">${esc(x.status)}</span></td><td class="${cls(x.pnl || 0)}">${x.pnl != null ? signed(x.pnl * k) + " (" + pct(x.pnl_pct) + ")" : "still open"}</td><td class="reason">${esc(x.reason)}<span class="src"><a href="${esc(x.news.url)}" target="_blank" rel="noopener">Read the news</a></span></td></tr>`).join("")}</table>` : `<p class="muted">No trades yet.</p>`;
+  if (D.rules) { $("#cap").textContent = D.rules.max_position_pct + "%"; $("#cashr").textContent = D.rules.min_cash_pct + "%"; }
+}
+render(); setInterval(async () => { D = await loadAll(); render(); }, 60000);
+</script>
+</body></html>

@@ -1,0 +1,75 @@
+{
+  "note": "Illustrative shares: the brief does not give each family's stake, so these are assumed and sum to 100%. Replace with real stakes.",
+  "families": [
+    {
+      "id": "F01",
+      "name": "Family 01",
+      "share_pct": 12
+    },
+    {
+      "id": "F02",
+      "name": "Family 02",
+      "share_pct": 10
+    },
+    {
+      "id": "F03",
+      "name": "Family 03",
+      "share_pct": 9
+    },
+    {
+      "id": "F04",
+      "name": "Family 04",
+      "share_pct": 9
+    },
+    {
+      "id": "F05",
+      "name": "Family 05",
+      "share_pct": 8
+    },
+    {
+      "id": "F06",
+      "name": "Family 06",
+      "share_pct": 8
+    },
+    {
+      "id": "F07",
+      "name": "Family 07",
+      "share_pct": 7
+    },
+    {
+      "id": "F08",
+      "name": "Family 08",
+      "share_pct": 7
+    },
+    {
+      "id": "F09",
+      "name": "Family 09",
+      "share_pct": 6
+    },
+    {
+      "id": "F10",
+      "name": "Family 10",
+      "share_pct": 6
+    },
+    {
+      "id": "F11",
+      "name": "Family 11",
+      "share_pct": 5
+    },
+    {
+      "id": "F12",
+      "name": "Family 12",
+      "share_pct": 5
+    },
+    {
+      "id": "F13",
+      "name": "Family 13",
+      "share_pct": 4
+    },
+    {
+      "id": "F14",
+      "name": "Family 14",
+      "share_pct": 4
+    }
+  ]
+}

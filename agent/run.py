@@ -1,0 +1,202 @@
+"""One run of the pilot. Safe to call as often as you like: every step checks the
+clock and the saved state, so repeated or late runs never double-trade or
+double-send. GitHub Actions calls this every ~15 minutes on US trading days."""
+import sys
+import traceback
+from datetime import datetime, timedelta, timezone
+
+from . import inbox, learning, llm, mailer, news, report, scoring, store, trader
+from .broker import Alpaca, BrokerError
+from .clock import now_et, hhmm, in_pilot, is_last_day
+from .config import DRY_RUN, PILOT_START, PILOT_END, STARTING_CAPITAL
+
+
+def main():
+    log = []
+    started = store.now_utc()
+    trades = store.load("trades.json")
+    equity_hist = store.load("equity.json")
+    sources = learning.ensure_seeded(store.load("sources.json"))
+    rules = store.rules()
+    rule_changes = store.load("rule_changes.json")
+    emails = store.load("emails.json")
+    runs = store.load("runs.json")
+    costs = store.load("costs.json")
+    seen = set(store.load("news_seen.json"))
+    decisions = store.load("decisions.json")
+    meta = store.load("meta.json")
+
+    b = Alpaca()
+    et = now_et()
+    today, t_hhmm = et.date().isoformat(), hhmm(et)
+    summary = {"at": started, "et": f"{today} {t_hhmm}", "dry_run": DRY_RUN}
+
+    try:
+        if not meta.get("account_locked"):
+            res = b.lock_down_account()
+            meta["account_locked"] = "error" not in res
+            log.append(f"account guard rails: {res}")
+
+        clock = b.clock()
+        cal = [d["date"] for d in b.calendar("2026-12-01", "2026-12-31")]
+        is_trading_day = today in cal
+        market_open = bool(clock.get("is_open"))
+        pilot_days = [d for d in cal if PILOT_START <= d <= PILOT_END]
+        days_left = len([d for d in pilot_days if d >= today])
+        last_day = is_last_day(today)
+        summary.update(market_open=market_open, trading_day=is_trading_day)
+
+        # 1. Inbox: rule changes take effect before anything else this run.
+        rules, actions, new_mail = inbox.process(emails, rules, rule_changes, log, dry=DRY_RUN)
+        if new_mail:
+            summary["emails"] = len(new_mail)
+        meta.setdefault("pending_actions", []).extend(actions)
+
+        # 2. Reconcile with the broker; learn from anything that closed.
+        closed = trader.reconcile(b, trades, log)
+
+        account = b.account()
+        equity = float(account["equity"])
+
+        if market_open and in_pilot(today):
+            # 3a. Actions requested by email (close all / close some).
+            for a in meta.get("pending_actions", []):
+                syms = [t["symbol"] for t in trades if t["status"] == "open"] if a["type"] == "close_all" \
+                    else [s.upper() for s in a.get("symbols", [])]
+                for t in trades:
+                    if t["status"] == "open" and t["symbol"] in syms and not DRY_RUN:
+                        try:
+                            o = b.close_position(t["symbol"])
+                            t["exit_order_id"] = o.get("id")
+                            t["exit_reason"] = "closed on investment head's instruction"
+                        except BrokerError as e:
+                            log.append(f"instructed close {t['symbol']}: {e}")
+                log.append(f"executed emailed action {a}")
+            meta["pending_actions"] = []
+
+            # 3b. Exits, size cap, stray positions.
+            closed += trader.run_exits(b, trades, rules, cal, today, t_hhmm, last_day, log, dry=DRY_RUN)
+            trader.trim_oversized(b, trades, rules, equity, log, dry=DRY_RUN)
+            trader.close_untracked(b, trades, t_hhmm >= trader.EXIT_WINDOW, log, dry=DRY_RUN)
+
+            # 3c. Entries from fresh news.
+            end = trader.ENTRY_END_LAST_DAY if last_day else trader.ENTRY_END
+            if trader.ENTRY_START <= t_hhmm <= end and not rules.get("trading_paused"):
+                floor = datetime.now(timezone.utc) - timedelta(hours=20)
+                last_news = meta.get("last_news_at")
+                since = max(floor, datetime.fromisoformat(last_news)) if last_news else floor
+                fetched_at = datetime.now(timezone.utc)
+                items, errs = news.gather(b, since - timedelta(minutes=10), seen, rules.get("blocked_sources", []))
+                if errs:
+                    log.append(f"news source errors: {errs}")
+                items = scoring.prefilter(items)
+                summary["news_items"] = len(items)
+                if items:
+                    syms = sorted({s for it in items for s in it["symbols"][:3]})
+                    ctx = trader.market_context(b, syms)
+                    cands, skipped, mode = scoring.score(items, ctx, rules, sources)
+                    summary["decided_by"] = mode
+                    account = b.account()
+                    opened, rejected = trader.run_entries(
+                        b, cands, rules, trades, account, today, t_hhmm, last_day,
+                        days_left, ctx, log, dry=DRY_RUN)
+                    summary["opened"] = [t["symbol"] for t in opened]
+                    for row in skipped + rejected:
+                        decisions.append({
+                            "at": store.now_utc(), "symbol": row["symbol"], "source": row["source"],
+                            "headline": row["headline"], "url": row["url"], "score": row["score"],
+                            "action": row["action"], "reason": row["reason"],
+                            "why_not": row.get("why_not") or "analyst: skip",
+                        })
+                    seen.update(it["id"] for it in items)
+                meta["last_news_at"] = fetched_at.isoformat()
+
+        # 4. Learning from trades that closed this run.
+        for t in closed:
+            if t["status"] == "closed" and not t.get("learned"):
+                learning.update(sources, t)
+                t["learned"] = True
+        for t in trades:   # also catch any closed via reconcile in earlier failed runs
+            if t["status"] == "closed" and not t.get("learned"):
+                learning.update(sources, t)
+                t["learned"] = True
+
+        account = b.account()
+        equity = float(account["equity"])
+
+        # 5. Evening report (before the open), once per trading day of the pilot.
+        sent_key = f"report_{today}"
+        if is_trading_day and in_pilot(today) and t_hhmm >= rules["report_time_et"] and not meta.get(sent_key):
+            if _send_report("daily", account, trades, decisions, rule_changes, emails, sources,
+                            costs, meta, rules, today, days_left, log):
+                meta[sent_key] = store.now_utc()
+        if last_day and t_hhmm >= "16:05" and not meta.get("report_final"):
+            if _send_report("final", account, trades, decisions, rule_changes, emails, sources,
+                            costs, meta, rules, today, 0, log):
+                meta["report_final"] = store.now_utc()
+
+        # 6. Equity snapshot for the dashboard.
+        positions_value = float(account.get("long_market_value") or 0)
+        if not equity_hist or equity_hist[-1]["at"][:16] != store.now_utc()[:16]:
+            equity_hist.append({"at": store.now_utc(), "equity": round(equity, 2),
+                                "cash": round(float(account["cash"]), 2),
+                                "invested": round(positions_value, 2),
+                                "pnl": round(equity - STARTING_CAPITAL, 2)})
+        summary["equity"] = round(equity, 2)
+        summary["ok"] = True
+    except Exception as e:
+        summary["ok"] = False
+        summary["error"] = f"{type(e).__name__}: {e}"
+        log.append(traceback.format_exc()[-1500:])
+    finally:
+        u = llm.usage_cost()
+        day = costs.setdefault(today, {"llm_calls": 0, "tokens": 0, "llm_list_usd": 0.0,
+                                       "llm_actual_usd": 0.0, "compute_usd": 0.0, "runs": 0})
+        day["llm_calls"] += u["calls"]
+        day["tokens"] += u["prompt_tokens"] + u["completion_tokens"]
+        day["llm_list_usd"] = round(day["llm_list_usd"] + u["list_price_usd"], 4)
+        day["llm_actual_usd"] = round(day["llm_actual_usd"] + u["actual_usd"], 4)
+        day["runs"] += 1
+        day["total_usd"] = round(day["llm_actual_usd"] + day["compute_usd"], 4)
+        day["model"] = f"{u['provider']}/{u['model']}"
+        summary["llm"] = {k: u[k] for k in ("calls", "failures", "prompt_tokens", "completion_tokens")}
+        summary["log"] = log[-30:]
+        runs.append(summary)
+        store.save("trades.json", trades)
+        store.save("equity.json", equity_hist[-3000:])
+        store.save("sources.json", sources)
+        store.save("rules.json", rules)
+        store.save("rule_changes.json", rule_changes)
+        store.save("emails.json", emails)
+        store.save("runs.json", runs[-800:])
+        store.save("costs.json", costs)
+        store.save("news_seen.json", sorted(seen)[-5000:])
+        store.save("decisions.json", decisions[-1500:])
+        store.save("meta.json", meta)
+        print(summary)
+    return 0 if summary.get("ok") else 1
+
+
+def _send_report(kind, account, trades, decisions, rule_changes, emails, sources, costs,
+                 meta, rules, today, days_left, log):
+    since = meta.get("last_report_at", "2026-12-01T00:00:00+00:00")
+    title, text, html = report.build(kind, account, trades, decisions, rule_changes, emails,
+                                     sources, costs, since, rules, today, days_left)
+    reports = store.load("reports.json") or []
+    reports.append({"at": store.now_utc(), "kind": kind, "subject": title, "text": text})
+    store.save("reports.json", reports[-30:])
+    if DRY_RUN or not mailer.configured():
+        log.append(f"report built ({kind}); email {'skipped (dry run)' if DRY_RUN else 'not configured'}")
+    else:
+        try:
+            mailer.send(rules["report_to"], title, text, html)
+            log.append(f"report sent to {rules['report_to']}")
+        except Exception as e:
+            log.append(f"report send failed: {e}")
+            return False
+    meta["last_report_at"] = store.now_utc()
+    return True
+
+
+if __name__ == "__main__":
+    sys.exit(main())

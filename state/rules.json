@@ -1,0 +1,26 @@
+{
+  "max_position_pct": 10.0,
+  "target_position_pct": 6.0,
+  "min_cash_pct": 10.0,
+  "max_hold_trading_days": 3,
+  "planned_hold_trading_days": 2,
+  "max_new_trades_per_day": 10,
+  "max_open_positions": 14,
+  "min_conviction": 0.62,
+  "conviction_floor": 0.55,
+  "stop_loss_pct": 4.0,
+  "take_profit_pct": 7.0,
+  "min_price": 5.0,
+  "min_iex_dollar_volume": 500000,
+  "allow_short": false,
+  "blocked_symbols": [],
+  "allowed_symbols_only": [],
+  "blocked_sources": [],
+  "trading_paused": false,
+  "report_to": [
+    "squad_1@pg27.mesaschool.co"
+  ],
+  "report_time_et": "08:45",
+  "target_completed_trades": 20,
+  "extra_instructions": []
+}
