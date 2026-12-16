@@ -52,7 +52,7 @@ LLM_PRICE_PER_M = (
 )
 
 SEC_USER_AGENT = os.getenv("SEC_USER_AGENT") or "Anchorline Pilot research bot contact@example.com"
-DASHBOARD_URL = os.getenv("DASHBOARD_URL", "")
+DASHBOARD_URL = os.getenv("DASHBOARD_URL") or "https://anchorline-pilot-eight.vercel.app"
 
 DRY_RUN = os.getenv("DRY_RUN", "0") == "1"   # no orders, no emails
 

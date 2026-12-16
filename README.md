@@ -23,7 +23,7 @@ GitHub Actions (every 15 min in US market hours, hourly otherwise)
    ├─ 8. Report     evening email at 08:45 ET (19:15 IST) before the open, final report Friday
    └─ 9. Commit     state/*.json is committed back: the git history is the audit trail
                                        │
-                         Vercel dashboard reads state/ ── 3 views
+                         Vercel dashboard (https://anchorline-pilot-eight.vercel.app) reads state/ ── 3 views
 ```
 
 ## The committee's rules, and where each is enforced
