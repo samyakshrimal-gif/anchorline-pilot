@@ -3177,5 +3177,16 @@
     "action": "skip",
     "reason": "Routine management changes do not guarantee an immediate upside price move.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T19:37:33+00:00",
+    "symbol": "MELI",
+    "source": "alpaca_news",
+    "headline": "Jefferies Maintains Buy Rating on MercadoLibre",
+    "url": "https://www.moomoo.com/news/post/1007761434/jefferies-maintains-mercadolibre-melius-with-buy-rating",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Analyst ratings are commentary, not material company events.",
+    "why_not": "analyst: skip"
   }
 ]
