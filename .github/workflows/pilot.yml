@@ -46,7 +46,7 @@ jobs:
       DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
       GH_TOKEN: ${{ github.token }}
       PILOT_START: ${{ vars.PILOT_START || '2026-12-16' }}
-      PILOT_END: ${{ vars.PILOT_END || '2026-12-22' }}
+      PILOT_END: ${{ vars.PILOT_END || '2026-12-23' }}
     steps:
       - uses: actions/checkout@v4
         with:
