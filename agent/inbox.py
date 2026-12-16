@@ -94,7 +94,7 @@ def _validate(changes, rules):
                     v = [x for x in v if x in AUTHORISED_SENDERS] or rules["report_to"]
                 if k == "blocked_sources":
                     v = [x.lower() for x in v]
-            elif k == "pilot_end_date":
+            elif k in ("pilot_end_date", "trade_target_date"):
                 v = str(v or "").strip()
                 if v and not re.match(r"^\d{4}-\d{2}-\d{2}$", v):
                     raise ValueError("bad date")

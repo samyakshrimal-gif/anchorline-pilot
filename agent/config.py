@@ -86,4 +86,5 @@ DEFAULT_RULES = {
     "target_completed_trades": 20,
     "extra_instructions": [],        # free-text changes Karthik sends that don't map to a field
     "pilot_end_date": "",            # last trading day (YYYY-MM-DD); empty = run until told to stop
+    "trade_target_date": "",         # date by which the 20-trade minimum should be met (pacing only)
 }

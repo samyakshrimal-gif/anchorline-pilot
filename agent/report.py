@@ -93,7 +93,9 @@ def build(kind, account, trades, decisions, rule_changes, emails, sources, costs
         L.append("STILL OPEN (each exits within the 3-trading-day limit)")
         for t in open_:
             day = _day_n(calendar, t["entry_date"], today)
-            when = ("exits today from 11:30 New York (22:00 IST)" if day and day >= int(rules["planned_hold_trading_days"])
+            same_day = int(rules["planned_hold_trading_days"]) <= 1
+            when = ("sold before today's close (by 02:10 IST)" if same_day else
+                    "exits today from 11:30 New York (22:00 IST)" if day and day >= int(rules["planned_hold_trading_days"])
                     else "planned exit next trading day") if day else ""
             L.append(f"  {t['symbol']}: bought {t['entry_date']} @ {_money(t['entry_price'])}, "
                      f"stop {_money(t['stop_loss'])}, target {_money(t['take_profit'])}"
@@ -247,7 +249,8 @@ def render_html(kind, nice_day, equity, cash, pnl, closed_all, wins, open_, boug
         trs = ""
         for t in open_:
             day = _day_n(calendar, t["entry_date"], today)
-            plan = ("exits today, from 22:00 IST" if day and day >= int(rules["planned_hold_trading_days"])
+            plan = ("sold before the close" if int(rules["planned_hold_trading_days"]) <= 1 else
+                    "exits today, from 22:00 IST" if day and day >= int(rules["planned_hold_trading_days"])
                     else "exits next trading day") if day else ""
             trs += (f'<tr><td style="padding:7px 8px;border-bottom:1px solid {LINE};"><b>{_e(t["symbol"])}</b></td>'
                     f'<td style="padding:7px 8px;border-bottom:1px solid {LINE};">{_money(t["entry_price"])}</td>'

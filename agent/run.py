@@ -167,7 +167,7 @@ def main():
                     account = b.account()
                     opened, rejected = trader.run_entries(
                         b, cands, rules, trades, account, today, t_hhmm, last_day,
-                        days_left, ctx, log, dry=DRY_RUN)
+                        days_left, ctx, log, dry=DRY_RUN, calendar_days=cal)
                     summary["opened"] = [t["symbol"] for t in opened]
                     for row in skipped + rejected:
                         decisions.append({

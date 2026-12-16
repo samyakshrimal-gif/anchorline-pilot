@@ -97,7 +97,8 @@ def run_exits(broker, trades, rules, calendar, today, now_hhmm, last_day, log, d
     max_days = int(rules["max_hold_trading_days"])
     planned = min(int(rules["planned_hold_trading_days"]), max_days)
     in_exit_window = now_hhmm >= EXIT_WINDOW
-    planned_window = now_hhmm >= PLANNED_EXIT_FROM
+    # 1-day plan = same-day round trip, sold into the close; 2+ days = from late morning
+    planned_window = now_hhmm >= (EXIT_WINDOW if planned <= 1 else PLANNED_EXIT_FROM)
     for t in trades:
         if t["status"] != "open":
             continue
@@ -178,23 +179,27 @@ def trim_oversized(broker, trades, rules, equity, log, dry=False):
 # ---------------------------------------------------------------------------
 # Entries
 # ---------------------------------------------------------------------------
-def entry_threshold(rules, trades, trading_days_left):
-    """Lower the bar slightly (never below the floor) when behind the committee's
-    20-trade minimum. A bad trade is still worse than no trade."""
+def entry_threshold(rules, trades, trading_days_left, target_days_left=None):
+    """Lower the bar (never below the floor) when behind the committee's 20-trade
+    minimum. With a target date set, pace against it. A bad trade is still worse
+    than no trade, so the floor is never crossed."""
     done = sum(1 for t in trades if t["status"] == "closed")
     live = sum(1 for t in trades if t["status"] in ("open", "pending"))
     need = max(0, rules["target_completed_trades"] - done - live)
-    per_day = need / max(1, trading_days_left or 5)   # open-ended window: pace over a week
-    base = rules["min_conviction"]
-    if per_day > rules["max_new_trades_per_day"] * 0.6:
+    days = target_days_left or trading_days_left or 5
+    per_day = need / max(1, days)
+    base, cap = rules["min_conviction"], rules["max_new_trades_per_day"]
+    if per_day >= cap * 0.8:
+        return rules["conviction_floor"], need
+    if per_day > cap * 0.5:
         return max(rules["conviction_floor"], base - 0.04), need
     return base, need
 
 
 def run_entries(broker, candidates, rules, trades, account, today, now_hhmm, last_day,
-                trading_days_left, ctx, log, dry=False):
+                trading_days_left, ctx, log, dry=False, calendar_days=None):
     opened, rejected = [], []
-    end = ENTRY_END_LAST_DAY if last_day else ENTRY_END
+    end = ENTRY_END_LAST_DAY if last_day else ("14:30" if int(rules["planned_hold_trading_days"]) <= 1 else ENTRY_END)
     if rules.get("trading_paused"):
         log.append("trading paused by instruction; no entries")
         return opened, rejected
@@ -204,7 +209,10 @@ def run_entries(broker, candidates, rules, trades, account, today, now_hhmm, las
     equity = float(account["equity"])
     cash = float(account["cash"])
     reserve = equity * rules["min_cash_pct"] / 100
-    threshold, need = entry_threshold(rules, trades, trading_days_left)
+    target_days = None
+    if rules.get("trade_target_date") and calendar_days:
+        target_days = len([d for d in calendar_days if today <= d <= rules["trade_target_date"]]) or 1
+    threshold, need = entry_threshold(rules, trades, trading_days_left, target_days)
     today_count = sum(1 for t in trades if t["entry_date"] == today and t["status"] != "cancelled")
     open_syms = {t["symbol"] for t in trades if t["status"] in ("open", "pending")}
     traded_today = {t["symbol"] for t in trades if t["entry_date"] == today}

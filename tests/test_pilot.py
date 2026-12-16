@@ -287,3 +287,16 @@ def test_trade_mail_logged_and_end_date_by_email(monkeypatch):
     assert clock.in_pilot("2027-03-01", DEFAULT_RULES)                 # open-ended by default
     assert not clock.in_pilot("2026-12-31", {"pilot_end_date": "2026-12-30"})
     assert clock.is_last_day("2026-12-30", {"pilot_end_date": "2026-12-30"})
+
+
+def test_same_day_round_trip_and_target_pacing():
+    b = FakeBroker({"A": 10.0})
+    rules = copy.deepcopy(DEFAULT_RULES); rules["planned_hold_trading_days"] = 1
+    trades = []
+    ctx = {"A": {"snap": snap(10.0), "price": 10.0}}
+    trader.run_entries(b, [cand("A")], rules, trades, b.account(), "2026-12-16", "10:00", False, None, ctx, [])
+    assert not trader.run_exits(b, trades, rules, CAL, "2026-12-16", "12:00", False, [])   # not at 11:30
+    assert trader.run_exits(b, trades, rules, CAL, "2026-12-16", "15:45", False, [])       # sold into the close
+    rules["trade_target_date"] = "2026-12-17"
+    thr, need = trader.entry_threshold(rules, [], None, target_days_left=2)
+    assert thr == rules["conviction_floor"] and need == 20
