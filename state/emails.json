@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "message_id": "<autogen-java-fcb38320-4f67-465c-a9a1-df0c0ab3d1c3@google.com>",
+    "received_run": "2026-12-16T11:26:26+00:00",
+    "from": "learning@mesaschool.co",
+    "subject": "AI hackathons this week: 25 open, 1 new",
+    "date": "Mon, 14 Dec 2026 03:42:12 +0000",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass",
+      "verified": true
+    },
+    "excerpt": "(withheld: not from the authorised address)",
+    "handled": "ignored: sender is not authorised to instruct the system"
+  },
+  {
+    "message_id": "<010001a27e54cc81-68550e6f-65cc-4aa5-9c95-47b005676548-000000@email.amazonses.com>",
+    "received_run": "2026-12-16T11:26:26+00:00",
+    "from": "support@alpaca.markets",
+    "subject": "Verify your Alpaca account",
+    "date": "Wed, 16 Dec 2026 10:10:16 +0000",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass",
+      "verified": true
+    },
+    "excerpt": "(withheld: not from the authorised address)",
+    "handled": "ignored: sender is not authorised to instruct the system"
+  }
+]
