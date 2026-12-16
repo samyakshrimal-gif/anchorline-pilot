@@ -45,7 +45,8 @@ jobs:
       SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || 'Anchorline Pilot student project (Mesa School)' }}
       DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
       GH_TOKEN: ${{ github.token }}
-      PILOT_LAST_HOUR: "2026121823"
+      PILOT_START: ${{ vars.PILOT_START || '2026-12-14' }}
+      PILOT_END: ${{ vars.PILOT_END || '2026-12-18' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -67,6 +68,7 @@ jobs:
             for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && return 0; sleep 5; done
           }
           once() { python -m agent.run || echo "run returned non-zero (see state/runs.json)"; commit; }
+          PILOT_LAST_HOUR="$(echo "$PILOT_END" | tr -d '-')23"
           pilot_live() { [ "$(date -u +%Y%m%d%H)" -le "$PILOT_LAST_HOUR" ]; }
           start_loop() { pilot_live && gh workflow run pilot.yml --ref main -f mode=loop && echo "loop dispatched"; }
           loop_running() {

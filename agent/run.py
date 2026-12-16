@@ -90,7 +90,10 @@ def main():
             log.append(f"account guard rails: {res}")
 
         clock = b.clock()
-        cal = [d["date"] for d in b.calendar("2026-12-01", "2026-12-31")]
+        from datetime import date as _d
+        c0 = (_d.fromisoformat(PILOT_START) - timedelta(days=14)).isoformat()
+        c1 = (_d.fromisoformat(PILOT_END) + timedelta(days=7)).isoformat()
+        cal = [d["date"] for d in b.calendar(c0, c1)]
         is_trading_day = today in cal
         market_open = bool(clock.get("is_open"))
         pilot_days = [d for d in cal if PILOT_START <= d <= PILOT_END]
@@ -241,7 +244,7 @@ def main():
 
 def _send_report(kind, account, trades, decisions, rule_changes, emails, sources, costs,
                  meta, rules, today, days_left, log):
-    since = meta.get("last_report_at", "2026-12-01T00:00:00+00:00")
+    since = meta.get("last_report_at", PILOT_START + "T00:00:00+00:00")
     title, text, html = report.build(kind, account, trades, decisions, rule_changes, emails,
                                      sources, costs, since, rules, today, days_left)
     reports = store.load("reports.json") or []

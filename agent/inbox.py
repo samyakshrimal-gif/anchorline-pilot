@@ -135,7 +135,9 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
     skipped = store.load("email_ids_skipped.json") or []
     known = {e["message_id"] for e in emails_log} | set(skipped)
     try:
-        msgs = mailer.fetch_since("14-Dec-2026", known)
+        from datetime import date
+        from .config import PILOT_START
+        msgs = mailer.fetch_since(date.fromisoformat(PILOT_START).strftime("%d-%b-%Y"), known)
     except Exception as e:
         run_log.append(f"IMAP error: {str(e)[:200]}")
         return rules, [], []

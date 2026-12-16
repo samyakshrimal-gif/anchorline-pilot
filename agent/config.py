@@ -10,8 +10,9 @@ ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
 
 # ---- Pilot window -----------------------------------------------------------
-PILOT_START = "2026-12-14"
-PILOT_END = "2026-12-18"          # last trading day; everything is flat by its close
+# Set as GitHub repository variables PILOT_START / PILOT_END if the test window moves.
+PILOT_START = os.getenv("PILOT_START") or "2026-12-14"
+PILOT_END = os.getenv("PILOT_END") or "2026-12-18"   # last trading day; flat by its close
 TIMEZONE_MARKET = "America/New_York"
 TIMEZONE_FIRM = "Asia/Kolkata"
 STARTING_CAPITAL = 100_000.0
