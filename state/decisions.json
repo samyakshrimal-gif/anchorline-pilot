@@ -2297,5 +2297,16 @@
     "action": "skip",
     "reason": "Half-year results and board changes do not provide a clear short-term bullish catalyst.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-16T17:54:38+00:00",
+    "symbol": "PRSI",
+    "source": "sec_8k",
+    "headline": "PORTSMOUTH SQUARE INC 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226056988/0001493152-26-056988-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague filing lacking material details.",
+    "why_not": "analyst: skip"
   }
 ]
