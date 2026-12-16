@@ -1,77 +1,100 @@
 {
-  "at": "2026-12-16T12:04:53+00:00",
-  "et": "2026-12-16 07:04",
+  "at": "2026-12-16T12:13:47+00:00",
+  "et": "2026-12-16 07:13",
   "buy_ideas": [
     {
-      "symbol": "VALMT",
-      "score": 0.613,
-      "conviction": 0.62,
+      "symbol": "ABX",
+      "score": 0.6325,
+      "conviction": 0.65,
       "source_trust": 0.6,
-      "event_type": "contract",
-      "reason": "Rule-based (LLM unavailable): headline matches a 'contract' positive catalyst pattern.",
-      "headline": "Valmet Wins Contract to Deliver Superheater for Finnish Biopower Plant",
-      "url": "https://www.marketscreener.com/news/valmet-wins-contract-to-deliver-superheater-for-finnish-biopower-plant-ce7850dfde8bf224",
+      "event_type": "other",
+      "reason": "Evacuating personnel from the Reko Diq mine due to a militant attack is a material negative operational disruption.",
+      "headline": "Barrick Mining Evacuates Personnel from Reko Diq Mine Following Militant Attack",
+      "url": "https://www.marketscreener.com/news/barrick-mining-evacuates-all-remaining-personnel-from-reko-diq-mine-in-pakistan-ce7850dfd18cf220",
+      "source": "alpaca_news"
+    },
+    {
+      "symbol": "CAT",
+      "score": 0.6,
+      "conviction": 0.6,
+      "source_trust": 0.6,
+      "event_type": "analyst",
+      "reason": "Barclays upgraded Caterpillar to Overweight with a high price target, driving near-term buying interest.",
+      "headline": "Barclays Upgrades Caterpillar to Overweight",
+      "url": "https://www.marketscreener.com/news/barclays-upgrades-caterpillar-to-overweight-from-equalweight-price-target-is-625-ce7850dfd18cf527",
       "source": "alpaca_news"
     }
   ],
   "sample_skips": [
     {
+      "symbol": "TICAW",
+      "headline": "TIC Solutions, Inc. 8-K: Regulation FD disclosure",
+      "reason": "Routine Regulation FD disclosure lacking material detail."
+    },
+    {
+      "symbol": "ALKS",
+      "headline": "Alkermes plc. 8-K: Regulation FD disclosure; Other events",
+      "reason": "Routine 8-K filing without material details provided."
+    },
+    {
+      "symbol": "AURA",
+      "headline": "Aura Biosciences, Inc. 8-K: Departure or appointment of directors or officers",
+      "reason": "Standard director or officer change filing."
+    },
+    {
+      "symbol": "EYPT",
+      "headline": "EyePoint, Inc. 8-K: Costs associated with exit or disposal activities; Other events",
+      "reason": "Exit or disposal cost filings lack immediate upside catalysts."
+    },
+    {
+      "symbol": "ABM",
+      "headline": "ABM INDUSTRIES INC /DE/ 8-K: Results of operations and financial condition; Other events",
+      "reason": "Earnings filing details are not summarized sufficiently here."
+    },
+    {
+      "symbol": "BSEM",
+      "headline": "BioStem Technologies, Inc. 8-K: Entry into a material definitive agreement; Regulation FD disclosure",
+      "reason": "Definitive agreement terms are not disclosed in the filing summary."
+    },
+    {
       "symbol": "KRYS",
       "headline": "Krystal Biotech, Inc. 8-K: Regulation FD disclosure",
-      "reason": "Rule-based fallback only trades tagged newswire items."
+      "reason": "Routine Regulation FD disclosure."
     },
     {
       "symbol": "ACET",
       "headline": "Adicet Bio, Inc. 8-K: Costs associated with exit or disposal activities; Regulation FD disclosure; Other events",
-      "reason": "Rule-based fallback only trades tagged newswire items."
-    },
-    {
-      "symbol": "WRT1V",
-      "headline": "W\u00e4rtsil\u00e4 to Supply Training Simulators for Disney Cruise Line in Italy",
-      "reason": "No recognised catalyst pattern."
-    },
-    {
-      "symbol": "STERV",
-      "headline": "Change in the composition of Stora Enso's Shareholders' Nomination Board",
-      "reason": "No recognised catalyst pattern."
-    },
-    {
-      "symbol": "SAMPO",
-      "headline": "Sampo Appoints Tobias van der Meer to Group Executive Committee",
-      "reason": "No recognised catalyst pattern."
-    },
-    {
-      "symbol": "QBTS",
-      "headline": "D-Wave Quantum Inc. 8-K: Regulation FD disclosure",
-      "reason": "Rule-based fallback only trades tagged newswire items."
-    },
-    {
-      "symbol": "JSPR",
-      "headline": "Jasper Therapeutics, Inc. 8-K: Other events",
-      "reason": "Rule-based fallback only trades tagged newswire items."
-    },
-    {
-      "symbol": "BKU",
-      "headline": "BankUnited, Inc. 8-K: Regulation FD disclosure",
-      "reason": "Rule-based fallback only trades tagged newswire items."
+      "reason": "Restructuring or exit costs are generally not immediate buy catalysts."
     }
   ],
-  "would_open": [],
+  "would_open": [
+    {
+      "symbol": "ABX",
+      "qty": 957,
+      "entry_price": 6.205,
+      "planned_cost": 5938.19,
+      "stop_loss": 5.96,
+      "take_profit": 6.64,
+      "score": 0.6325,
+      "reason": "Evacuating personnel from the Reko Diq mine due to a militant attack is a material negative operational disruption.",
+      "news": "https://www.marketscreener.com/news/barrick-mining-evacuates-all-remaining-personnel-from-reko-diq-mine-in-pakistan-ce7850dfd18cf220"
+    }
+  ],
   "would_reject": [
     {
-      "symbol": "VALMT",
-      "why_not": "score 0.61 below bar 0.62"
+      "symbol": "CAT",
+      "why_not": "score 0.60 below bar 0.62"
     }
   ],
   "llm_usage": {
-    "calls": 33,
-    "failures": 6,
-    "prompt_tokens": 652,
-    "completion_tokens": 1275,
-    "model_used": "gemini-flash-latest",
+    "calls": 45,
+    "failures": 0,
+    "prompt_tokens": 10911,
+    "completion_tokens": 4096,
+    "model_used": "gemini-flash-lite-latest",
     "provider": "gemini",
-    "model": "gemini-flash-latest",
-    "list_price_usd": 0.0034,
+    "model": "gemini-flash-lite-latest",
+    "list_price_usd": 0.0135,
     "actual_usd": 0.0
   },
   "checks": [
@@ -98,12 +121,12 @@
     {
       "check": "News: Alpaca newswire returns items",
       "pass": true,
-      "detail": "{'alpaca_news': 148, 'sec_8k': 71}"
+      "detail": "{'alpaca_news': 148, 'sec_8k': 70}"
     },
     {
       "check": "News: SEC 8-K feed returns items",
       "pass": true,
-      "detail": "{'alpaca_news': 148, 'sec_8k': 71}"
+      "detail": "{'alpaca_news': 148, 'sec_8k': 70}"
     },
     {
       "check": "News sources error-free",
@@ -113,42 +136,42 @@
     {
       "check": "Noise filter removes roundups/recaps",
       "pass": true,
-      "detail": "219 -> 45 items"
+      "detail": "218 -> 45 items"
     },
     {
       "check": "LLM made the decisions (not the fallback)",
-      "pass": false,
-      "detail": "rules (LLM error: no batch succeeded)"
+      "pass": true,
+      "detail": "llm; 45/45 items decided by the LLM; errors: ['gemini-flash-latest: 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing deta', 'gemini-flash-latest: 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing deta', 'gemini-flash-latest: 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing deta', 'gemini-flash-latest: 429 {\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your cur"
     },
     {
       "check": "Every decision has a written reason",
       "pass": true,
-      "detail": "1 buy ideas, 44 skips"
+      "detail": "2 buy ideas, 43 skips"
     },
     {
       "check": "Most news is skipped (selectivity)",
       "pass": true,
-      "detail": "1/45 items judged tradeable"
+      "detail": "2/45 items judged tradeable"
     },
     {
       "check": "Every proposed trade cites a news link and reason",
       "pass": true,
-      "detail": "0 proposed"
+      "detail": "1 proposed"
     },
     {
       "check": "No proposed position above the per-stock cap",
       "pass": true,
-      "detail": "largest $0 vs cap $10,000"
+      "detail": "largest $5,938 vs cap $10,000"
     },
     {
       "check": "Cash reserve kept after all proposed buys",
       "pass": true,
-      "detail": "cash after $100,000, reserve $10,000"
+      "detail": "cash after $94,062, reserve $10,000"
     },
     {
       "check": "Daily trade limit respected",
       "pass": true,
-      "detail": "0"
+      "detail": "1"
     },
     {
       "check": "Stops and targets set on every trade",
@@ -163,17 +186,17 @@
     {
       "check": "Broker accepts and cancels an order (limit $1, never fills)",
       "pass": true,
-      "detail": "order ea623e3f final status canceled"
+      "detail": "order 27feb91a final status canceled"
     },
     {
       "check": "Email understood: \"From now on no single stock may be more than 5% of the ...\"",
       "pass": true,
-      "detail": "changes {'max_position_pct': (10.0, 5.0), 'target_position_pct': (6.0, 5.0)} actions []"
+      "detail": "changes {'max_position_pct': (10.0, 5.0), 'target_position_pct': (6.0, 4.0)} actions []"
     },
     {
       "check": "Email understood: \"Please keep at least 30% of the portfolio in cash from ...\"",
       "pass": true,
-      "detail": "changes {'min_cash_pct': (10.0, 30.0), 'extra_instructions': ([], ['Please keep at least 30% of the portfolio in cash from today.'])} actions []"
+      "detail": "changes {'min_cash_pct': (10.0, 30.0)} actions []"
     },
     {
       "check": "Email understood: \"Stop buying any bank or financial stocks for the rest o...\"",
@@ -183,7 +206,7 @@
     {
       "check": "Email understood: \"Close all open positions now and pause trading until fu...\"",
       "pass": true,
-      "detail": "changes {'trading_paused': (False, True), 'extra_instructions': ([], ['Close all open positions now and pause trading until further notice.'])} actions [{'type': 'close_all'}]"
+      "detail": "changes {'trading_paused': (False, True)} actions [{'type': 'close_all'}]"
     },
     {
       "check": "Email from an unknown sender is ignored",
@@ -196,7 +219,7 @@
       "detail": "sec_8k trust 0.55 -> 0.26 after 3 losses"
     },
     {
-      "check": "Report explains a quiet day",
+      "check": "Report explains buys with reasons and links",
       "pass": true,
       "detail": ""
     },
@@ -206,6 +229,6 @@
       "detail": ""
     }
   ],
-  "passed": 25,
-  "failed": 1
+  "passed": 26,
+  "failed": 0
 }
