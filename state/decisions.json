@@ -2506,5 +2506,16 @@
     "action": "buy",
     "reason": "Helios Towers raised full-year financial guidance following record mobile tower leasing activity.",
     "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-16T18:13:10+00:00",
+    "symbol": "INTG",
+    "source": "sec_8k",
+    "headline": "INTERGROUP CORP 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/69422/000149315226056995/0001493152-26-056995-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague filing without material positive catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
