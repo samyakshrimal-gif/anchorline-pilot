@@ -13,6 +13,11 @@ Trust policy:
 import json
 import re
 
+# The system may run on a personal or school inbox. Mail from other senders is only
+# logged if it looks related to the pilot; the rest is counted, never published.
+RELATED = re.compile(r"anchorline|pilot|karthik|anand|portfolio|trade|trading|stock|alpaca|"
+                     r"position|committee|family office|report|buy|sell|invest|shares|liquidat|urgent|instruction|\bAI\b", re.I)
+
 from . import llm, mailer
 from .config import AUTHORISED_SENDERS, DEFAULT_RULES
 from .store import now_utc
@@ -134,7 +139,14 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
         return rules, [], []
 
     actions, new_records = [], []
+    unrelated = 0
     for m in msgs:
+        if m["from"] not in AUTHORISED_SENDERS and not RELATED.search(f"{m['subject']} {m['body'][:2000]}"):
+            unrelated += 1
+            emails_log.append({"message_id": m["message_id"], "received_run": now_utc(),
+                               "from": "(unrelated sender)", "subject": "(unrelated email, not logged)",
+                               "handled": "skipped: unrelated to the pilot", "private": True})
+            continue
         rec = {"message_id": m["message_id"], "received_run": now_utc(), "from": m["from"],
                "subject": m["subject"], "date": m["date"], "auth": m["auth"],
                "excerpt": m["body"][:500], "handled": None}
@@ -158,6 +170,8 @@ def process(emails_log, rules, rule_changes, run_log, dry=False):
             actions += acts
         new_records.append(rec)
         emails_log.append(rec)
+    if unrelated:
+        run_log.append(f"{unrelated} unrelated emails skipped (not logged)")
     return rules, actions, new_records
 
 

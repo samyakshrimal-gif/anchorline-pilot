@@ -75,7 +75,7 @@ async function render() {
   $("#rules").innerHTML = `<table>${show.filter(k => k in R).map(k => `<tr><td>${esc(k)}</td><td>${esc(JSON.stringify(R[k]))}</td></tr>`).join("")}
     ${(R.extra_instructions || []).map(x => `<tr><td>standing instruction</td><td>${esc(x)}</td></tr>`).join("")}</table>`;
 
-  const em = (D.emails || []).slice().reverse();
+  const em = (D.emails || []).filter(e => !e.private).slice().reverse();
   $("#emails").innerHTML = em.length ? `<table><tr><th>When</th><th>From</th><th>Subject</th><th>Handled</th></tr>${em.map(e => `<tr><td>${ist(e.received_run)}</td><td>${esc(e.from)}</td><td>${esc(e.subject)}</td><td>${esc(e.handled)}</td></tr>`).join("")}</table>` : `<p class="muted">No emails yet.</p>`;
 
   const dec = (D.decisions || []).slice(-40).reverse();

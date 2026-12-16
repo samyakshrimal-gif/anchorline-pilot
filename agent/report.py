@@ -21,7 +21,7 @@ def build(kind, account, trades, decisions, rule_changes, emails, sources, costs
     closed_all = [t for t in trades if t["status"] == "closed"]
     wins = sum(1 for t in closed_all if t["pnl"] > 0)
     new_rules = [r for r in rule_changes if r["at"] > since_iso]
-    new_mail = [e for e in emails if e["received_run"] > since_iso]
+    new_mail = [e for e in emails if e["received_run"] > since_iso and not e.get("private")]
     recent_dec = [d for d in decisions if d.get("at", "") > since_iso]
     cost_rows = sorted(costs.items())[-3:]
 

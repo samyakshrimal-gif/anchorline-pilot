@@ -227,3 +227,25 @@ def test_report_quiet_day_explains():
     title, text, html = report.build("daily", acct, [], dec, [], [], {}, {}, "2026-12-16T00:00:00+00:00",
                                      DEFAULT_RULES, "2026-12-17", 2)
     assert "NO TRADES" in text and "analyst: skip" in text
+
+
+def test_unrelated_mail_not_logged(monkeypatch):
+    monkeypatch.setattr(inbox.mailer, "configured", lambda: True)
+    monkeypatch.setattr(inbox.mailer, "fetch_since", lambda d, k: [{
+        "message_id": "<z>", "from": "friend@pg27.mesaschool.co", "from_name": "A",
+        "subject": "Lunch tomorrow?", "date": "", "references": None,
+        "body": "See you at noon", "auth": {"verified": True}}])
+    log, emails = [], []
+    inbox.process(emails, copy.deepcopy(DEFAULT_RULES), [], log, dry=True)
+    assert emails[0]["private"] and "Lunch" not in str(emails)
+
+
+def test_internal_workspace_mail_verified(monkeypatch):
+    import email as em
+    from agent import mailer
+    monkeypatch.setattr(mailer, "GMAIL_ADDRESS", "samyak_shrimal@pg27.mesaschool.co")
+    msg = em.message_from_string("From: squad_1@pg27.mesaschool.co\nSubject: x\n\nbody")
+    assert mailer.auth_verdict(msg, "pg27.mesaschool.co")["verified"]
+    spoof = em.message_from_string("Authentication-Results: mx.google.com; spf=fail; dkim=none; dmarc=fail\n"
+                                   "From: squad_1@pg27.mesaschool.co\nSubject: x\n\nbody")
+    assert not mailer.auth_verdict(spoof, "pg27.mesaschool.co")["verified"]

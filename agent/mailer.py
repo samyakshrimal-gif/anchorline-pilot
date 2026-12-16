@@ -74,8 +74,18 @@ def _body(msg):
 
 
 def auth_verdict(msg, sender_domain):
-    """Did Gmail verify the sender? Uses Gmail's own Authentication-Results header."""
-    ar = " ".join(msg.get_all("Authentication-Results") or []).lower()
+    """Did Gmail verify the sender? Uses Gmail's own Authentication-Results header.
+
+    Mail between two users of the same Google Workspace domain never passes
+    through the public MX, so Google adds no Authentication-Results header to it.
+    Mail from outside always gets one. So a same-domain message with no such
+    header is internal and treated as verified; a spoof from outside cannot
+    arrive without the header."""
+    headers = msg.get_all("Authentication-Results") or []
+    own = GMAIL_ADDRESS.split("@")[-1].lower()
+    if not headers and sender_domain == own and own != "gmail.com":
+        return {"spf": "internal", "dkim": "internal", "dmarc": "internal", "verified": True}
+    ar = " ".join(headers).lower()
     res = {k: (re.search(rf"{k}=(\w+)", ar).group(1) if re.search(rf"{k}=(\w+)", ar) else "none")
            for k in ("spf", "dkim", "dmarc")}
     res["verified"] = any(res[k] == "pass" for k in ("dmarc", "dkim", "spf")) and \
