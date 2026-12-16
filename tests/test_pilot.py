@@ -183,6 +183,10 @@ def test_email_fallback_parser():
     ch, acts = inbox._fallback_parse("From now on, no single stock may be more than 5% of the portfolio. "
                                      "Also keep at least 25% in cash.")
     assert ch["max_position_pct"] == 5.0 and ch["min_cash_pct"] == 25.0
+    ch, _ = inbox._fallback_parse("Please keep at least 30% of the portfolio in cash from today.")
+    assert ch["min_cash_pct"] == 30.0
+    ch, _ = inbox._fallback_parse("Cash must stay at least 25% of the account.")
+    assert ch["min_cash_pct"] == 25.0
     ch, acts = inbox._fallback_parse("Please close all positions and pause trading.")
     assert ch["trading_paused"] is True and acts == [{"type": "close_all"}]
 

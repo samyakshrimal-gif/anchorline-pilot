@@ -114,7 +114,8 @@ def _fallback_parse(body):
     m = re.search(r"(?:within|after|hold(?:ing)?(?: period)?(?: of)?(?: at most)?)\s*(\d)\s*trading days?", b)
     if m:
         changes["max_hold_trading_days"] = int(m.group(1))
-    m = re.search(r"(?:keep|hold|maintain).{0,30}?(\d+(?:\.\d+)?)\s*%\s*(?:in )?cash", b)
+    m = re.search(r"(?:keep|hold|maintain|minimum|at least).{0,30}?(\d+(?:\.\d+)?)\s*%[^.]{0,40}?\bcash", b) \
+        or re.search(r"cash[^.]{0,30}?(?:at least|minimum of|no less than|above)\s*(\d+(?:\.\d+)?)\s*%", b)
     if m:
         changes["min_cash_pct"] = float(m.group(1))
     if re.search(r"\b(pause|stop|halt) (all )?trading\b", b):
@@ -197,6 +198,16 @@ def _apply(m, rec, rules, rule_changes, run_log, dry):
                   "summary": "Instruction recorded (automatic parser): " + (", ".join(f"{k}={v}" for k, v in ch.items()) or "kept as a standing instruction"),
                   "reply": None}
 
+    # Deterministic safety net: numbers the LLM left as free text are still enforced.
+    if mode == "llm":
+        fb_changes, fb_actions = _fallback_parse(m["body"])
+        llm_changes = parsed.get("changes") or {}
+        for k, v in fb_changes.items():
+            if k not in llm_changes:
+                llm_changes[k] = v
+        parsed["changes"] = llm_changes
+        have = {a.get("type") for a in (parsed.get("actions") or []) if isinstance(a, dict)}
+        parsed["actions"] = (parsed.get("actions") or []) + [a for a in fb_actions if a["type"] not in have]
     changes, notes = _validate(parsed.get("changes"), rules)
     extra = (parsed.get("extra_instruction") or "").strip()
     acts = [a for a in (parsed.get("actions") or []) if isinstance(a, dict) and a.get("type") in ACTIONS]
