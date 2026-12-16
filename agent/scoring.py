@@ -60,7 +60,7 @@ Additional standing instructions from the investment head (follow them):
 
 Return JSON: {{"decisions": [{{"id": str, "symbol": str, "action": "buy"|"skip",
 "conviction": number 0-1, "event_type": one of {types},
-"reason": "one or two plain sentences a committee member can check against the article"}}]}}
+"reason": "for buy: one or two plain sentences a committee member can check against the article; for skip: at most 12 words"}}]}}
 Include every item id exactly once."""
 
 
@@ -81,7 +81,7 @@ def _item_line(it, ctx):
     }
 
 
-def llm_decide(items, ctx, rules, chunk=15, total_budget_s=240):
+def llm_decide(items, ctx, rules, chunk=10, total_budget_s=240):
     """Decide in batches of `chunk` items, each with its own time limit. A batch that
     fails or runs out of time is left out, and score() handles it with the rules."""
     import time as _t
@@ -91,8 +91,9 @@ def llm_decide(items, ctx, rules, chunk=15, total_budget_s=240):
         if left < 20:
             break
         try:
-            out.update(_llm_batch(items[i:i + chunk], ctx, rules, min(90, left)))
-        except Exception:
+            out.update(_llm_batch(items[i:i + chunk], ctx, rules, min(80, left)))
+        except Exception as e:
+            llm.ERRORS.append(f"batch {i // chunk + 1}: {str(e)[:150]}")
             continue
     if not out and items:
         raise llm.LLMError("no batch succeeded")
@@ -105,7 +106,7 @@ def _llm_batch(items, ctx, rules, budget_s):
     system = SYSTEM.format(extra=extra, short_note=short_note, types=EVENT_TYPES)
     import json
     payload = json.dumps([_item_line(it, ctx) for it in items], default=str)
-    out = llm.chat_json(system, "News items:\n" + payload, max_tokens=4000, budget_s=budget_s)
+    out = llm.chat_json(system, "News items:\n" + payload, max_tokens=2500, budget_s=budget_s)
     decisions = out.get("decisions", out if isinstance(out, list) else [])
     return {d.get("id"): d for d in decisions if isinstance(d, dict)}
 

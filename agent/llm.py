@@ -12,12 +12,13 @@ from .config import LLM_API_KEY, LLM_BASE_URL, LLM_MODEL, LLM_PRICE_PER_M, LLM_P
 
 # If the configured model is retired (404), try these in order and remember the one that works.
 FALLBACK_MODELS = {
-    "gemini": ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"],
+    "gemini": ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest"],
     "groq": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"],
 }
 _models = [LLM_MODEL] + [m for m in FALLBACK_MODELS.get(LLM_PROVIDER, []) if m != LLM_MODEL]
 
 USAGE = {"calls": 0, "failures": 0, "prompt_tokens": 0, "completion_tokens": 0}
+ERRORS = []   # recent per-request problems, surfaced in the run log
 # gemini-2.5-flash with thinking off is fast and accurate enough for headline triage;
 # flash-latest (a thinking model) is the fallback.
 
@@ -55,9 +56,10 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
             try:
                 r = s.post(f"{GEMINI_NATIVE}/models/{model}:generateContent", json=body,
                            headers={"x-goog-api-key": LLM_API_KEY, "Content-Type": "application/json"},
-                           timeout=min(60, remaining))
+                           timeout=min(40, remaining))
             except requests.RequestException as e:
                 last = f"{model}: {type(e).__name__}"
+                ERRORS.append(last)
                 break                                   # slow model: try the next one
             if r.status_code == 400 and "thinking" in r.text.lower():
                 gen.pop("thinkingConfig", None)
@@ -66,11 +68,14 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
                 last = f"{model}: 404"
                 break
             if r.status_code in (429, 500, 503):
-                last = f"{model}: {r.status_code}"
+                last = f"{model}: {r.status_code} {r.text[:120]}"
+                ERRORS.append(last)
                 time.sleep(min(5, max(0, deadline - time.monotonic() - 5)))
                 continue
             if r.status_code >= 400:
-                raise LLMError(f"{model}: {r.status_code}: {r.text[:300]}")
+                ERRORS.append(f"{model}: {r.status_code} {r.text[:160]}")
+                last = f"{model}: {r.status_code}"
+                break
             data = r.json()
             u = data.get("usageMetadata") or {}
             USAGE["prompt_tokens"] += int(u.get("promptTokenCount") or 0)
@@ -78,10 +83,16 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
             parts = ((data.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
             text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
             if not text:
-                last = f"{model}: empty response"
+                last = f"{model}: empty response ({(data.get('candidates') or [{}])[0].get('finishReason')})"
+                ERRORS.append(last)
                 break
             USAGE["model_used"] = model
-            return parse_json(text)
+            try:
+                return parse_json(text)
+            except ValueError:
+                last = f"{model}: unparseable JSON"
+                ERRORS.append(last + " " + text[:100])
+                break
     raise LLMError(f"Gemini failed: {last}")
 
 

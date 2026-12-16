@@ -221,6 +221,8 @@ def main():
         day["total_usd"] = round(day["llm_actual_usd"] + day["compute_usd"], 4)
         day["model"] = f"{u['provider']}/{u['model']}"
         summary["llm"] = {k: u[k] for k in ("calls", "failures", "prompt_tokens", "completion_tokens")}
+        if llm.ERRORS:
+            summary["llm"]["errors"] = llm.ERRORS[-5:]
         summary["log"] = log[-30:]
         runs.append(summary)
         if DRY_RUN:

@@ -59,7 +59,9 @@ def main():
     syms = sorted({s for it in filtered for s in it["symbols"][:3]})
     ctx = trader.market_context(b, syms)
     cands, skipped, mode = scoring.score(filtered, ctx, rules, sources)
-    check("LLM made the decisions (not the fallback)", mode == "llm", mode)
+    n_llm = sum(1 for r in cands + skipped if r["decided_by"] == "llm")
+    check("LLM made the decisions (not the fallback)", mode == "llm" and n_llm >= 0.7 * max(1, len(filtered)),
+          f"{mode}; {n_llm}/{len(filtered)} items decided by the LLM; errors: {llm.ERRORS[-6:]}")
     check("Every decision has a written reason", all(r["reason"] for r in cands + skipped),
           f"{len(cands)} buy ideas, {len(skipped)} skips")
     check("Most news is skipped (selectivity)", len(cands) <= max(3, 0.5 * len(filtered)),
