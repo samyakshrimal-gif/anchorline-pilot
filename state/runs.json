@@ -672,5 +672,28 @@
     "log": [
       "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
     ]
+  },
+  {
+    "at": "2026-12-16T16:55:59+00:00",
+    "et": "2026-12-16 11:55",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "unseen": 0,
+      "window_from": "2026-12-16T16:35:27+00:00"
+    },
+    "news_items": 0,
+    "equity": 99774.12,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": [
+      "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
+    ]
   }
 ]
