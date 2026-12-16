@@ -727,5 +727,36 @@
     "log": [
       "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
     ]
+  },
+  {
+    "at": "2026-12-16T17:15:17+00:00",
+    "et": "2026-12-16 12:15",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 55,
+      "unseen": 25,
+      "window_from": "2026-12-16T16:55:12+00:00"
+    },
+    "news_items": 25,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 99756.01,
+    "ok": true,
+    "llm": {
+      "calls": 19,
+      "failures": 0,
+      "prompt_tokens": 6232,
+      "completion_tokens": 6018,
+      "errors": [
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-3-flash-preview: unparseable JSON {\n  \"decisions\": [\n    {\n      \"id\": \"alp-145675687\",\n      \"symbol\": \"TELIA\",\n      \"action\": \"skip",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": []
   }
 ]
