@@ -13,8 +13,7 @@ from .config import LLM_API_KEY, LLM_BASE_URL, LLM_MODEL, LLM_PRICE_PER_M, LLM_P
 # If the configured model is retired (404), try these in order and remember the one that works.
 FALLBACK_MODELS = {
     # Gemma runs on the same free key with a far larger daily quota: the last-resort model.
-    "gemini": ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest",
-               "gemma-3-27b-it"],
+    "gemini": ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest"],
     "groq": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"],
 }
 _models = [LLM_MODEL] + [m for m in FALLBACK_MODELS.get(LLM_PROVIDER, []) if m != LLM_MODEL]
@@ -109,7 +108,32 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, deadline
                 last = f"{model}: unparseable JSON"
                 ERRORS.append(last + " " + text[:100])
                 break
+    if not _DISCOVERED and _discover(s):
+        return _gemini_native(system, user, max_tokens, temperature, session, deadline)
     raise LLMError(f"Gemini failed: {last}")
+
+
+_DISCOVERED = []
+
+
+def _discover(s):
+    """When every configured model is out of quota or overloaded, ask the API which
+    models this key can use and add a few text models (flash / gemma) not yet tried."""
+    _DISCOVERED.append(True)
+    try:
+        r = s.get(f"{GEMINI_NATIVE}/models?pageSize=200", headers={"x-goog-api-key": LLM_API_KEY}, timeout=15)
+        names = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+                 if "generateContent" in (m.get("supportedGenerationMethods") or [])]
+    except Exception:
+        return False
+    skip = ("tts", "image", "audio", "live", "embedding", "vision", "thinking-exp", "computer")
+    pick = [n for n in names if ("flash" in n or "gemma" in n) and not any(k in n for k in skip) and n not in _models]
+    pick.sort(key=lambda n: (0 if "gemma" in n and "27b" in n else 1 if "flash" in n else 2, n))
+    for n in pick[:3]:
+        _models.append(n)
+    if pick:
+        ERRORS.append(f"discovered fallback models: {pick[:3]}")
+    return bool(pick)
 
 
 def _quota_file():
