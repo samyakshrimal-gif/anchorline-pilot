@@ -526,5 +526,39 @@
       "1 unrelated or bulk emails skipped (not logged)",
       "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
     ]
+  },
+  {
+    "at": "2026-12-16T16:07:44+00:00",
+    "et": "2026-12-16 11:07",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 33,
+      "unseen": 33,
+      "window_from": "2026-12-16T15:48:42+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "AMD",
+      "CLBT",
+      "GILD",
+      "RCL"
+    ],
+    "equity": 99725.79,
+    "ok": true,
+    "llm": {
+      "calls": 10,
+      "failures": 0,
+      "prompt_tokens": 5369,
+      "completion_tokens": 2474,
+      "errors": [
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": [
+      "news source errors: {'sec_8k': 'SEC ticker map unavailable (HTTP 403)'}"
+    ]
   }
 ]

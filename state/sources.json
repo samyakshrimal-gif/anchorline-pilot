@@ -1,11 +1,20 @@
 {
   "alpaca_news": {
     "wins": 2.4,
-    "losses": 1.6,
-    "trades": 0,
-    "pnl": 0.0,
-    "history": [],
-    "trust": 0.6
+    "losses": 3.6,
+    "trades": 1,
+    "pnl": -257.07,
+    "history": [
+      {
+        "at": "2026-12-16T16:08:46+00:00",
+        "trade_id": "T20261216-WULF",
+        "symbol": "WULF",
+        "pnl_pct": -4.32,
+        "trust_before": 0.6,
+        "trust_after": 0.4
+      }
+    ],
+    "trust": 0.4
   },
   "sec_8k": {
     "wins": 2.2,
@@ -22,5 +31,22 @@
     "pnl": 0.0,
     "history": [],
     "trust": 0.5
+  },
+  "alpaca_news:product": {
+    "wins": 2.4,
+    "losses": 3.6,
+    "trades": 1,
+    "pnl": -257.07,
+    "history": [
+      {
+        "at": "2026-12-16T16:08:46+00:00",
+        "trade_id": "T20261216-WULF",
+        "symbol": "WULF",
+        "pnl_pct": -4.32,
+        "trust_before": 0.6,
+        "trust_after": 0.4
+      }
+    ],
+    "trust": 0.4
   }
 }
