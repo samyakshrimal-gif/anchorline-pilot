@@ -2286,5 +2286,16 @@
     "action": "buy",
     "reason": "BAE Systems secured notable U.S. Army and naval defense contracts totaling nearly $300 million.",
     "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-16T17:45:22+00:00",
+    "symbol": "GDWN",
+    "source": "alpaca_news",
+    "headline": "Goodwin PLC Reports Half-Year Results and Board Changes",
+    "url": "https://www.investegate.co.uk/announcement/rns/goodwin-plc--gdwn/half-year-financial-report/9927887",
+    "score": 0.14,
+    "action": "skip",
+    "reason": "Half-year results and board changes do not provide a clear short-term bullish catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
