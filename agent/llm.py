@@ -18,6 +18,8 @@ FALLBACK_MODELS = {
 _models = [LLM_MODEL] + [m for m in FALLBACK_MODELS.get(LLM_PROVIDER, []) if m != LLM_MODEL]
 
 USAGE = {"calls": 0, "failures": 0, "prompt_tokens": 0, "completion_tokens": 0}
+# gemini-2.5-flash with thinking off is fast and accurate enough for headline triage;
+# flash-latest (a thinking model) is the fallback.
 
 
 class LLMError(Exception):
@@ -31,32 +33,41 @@ def available():
 GEMINI_NATIVE = "https://generativelanguage.googleapis.com/v1beta"
 
 
-def _gemini_native(system, user, max_tokens, temperature, session=None, timeout=60):
-    """Google's own generateContent API (used first for the gemini provider)."""
+def _gemini_native(system, user, max_tokens, temperature, session=None, deadline=None):
+    """Google's own generateContent API (used for the gemini provider).
+    Bounded by `deadline` (a time.monotonic() value): never stalls a trading run."""
     s = session or requests
+    deadline = deadline or (time.monotonic() + 100)
     last = None
     for model in list(_models):
-        body = {
-            "systemInstruction": {"parts": [{"text": system}]},
-            "contents": [{"role": "user", "parts": [{"text": user}]}],
-            "generationConfig": {"temperature": temperature, "maxOutputTokens": max(max_tokens, 1024),
-                                 "responseMimeType": "application/json"},
-        }
+        gen = {"temperature": temperature, "maxOutputTokens": max(max_tokens, 1024),
+               "responseMimeType": "application/json"}
+        if "2.5-flash" in model:
+            gen["thinkingConfig"] = {"thinkingBudget": 0}     # fast, no hidden reasoning tokens
+        body = {"systemInstruction": {"parts": [{"text": system}]},
+                "contents": [{"role": "user", "parts": [{"text": user}]}],
+                "generationConfig": gen}
         for attempt in range(2):
+            remaining = deadline - time.monotonic()
+            if remaining < 5:
+                raise LLMError(f"time budget used up (last: {last})")
             USAGE["calls"] += 1
             try:
                 r = s.post(f"{GEMINI_NATIVE}/models/{model}:generateContent", json=body,
                            headers={"x-goog-api-key": LLM_API_KEY, "Content-Type": "application/json"},
-                           timeout=timeout)
+                           timeout=min(60, remaining))
             except requests.RequestException as e:
-                last = f"{model}: {e}"
+                last = f"{model}: {type(e).__name__}"
+                break                                   # slow model: try the next one
+            if r.status_code == 400 and "thinking" in r.text.lower():
+                gen.pop("thinkingConfig", None)
                 continue
             if r.status_code == 404:
                 last = f"{model}: 404"
                 break
             if r.status_code in (429, 500, 503):
-                last = f"{model}: {r.status_code} {r.text[:150]}"
-                time.sleep(6 * (attempt + 1))
+                last = f"{model}: {r.status_code}"
+                time.sleep(min(5, max(0, deadline - time.monotonic() - 5)))
                 continue
             if r.status_code >= 400:
                 raise LLMError(f"{model}: {r.status_code}: {r.text[:300]}")
@@ -65,29 +76,25 @@ def _gemini_native(system, user, max_tokens, temperature, session=None, timeout=
             USAGE["prompt_tokens"] += int(u.get("promptTokenCount") or 0)
             USAGE["completion_tokens"] += int(u.get("candidatesTokenCount") or 0) + int(u.get("thoughtsTokenCount") or 0)
             parts = ((data.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
-            text = "".join(p.get("text", "") for p in parts)
+            text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
             if not text:
-                last = f"{model}: empty response {str(data)[:150]}"
-                continue
-            if _models[0] != model:
-                while _models and _models[0] != model:
-                    _models.pop(0)
+                last = f"{model}: empty response"
+                break
+            USAGE["model_used"] = model
             return parse_json(text)
-    raise LLMError(f"Gemini native failed: {last}")
+    raise LLMError(f"Gemini failed: {last}")
 
 
-def chat_json(system, user, max_tokens=4000, temperature=0.2, retries=3, session=None):
+def chat_json(system, user, max_tokens=4000, temperature=0.2, retries=3, session=None, budget_s=100):
     if not available():
         raise LLMError("no LLM key configured")
+    deadline = time.monotonic() + budget_s
     if LLM_PROVIDER == "gemini":
         try:
-            return _gemini_native(system, user, max_tokens, temperature, session)
-        except LLMError as e:
-            native_err = str(e)
-            if "401" in native_err or "403" in native_err or "API key" in native_err:
-                USAGE["failures"] += 1
-                raise
-        # fall through to the OpenAI-compatible endpoint
+            return _gemini_native(system, user, max_tokens, temperature, session, deadline)
+        except LLMError:
+            USAGE["failures"] += 1
+            raise
     s = session or requests
     body = {
         "model": _models[0],
@@ -146,7 +153,7 @@ def usage_cost():
     return {
         **USAGE,
         "provider": LLM_PROVIDER,
-        "model": _models[0],
+        "model": USAGE.get("model_used") or _models[0],
         "list_price_usd": round(list_cost, 4),
         # Free tier: what we actually pay. Set LLM_FREE_TIER=0 if on a paid key.
         "actual_usd": 0.0 if __import__("os").getenv("LLM_FREE_TIER", "1") == "1" else round(list_cost, 4),

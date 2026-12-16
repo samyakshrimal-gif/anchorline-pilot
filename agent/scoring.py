@@ -81,13 +81,31 @@ def _item_line(it, ctx):
     }
 
 
-def llm_decide(items, ctx, rules):
+def llm_decide(items, ctx, rules, chunk=15, total_budget_s=240):
+    """Decide in batches of `chunk` items, each with its own time limit. A batch that
+    fails or runs out of time is left out, and score() handles it with the rules."""
+    import time as _t
+    t0, out = _t.monotonic(), {}
+    for i in range(0, len(items), chunk):
+        left = total_budget_s - (_t.monotonic() - t0)
+        if left < 20:
+            break
+        try:
+            out.update(_llm_batch(items[i:i + chunk], ctx, rules, min(90, left)))
+        except Exception:
+            continue
+    if not out and items:
+        raise llm.LLMError("no batch succeeded")
+    return out
+
+
+def _llm_batch(items, ctx, rules, budget_s):
     extra = "\n".join(f"- {x}" for x in rules.get("extra_instructions") or []) or "- (none)"
     short_note = "" if not rules.get("allow_short") else " (shorting is disabled in this build regardless)"
     system = SYSTEM.format(extra=extra, short_note=short_note, types=EVENT_TYPES)
     import json
     payload = json.dumps([_item_line(it, ctx) for it in items], default=str)
-    out = llm.chat_json(system, "News items:\n" + payload, max_tokens=6000)
+    out = llm.chat_json(system, "News items:\n" + payload, max_tokens=4000, budget_s=budget_s)
     decisions = out.get("decisions", out if isinstance(out, list) else [])
     return {d.get("id"): d for d in decisions if isinstance(d, dict)}
 
@@ -123,10 +141,11 @@ def score(items, ctx, rules, sources_state):
     candidates, skipped = [], []
     for it in items:
         d = decisions.get(it["id"]) if mode == "llm" else None
+        item_mode = mode
         if d is None:
             d = rule_decide(it)
             if mode == "llm":
-                d["reason"] = "LLM omitted this item; " + d["reason"]
+                item_mode = "rules (LLM batch unavailable)"
         sym = (d.get("symbol") or it["symbols"][0]).upper()
         if sym not in [s.upper() for s in it["symbols"]]:
             sym = it["symbols"][0].upper()
@@ -136,7 +155,7 @@ def score(items, ctx, rules, sources_state):
         final = round(0.65 * conv + 0.35 * trust, 4)
         row = {**it, "symbol": sym, "action": d.get("action", "skip"), "conviction": conv,
                "event_type": etype, "source_trust": round(trust, 3), "score": final,
-               "reason": (d.get("reason") or "").strip()[:500], "decided_by": mode}
+               "reason": (d.get("reason") or "").strip()[:500], "decided_by": item_mode}
         (candidates if row["action"] == "buy" else skipped).append(row)
     candidates.sort(key=lambda r: r["score"], reverse=True)
     return candidates, skipped, mode
