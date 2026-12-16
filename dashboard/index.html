@@ -1,91 +1,114 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anchorline Pilot · Investment head</title>
+<title>Anchorline · Trading terminal</title>
 <link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
 <body>
-<header><div><h1>Anchorline Capital · News-driven pilot</h1><div class="sub">Paper trading, Alpaca · <span class="win">Dec 2026</span> · full view for the investment head</div></div><nav id="nav"></nav></header>
+<div id="shell"></div>
 <main>
-  <div id="health"></div>
-  <div class="kpis" id="kpis"></div>
-  <div class="card"><h2>Portfolio value</h2><p class="note">Every run (about every 10 minutes in market hours). Dashed line is the $100,000 start.</p><div id="eq"></div></div>
-  <div class="card"><h2>Profit or loss per completed trade</h2><p class="note">Blue gained, red lost. Hover a bar for the exit reason.</p><div id="bars"></div></div>
-  <div class="card"><h2>Open positions</h2><p class="note">Each has a broker-side stop-loss and take-profit, and must exit within 3 trading days.</p><div class="scroll" id="open"></div></div>
-  <div class="card"><h2>Every trade and its reason</h2><p class="note">Newest first. Follow the news link to check the reason against the source.</p><div class="scroll" id="trades"></div></div>
-  <div class="row2">
-    <div class="card"><h2>Cost of running the system, per day</h2><p class="note">Free-tier LLM, GitHub Actions and Vercel: actual spend is $0. List price shows what the same tokens would cost on a paid tier.</p><div id="costs"></div></div>
-    <div class="card"><h2>Source trust (learned)</h2><p class="note">Starts from a prior and moves after every closed trade. A source that keeps leading the system wrong needs more conviction to clear the bar.</p><div id="sources"></div></div>
+  <div class="grid">
+    <section class="card hero c12 fade">
+      <div class="head"><div><div class="eyebrow">Portfolio value · investment head view</div></div><div id="updated" class="muted mono" style="font-size:12px"></div></div>
+      <div class="hero-top"><div class="big" id="big">$100,000.00</div><div id="chg"></div></div>
+      <div class="hero-meta" id="meta"></div>
+      <div id="eq" style="margin-top:14px"></div>
+    </section>
+    <div id="kpis" style="display:contents"></div>
+
+    <section class="card c7 fade"><div class="head"><div><h2>Open positions</h2><div class="sub">Each has a broker-side stop-loss and target, and is sold within 3 trading days.</div></div></div><div class="scroll" id="open"></div></section>
+    <section class="card c5 fade"><h2>Profit or loss per completed trade</h2><div class="sub">Green gained, red lost. Hover for the exit reason.</div><div id="bars"></div></section>
+
+    <section class="card c12 fade"><h2>Trade blotter</h2><div class="sub">Every trade with its written reason and the news it came from. Newest first.</div><div class="scroll" id="trades"></div></section>
+
+    <section class="card c4 fade"><h2>Source trust (learned)</h2><div class="sub">Moves after every closed trade. A source that keeps being wrong needs stronger news to trade.</div><div id="sources"></div></section>
+    <section class="card c4 fade"><h2>Rules in force</h2><div class="sub">Changed only by verified email from the investment head.</div><div id="rules"></div></section>
+    <section class="card c4 fade"><h2>Running cost</h2><div class="sub">Free-tier AI, GitHub Actions and Vercel. List price shows the paid-tier equivalent.</div><div id="costs"></div></section>
+
+    <section class="card c6 fade"><h2>Instruction log</h2><div class="sub">Each change to the pilot's conditions and the email it came from.</div><div id="changes"></div></section>
+    <section class="card c6 fade"><h2>Emails received</h2><div class="sub">Instructions from the investment head and the broker's trade notifications only.</div><div class="scroll" id="emails"></div></section>
+
+    <section class="card c6 fade"><h2>News passed on</h2><div class="sub">What the system read and why it did not trade. Quiet days show here.</div><div class="scroll" id="decisions"></div></section>
+    <section class="card c6 fade"><h2>Evening briefings sent</h2><div class="sub">The daily email to the investment head, before each US open.</div><div id="reports"></div></section>
+
+    <section class="card c12 fade"><h2>System runs</h2><div class="sub">The system runs itself about every 10 minutes in market hours.</div><div class="scroll" id="runs"></div></section>
   </div>
-  <div class="card"><h2>Changes to the pilot's conditions</h2><p class="note">Applied only from the authorised, verified address. Each shows the email it came from.</p><div class="scroll" id="changes"></div></div>
-  <div class="card"><h2>Current rules</h2><div class="scroll" id="rules"></div></div>
-  <div class="row2">
-    <div class="card"><h2>Emails received</h2><p class="note">Instructions from the investment head and the broker's trade notifications only.</p><div class="scroll" id="emails"></div></div>
-    <div class="card"><h2>Recent news not traded</h2><p class="note">Why the system passed. Quiet days are visible here.</p><div class="scroll" id="decisions"></div></div>
-  </div>
-  <div class="card"><h2>Evening reports sent</h2><div id="reports"></div></div>
-  <div class="card"><h2>System runs</h2><div class="scroll" id="runs"></div></div>
 </main>
-<footer>Paper money only. Not investment advice. Data refreshes every 60 seconds.</footer>
+<footer>Paper money only. Not investment advice. Refreshes every 60 seconds.</footer>
 <script>
-document.getElementById("nav").innerHTML = nav("index.html");
 async function render() {
   const D = await loadAll(), S = summary(D);
-  $("#health").innerHTML = healthBanner(D);
-  const todayCost = Object.entries(D.costs || {}).sort().at(-1);
-  $("#kpis").innerHTML = [
-    kpi("Portfolio value", money(S.equity), `${signed(S.pnl)} (${pct(S.ret)})`, cls(S.pnl)),
-    kpi("Cash", money(S.cash, 0), `${(S.cash / S.equity * 100).toFixed(0)}% of portfolio`),
-    kpi("Completed trades", `${S.closed.length} / ${S.target}`, `${S.wins} winners${S.closed.length ? ", " + Math.round(S.wins / S.closed.length * 100) + "% hit rate" : ""}`),
-    kpi("Realised P&L", signed(S.realised), "closed trades only", cls(S.realised)),
-    kpi("Open positions", S.open.length, S.open.map(t => t.symbol).join(", ") || "none"),
-    kpi("Cost today", todayCost ? money(todayCost[1].total_usd || 0) : "$0.00", todayCost ? `${todayCost[1].llm_calls} LLM calls, ${todayCost[1].runs} runs` : ""),
-  ].join("");
-  lineChart($("#eq"), D.equity);
+  $("#shell").innerHTML = shell("index.html", D);
+  countUp($("#big"), S.equity, v => money(v));
+  $("#chg").innerHTML = `${chip(S.ret)} <span class="mono ${cls(S.pnl)}" style="margin-left:8px">${signed(S.pnl)}</span> <span class="muted">since $100,000 start</span>`;
+  $("#updated").textContent = D.equity.length ? "as of " + ist(D.equity.at(-1).at) : "";
+  $("#meta").innerHTML = [["Realised P&amp;L", `<span class="${cls(S.realised)}">${signed(S.realised)}</span>`], ["Invested", money(S.invested, 0)],
+    ["Cash", money(S.cash, 0)], ["Open positions", S.open.length]].map(([l, v]) => `<div>${l}<b>${v}</b></div>`).join("");
+  areaChart($("#eq"), D.equity);
+
+  const today = Object.entries(D.costs || {}).sort().at(-1);
+  const minCash = (D.rules && D.rules.min_cash_pct) || 10;
+  $("#kpis").innerHTML =
+    kpi("wallet", "Cash buffer", `${(S.cash / S.equity * 100).toFixed(0)}%`, `never below ${minCash}%`, progress(S.cash / S.equity, true)) +
+    kpi("target", "Completed trades", `${S.closed.length}<span class="muted" style="font-size:18px"> / ${S.target}</span>`, "committee minimum", progress(S.closed.length / S.target)) +
+    kpi("bolt", "Hit rate", S.closed.length ? Math.round(S.wins / S.closed.length * 100) + "%" : "–", `${S.wins} of ${S.closed.length} trades profitable`) +
+    kpi("layers", "Cost today", today ? money(today[1].total_usd || 0) : "$0.00", today ? `${today[1].llm_calls} AI calls · ${today[1].runs} runs` : "");
+
+  const newsCell = t => `<div class="reason">${esc(t.reason)}<span class="src"><a href="${esc(t.news.url)}" target="_blank" rel="noopener">${esc(t.news.headline)}</a> · ${esc(t.news.source)} · ${ist(t.news.published)}</span></div>`;
+  $("#open").innerHTML = S.open.length ? `<table class="tbl"><tr><th>Stock</th><th class="r">Qty</th><th class="r">Entry</th><th class="r">Last</th><th class="r">P&amp;L</th><th class="r">Stop / target</th></tr>
+    ${S.open.map(t => `<tr><td><div class="sym">${logo(t.symbol)}<div>${esc(t.symbol)}<div class="muted" style="font-size:11px;font-weight:400">${ist(t.entry_filled_at || t.entry_time)}</div></div></div></td>
+      <td class="r mono">${t.qty}</td><td class="r mono">${money(t.entry_price)}</td><td class="r mono">${t.last_price ? money(t.last_price) : "–"}</td>
+      <td class="r mono ${cls(t.unrealised_pl || 0)}">${t.unrealised_pl != null ? signed(t.unrealised_pl) : "–"}</td>
+      <td class="r mono muted">${money(t.stop_loss)} / ${money(t.take_profit)}</td></tr>`).join("")}</table>` : `<div class="empty">No open positions right now.</div>`;
   pnlBars($("#bars"), S.closed.slice().sort((a, b) => (a.exit_time || "").localeCompare(b.exit_time || "")));
 
-  const newsCell = t => `<td class="reason">${esc(t.reason)}<span class="src"><a href="${esc(t.news.url)}" target="_blank" rel="noopener">${esc(t.news.headline)}</a> · ${esc(t.news.source)} · ${ist(t.news.published)}${(t.supporting_news || []).length ? ` · +${t.supporting_news.length} supporting` : ""}</span></td>`;
-  $("#open").innerHTML = S.open.length ? `<table><tr><th>Stock</th><th>Bought</th><th class="num">Qty</th><th class="num">Entry</th><th class="num">Now</th><th class="num">Unrealised</th><th class="num">Stop / Target</th><th>Reason and news</th></tr>
-    ${S.open.map(t => `<tr><td><b>${esc(t.symbol)}</b></td><td>${ist(t.entry_filled_at || t.entry_time)}</td><td class="num">${t.qty}</td><td class="num">${money(t.entry_price)}</td><td class="num">${t.last_price ? money(t.last_price) : "–"}</td><td class="num ${cls(t.unrealised_pl || 0)}">${t.unrealised_pl != null ? signed(t.unrealised_pl) : "–"}</td><td class="num">${money(t.stop_loss)} / ${money(t.take_profit)}</td>${newsCell(t)}</tr>`).join("")}</table>` : `<p class="muted">No open positions.</p>`;
+  const all = D.trades.slice().sort((a, b) => (b.entry_time || "").localeCompare(a.entry_time || ""));
+  $("#trades").innerHTML = all.length ? `<table class="tbl"><tr><th>Stock</th><th>Status</th><th>Entry</th><th>Exit</th><th class="r">P&amp;L</th><th class="r">Score</th><th>Why, and the news it came from</th></tr>
+    ${all.map(t => `<tr><td><div class="sym">${logo(t.symbol)}<div>${esc(t.symbol)}<div><span class="pill">${esc(t.event_type)}</span></div></div></div></td>
+      <td>${esc(t.status)}${t.exit_reason ? `<div class="muted" style="font-size:12px">${esc(t.exit_reason)}</div>` : ""}</td>
+      <td class="mono" style="font-size:12px">${ist(t.entry_filled_at || t.entry_time)}<br>${t.qty} @ ${money(t.entry_price)}</td>
+      <td class="mono" style="font-size:12px">${t.exit_time ? ist(t.exit_time) + "<br>@ " + money(t.exit_price) : "–"}</td>
+      <td class="r mono ${cls(t.pnl || 0)}">${t.pnl != null ? signed(t.pnl) + "<br>" + pct(t.pnl_pct) : "–"}</td>
+      <td class="r mono">${(t.score || 0).toFixed(2)}<div class="muted" style="font-size:11px">conv ${(t.conviction || 0).toFixed(2)} · trust ${(t.source_trust || 0).toFixed(2)}</div></td>
+      <td>${newsCell(t)}</td></tr>`).join("")}</table>` : `<div class="empty">No trades yet. The first ones come after the US open, when news clears the bar.</div>`;
 
-  const all = D.trades.filter(t => t.status !== "dry_run").slice().sort((a, b) => (b.entry_time || "").localeCompare(a.entry_time || ""));
-  $("#trades").innerHTML = all.length ? `<table><tr><th>Stock</th><th>Status</th><th>Entry</th><th>Exit</th><th class="num">P&amp;L</th><th class="num">Score</th><th>Reason and news</th></tr>
-    ${all.map(t => `<tr><td><b>${esc(t.symbol)}</b><br><span class="pill">${esc(t.event_type)}</span></td>
-      <td>${esc(t.status)}${t.exit_reason ? `<br><span class="muted">${esc(t.exit_reason)}</span>` : ""}</td>
-      <td>${ist(t.entry_filled_at || t.entry_time)}<br>${t.qty} @ ${money(t.entry_price)}</td>
-      <td>${t.exit_time ? ist(t.exit_time) + "<br>@ " + money(t.exit_price) : "–"}</td>
-      <td class="num ${cls(t.pnl || 0)}">${t.pnl != null ? signed(t.pnl) + "<br>" + pct(t.pnl_pct) : "–"}</td>
-      <td class="num">${(t.score || 0).toFixed(2)}<br><span class="muted">conv ${(t.conviction || 0).toFixed(2)} · trust ${(t.source_trust || 0).toFixed(2)}</span></td>
-      ${newsCell(t)}</tr>`).join("")}</table>` : `<p class="muted">No trades yet.</p>`;
-
-  const costs = Object.entries(D.costs || {}).sort().reverse();
-  $("#costs").innerHTML = costs.length ? `<table><tr><th>Day (NY)</th><th class="num">Runs</th><th class="num">LLM calls</th><th class="num">Tokens</th><th class="num">List price</th><th class="num">Actual</th></tr>
-    ${costs.map(([d, c]) => `<tr><td>${d}</td><td class="num">${c.runs}</td><td class="num">${c.llm_calls}</td><td class="num">${(c.tokens || 0).toLocaleString()}</td><td class="num">${money(c.llm_list_usd || 0, 3)}</td><td class="num"><b>${money(c.total_usd || 0)}</b></td></tr>`).join("")}</table><p class="note">Model: ${esc((costs[0][1] || {}).model || "")}</p>` : `<p class="muted">No runs yet.</p>`;
-
-  const src = Object.entries(D.sources || {}).sort((a, b) => a[0].localeCompare(b[0]));
-  $("#sources").innerHTML = src.length ? `<table><tr><th>Source</th><th class="num">Trust</th><th class="num">Trades</th><th class="num">P&amp;L</th><th>Last change</th></tr>
-    ${src.map(([k, v]) => { const h = (v.history || []).at(-1); const tr = v.trust ?? v.wins / (v.wins + v.losses);
-      return `<tr><td>${esc(k)}</td><td class="num">${tr.toFixed(2)}</td><td class="num">${v.trades}</td><td class="num ${cls(v.pnl)}">${signed(v.pnl || 0, 0)}</td><td>${h ? `${h.trust_before.toFixed(2)} → ${h.trust_after.toFixed(2)} after ${esc(h.symbol)}` : "<span class='muted'>prior</span>"}</td></tr>`; }).join("")}</table>` : "";
-
-  const ch = (D.rule_changes || []).slice().reverse();
-  $("#changes").innerHTML = ch.length ? `<table><tr><th>When</th><th>Email</th><th>What changed</th></tr>
-    ${ch.map(c => `<tr><td>${ist(c.at)}</td><td>${esc(c.subject)}<br><span class="muted">${esc((c.email_excerpt || "").slice(0, 220))}</span></td>
-      <td>${esc(c.summary || "")}<br>${Object.entries(c.after || {}).map(([k, v]) => `<span class="pill">${esc(k)}: ${esc(JSON.stringify(c.before[k]))} → ${esc(JSON.stringify(v))}</span>`).join(" ")}${c.extra_instruction ? `<br><span class="muted">Standing instruction: ${esc(c.extra_instruction)}</span>` : ""}</td></tr>`).join("")}</table>` : `<p class="muted">No changes received yet. The pilot runs on its original rules.</p>`;
+  const src = Object.entries(D.sources || {}).filter(([k]) => !k.includes(":")).sort((a, b) => a[0].localeCompare(b[0]));
+  const names = { alpaca_news: "Company newswire", sec_8k: "SEC 8-K filings", fed_press: "Federal Reserve" };
+  $("#sources").innerHTML = src.map(([k, v]) => { const tr = v.trust ?? v.wins / (v.wins + v.losses);
+    const c = tr >= 0.55 ? "#34d399" : tr >= 0.45 ? "#fbbf24" : "#fb7185";
+    return `<div class="trust"><span>${esc(names[k] || k)}<div class="muted" style="font-size:11px">${v.trades} trades · ${signed(v.pnl || 0, 0)}</div></span>
+      <span class="t"><i style="width:${(tr * 100).toFixed(0)}%;background:${c}"></i></span><span class="mono r">${tr.toFixed(2)}</span></div>`; }).join("");
 
   const R = D.rules || {};
-  const show = ["max_position_pct", "target_position_pct", "min_cash_pct", "max_hold_trading_days", "planned_hold_trading_days", "max_new_trades_per_day", "max_open_positions", "min_conviction", "stop_loss_pct", "take_profit_pct", "trading_paused", "blocked_symbols", "blocked_sources", "report_time_et", "pilot_end_date"];
-  $("#rules").innerHTML = `<table>${show.filter(k => k in R).map(k => `<tr><td>${esc(k)}</td><td>${esc(JSON.stringify(R[k]))}</td></tr>`).join("")}
-    ${(R.extra_instructions || []).map(x => `<tr><td>standing instruction</td><td>${esc(x)}</td></tr>`).join("")}</table>`;
+  const rows = [["Max per stock", `${R.max_position_pct}%`], ["Buy size", `${R.target_position_pct}%`], ["Min cash", `${R.min_cash_pct}%`],
+    ["Sell within", `${R.max_hold_trading_days} trading days`], ["Stop-loss / target", `${R.stop_loss_pct}% / ${R.take_profit_pct}%`],
+    ["New trades a day", R.max_new_trades_per_day], ["Pilot end", R.pilot_end_date || "open-ended"], ["Status", R.trading_paused ? '<span class="down">PAUSED</span>' : '<span class="up">Trading</span>']];
+  $("#rules").innerHTML = `<table class="tbl">${rows.map(([k, v]) => `<tr><td class="muted">${k}</td><td class="r mono">${v}</td></tr>`).join("")}</table>` +
+    (R.extra_instructions || []).map(x => `<div class="pill" style="margin-top:8px;white-space:normal">${esc(x)}</div>`).join("");
+
+  const costs = Object.entries(D.costs || {}).sort().reverse().slice(0, 6);
+  $("#costs").innerHTML = costs.length ? `<table class="tbl"><tr><th>Day</th><th class="r">AI calls</th><th class="r">List</th><th class="r">Actual</th></tr>
+    ${costs.map(([d, c]) => `<tr><td class="mono">${d.slice(5)}</td><td class="r mono">${c.llm_calls}</td><td class="r mono muted">${money(c.llm_list_usd || 0, 3)}</td><td class="r mono"><b>${money(c.total_usd || 0)}</b></td></tr>`).join("")}</table>
+    <div class="muted" style="font-size:11px;margin-top:8px">Model: ${esc((costs[0][1] || {}).model || "")}</div>` : `<div class="empty">No runs yet.</div>`;
+
+  const ch = (D.rule_changes || []).slice().reverse();
+  $("#changes").innerHTML = ch.length ? `<ul class="feed">${ch.map(c => `<li><span class="when">${ist(c.at)}</span><div><b>${esc(c.summary || "Rule change")}</b>
+    <div>${Object.entries(c.after || {}).map(([k, v]) => `<span class="pill">${esc(k)}: ${esc(JSON.stringify(c.before[k]))} → ${esc(JSON.stringify(v))}</span>`).join(" ")}</div>
+    <div class="muted" style="font-size:12px;margin-top:4px">“${esc((c.email_excerpt || "").slice(0, 200))}”</div></div></li>`).join("")}</ul>` : `<div class="empty">No changes received yet. The pilot runs on its original rules.</div>`;
 
   const em = (D.emails || []).slice().reverse();
-  $("#emails").innerHTML = em.length ? `<table><tr><th>When</th><th>From</th><th>Subject</th><th>Handled</th></tr>${em.map(e => `<tr><td>${ist(e.received_run)}</td><td>${esc(e.from)}</td><td>${esc(e.subject)}</td><td>${esc(e.handled)}</td></tr>`).join("")}</table>` : `<p class="muted">No emails yet.</p>`;
+  $("#emails").innerHTML = em.length ? `<ul class="feed">${em.map(e => `<li><span class="when">${ist(e.received_run)}</span><div><b>${esc(e.subject)}</b><div class="muted" style="font-size:12px">${esc(e.from)} · ${esc(e.handled)}</div></div></li>`).join("")}</ul>` : `<div class="empty">No instructions or trade notifications yet.</div>`;
 
-  const dec = (D.decisions || []).slice(-40).reverse();
-  $("#decisions").innerHTML = dec.length ? `<table><tr><th>Stock</th><th>Headline</th><th>Why not</th></tr>${dec.map(d => `<tr><td>${esc(d.symbol)}</td><td><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc((d.headline || "").slice(0, 90))}</a></td><td>${esc(d.why_not)}${d.reason ? `<br><span class="muted">${esc(d.reason.slice(0, 140))}</span>` : ""}</td></tr>`).join("")}</table>` : `<p class="muted">Nothing evaluated yet.</p>`;
+  const dec = (D.decisions || []).slice(-25).reverse();
+  $("#decisions").innerHTML = dec.length ? `<ul class="feed">${dec.map(d => `<li><span class="when">${esc(d.symbol)}</span><div><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc((d.headline || "").slice(0, 100))}</a>
+    <div class="muted" style="font-size:12px">${esc(d.why_not)}${d.reason ? " · " + esc(d.reason.slice(0, 120)) : ""}</div></div></li>`).join("")}</ul>` : `<div class="empty">Nothing evaluated yet. News is read from the US open.</div>`;
 
   const rp = (D.reports || []).slice().reverse();
-  $("#reports").innerHTML = rp.length ? rp.map(r => `<details><summary>${ist(r.at)} · ${esc(r.subject)}</summary><pre style="white-space:pre-wrap;font-size:12px">${esc(r.text)}</pre></details>`).join("") : `<p class="muted">First report goes out at about 19:15 IST, before the US open.</p>`;
+  $("#reports").innerHTML = rp.length ? rp.map(r => `<details><summary>${ist(r.at)} · ${esc(r.subject)}</summary><pre>${esc(r.text)}</pre></details>`).join("") : `<div class="empty">The first briefing goes out at about 19:15 IST, before the US open.</div>`;
 
-  const runs = D.runs.slice(-25).reverse();
-  $("#runs").innerHTML = `<table><tr><th>Run</th><th>NY time</th><th>OK</th><th>News</th><th>Opened</th><th>Decided by</th><th>Notes</th></tr>${runs.map(r => `<tr><td>${ist(r.at)}</td><td>${esc(r.et)}</td><td>${r.ok ? "✓" : "✗ " + esc(r.error || "")}</td><td>${r.news_items ?? "–"}</td><td>${esc((r.opened || []).join(", "))}</td><td>${esc(r.decided_by || "")}</td><td class="muted">${esc((r.log || []).slice(-2).join(" | ").slice(0, 200))}</td></tr>`).join("")}</table>`;
+  const runs = D.runs.slice(-20).reverse();
+  $("#runs").innerHTML = `<table class="tbl"><tr><th>Run (IST)</th><th>New York</th><th>Status</th><th class="r">News read</th><th>Opened</th><th>Decided by</th><th>Notes</th></tr>
+    ${runs.map(r => `<tr><td class="mono">${ist(r.at)}</td><td class="mono muted">${esc(r.et)}</td><td>${r.ok ? '<span class="up">● ok</span>' : '<span class="down">● ' + esc(r.error || "error") + "</span>"}</td>
+      <td class="r mono">${r.news_items ?? "–"}</td><td class="mono">${esc((r.opened || []).join(", "))}</td><td class="muted">${esc(r.decided_by || "")}</td>
+      <td class="muted" style="font-size:12px">${esc((r.log || []).filter(x => typeof x === "string").slice(-1).join("").slice(0, 120))}</td></tr>`).join("")}</table>`;
 }
 render(); setInterval(render, 60000);
 </script>

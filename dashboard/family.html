@@ -1,55 +1,60 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anchorline Pilot · Family view</title>
+<title>Anchorline · Family view</title>
 <link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="app.js"></script></head>
 <body>
-<header><div><h1>Anchorline Capital · <span id="famname">Your family</span>'s share</h1><div class="sub">For the family's point of contact · paper-money pilot, <span class="win">Dec 2026</span></div></div><nav id="nav"></nav></header>
+<div id="shell"></div>
 <main>
-  <div class="card" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
-    <label for="fam" class="muted">Family</label><select id="fam"></select>
-    <span class="muted" id="share"></span>
+  <div class="grid">
+    <section class="card c12 fade" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+      <div><div class="eyebrow">Family view · for the point of contact</div><div style="font-size:22px;font-weight:700;margin-top:4px" id="famname">Your family</div><div class="muted" id="contact"></div></div>
+      <label class="muted" style="display:flex;gap:10px;align-items:center">Viewing <select id="fam"></select></label>
+    </section>
+    <section class="card hero c12 fade">
+      <div class="eyebrow">Your family's share of the pilot portfolio</div>
+      <div class="hero-top"><div class="big" id="big">$0</div><div id="chg"></div></div>
+      <div class="hero-meta" id="meta"></div>
+      <div id="eq" style="margin-top:14px"></div>
+    </section>
+    <section class="card c7 fade"><h2>Recent trades, and why</h2><div class="sub">Every trade is opened because of a specific news event.</div><div class="scroll" id="trades"></div></section>
+    <section class="card c5 fade"><h2>Your share of each completed trade</h2><div class="sub">Green gained, red lost.</div><div id="bars"></div>
+      <h2 style="margin-top:22px">How your money is protected</h2>
+      <ul class="feed" id="protect"></ul></section>
   </div>
-  <div class="kpis" id="kpis"></div>
-  <div class="card"><h2>Value of your family's share</h2><p class="note">Your share of the whole pilot portfolio since the start.</p><div id="eq"></div></div>
-  <div class="card"><h2>What the portfolio did, trade by trade</h2><p class="note">Your family's portion of each completed trade's result.</p><div id="bars"></div></div>
-  <div class="card"><h2>Recent trades and why</h2><div class="scroll" id="trades"></div></div>
-  <div class="card"><h2>How your money is protected</h2>
-    <ul class="muted" style="margin:0;padding-left:18px">
-      <li>No single stock is allowed to be more than <b id="cap">10%</b> of the portfolio.</li>
-      <li>At least <b id="cashr">10%</b> is always kept in cash; the account cannot borrow.</li>
-      <li>Every position has an automatic stop-loss and is sold within 3 trading days.</li>
-      <li>Every trade is opened because of a specific news event, which you can read in the list above.</li>
-    </ul></div>
 </main>
 <footer>Family names and stakes are illustrative. Paper money only: no real savings are invested in this pilot. Not investment advice.</footer>
 <script>
-document.getElementById("nav").innerHTML = nav("family.html");
 let D;
 async function render() {
   D = D || await loadAll();
+  $("#shell").innerHTML = shell("family.html", D);
   const fams = (D.families && D.families.families) || [];
   const sel = $("#fam");
   if (!sel.options.length) {
     sel.innerHTML = fams.map(f => `<option value="${esc(f.id)}">${esc(f.name)}</option>`).join("");
     const want = new URLSearchParams(location.search).get("f");
     if (want) sel.value = want;
-    sel.onchange = () => { history.replaceState(null, "", "?f=" + sel.value); render(); };
+    sel.onchange = () => { history.replaceState(null, "", "?f=" + sel.value); $("#big").dataset.v = ""; render(); };
   }
   const f = fams.find(x => x.id === sel.value) || fams[0] || { share_pct: 100 / 14, name: "Family" };
   const k = f.share_pct / 100, S = summary(D);
-  $("#famname").textContent = f.name || "Your family";
-  $("#share").innerHTML = `Point of contact: <b>${esc(f.contact || "")}</b> &middot; ${f.share_pct}% of the pilot portfolio (${money(100000 * k, 0)} at the start)`;
-  $("#kpis").innerHTML = [
-    kpi("Your share today", money(S.equity * k), `${signed(S.pnl * k)} (${pct(S.ret)})`, cls(S.pnl)),
-    kpi("Started with", money(100000 * k)),
-    kpi("Trades completed", S.closed.length, `${S.wins} made money`),
-    kpi("Held in cash", `${(S.cash / S.equity * 100).toFixed(0)}%`, "safety buffer"),
-  ].join("");
-  lineChart($("#eq"), D.equity, { scale: k, label: "Your share" });
+  $("#famname").textContent = f.name;
+  $("#contact").innerHTML = `Point of contact: <b style="color:var(--ink)">${esc(f.contact || "")}</b> · ${f.share_pct}% stake`;
+  countUp($("#big"), S.equity * k, v => money(v));
+  $("#chg").innerHTML = `${chip(S.ret)} <span class="mono ${cls(S.pnl)}" style="margin-left:8px">${signed(S.pnl * k)}</span>`;
+  $("#meta").innerHTML = [["Started with", money(100000 * k, 0)], ["Held in cash", `${(S.cash / S.equity * 100).toFixed(0)}%`], ["Trades completed", S.closed.length], ["Profitable", S.wins]]
+    .map(([l, v]) => `<div>${l}<b>${v}</b></div>`).join("");
+  areaChart($("#eq"), D.equity, { scale: k, label: "Your share", h: 240 });
   pnlBars($("#bars"), S.closed.slice().sort((a, b) => (a.exit_time || "").localeCompare(b.exit_time || "")), k);
-  const t = D.trades.filter(x => x.status === "open" || x.status === "closed").sort((a, b) => (b.entry_time || "").localeCompare(a.entry_time || "")).slice(0, 15);
-  $("#trades").innerHTML = t.length ? `<table><tr><th>Stock</th><th>Result for your share</th><th>Why it was bought</th></tr>${t.map(x => `<tr><td><b>${esc(x.symbol)}</b><br><span class="muted">${esc(x.status)}</span></td><td class="${cls(x.pnl || 0)}">${x.pnl != null ? signed(x.pnl * k) + " (" + pct(x.pnl_pct) + ")" : "still open"}</td><td class="reason">${esc(x.reason)}<span class="src"><a href="${esc(x.news.url)}" target="_blank" rel="noopener">Read the news</a></span></td></tr>`).join("")}</table>` : `<p class="muted">No trades yet.</p>`;
-  if (D.rules) { $("#cap").textContent = D.rules.max_position_pct + "%"; $("#cashr").textContent = D.rules.min_cash_pct + "%"; }
+  const t = D.trades.filter(x => x.status === "open" || x.status === "closed").sort((a, b) => (b.entry_time || "").localeCompare(a.entry_time || "")).slice(0, 12);
+  $("#trades").innerHTML = t.length ? `<table class="tbl"><tr><th>Stock</th><th class="r">For your share</th><th>Why it was bought</th></tr>${t.map(x => `<tr>
+    <td><div class="sym">${logo(x.symbol)}<div>${esc(x.symbol)}<div class="muted" style="font-size:11px;font-weight:400">${esc(x.status)}</div></div></div></td>
+    <td class="r mono ${cls(x.pnl || 0)}">${x.pnl != null ? signed(x.pnl * k) + "<br>" + pct(x.pnl_pct) : "open"}</td>
+    <td><div class="reason">${esc(x.reason)}<span class="src"><a href="${esc(x.news.url)}" target="_blank" rel="noopener">Read the news →</a></span></div></td></tr>`).join("")}</table>` : `<div class="empty">No trades yet.</div>`;
+  const R = D.rules || {};
+  $("#protect").innerHTML = [["shield", `No single stock above <b>${R.max_position_pct ?? 10}%</b> of the portfolio`], ["wallet", `At least <b>${R.min_cash_pct ?? 10}%</b> always kept in cash; the account cannot borrow`],
+    ["target", "Automatic stop-loss on every position; each sold within 3 trading days"], ["bolt", "Every trade comes from a specific news event you can read"]]
+    .map(([i, s]) => `<li><span class="ic">${ICON[i]}</span><span>${s}</span></li>`).join("");
 }
 render(); setInterval(async () => { D = await loadAll(); render(); }, 60000);
 </script>
