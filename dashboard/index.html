@@ -71,7 +71,7 @@ async function render() {
       <td>${esc(c.summary || "")}<br>${Object.entries(c.after || {}).map(([k, v]) => `<span class="pill">${esc(k)}: ${esc(JSON.stringify(c.before[k]))} → ${esc(JSON.stringify(v))}</span>`).join(" ")}${c.extra_instruction ? `<br><span class="muted">Standing instruction: ${esc(c.extra_instruction)}</span>` : ""}</td></tr>`).join("")}</table>` : `<p class="muted">No changes received yet. The pilot runs on its original rules.</p>`;
 
   const R = D.rules || {};
-  const show = ["max_position_pct", "target_position_pct", "min_cash_pct", "max_hold_trading_days", "planned_hold_trading_days", "max_new_trades_per_day", "max_open_positions", "min_conviction", "stop_loss_pct", "take_profit_pct", "trading_paused", "blocked_symbols", "blocked_sources", "report_time_et"];
+  const show = ["max_position_pct", "target_position_pct", "min_cash_pct", "max_hold_trading_days", "planned_hold_trading_days", "max_new_trades_per_day", "max_open_positions", "min_conviction", "stop_loss_pct", "take_profit_pct", "trading_paused", "blocked_symbols", "blocked_sources", "report_time_et", "pilot_end_date"];
   $("#rules").innerHTML = `<table>${show.filter(k => k in R).map(k => `<tr><td>${esc(k)}</td><td>${esc(JSON.stringify(R[k]))}</td></tr>`).join("")}
     ${(R.extra_instructions || []).map(x => `<tr><td>standing instruction</td><td>${esc(x)}</td></tr>`).join("")}</table>`;
 
