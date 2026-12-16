@@ -28,9 +28,66 @@ def available():
     return bool(LLM_API_KEY)
 
 
+GEMINI_NATIVE = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def _gemini_native(system, user, max_tokens, temperature, session=None, timeout=60):
+    """Google's own generateContent API (used first for the gemini provider)."""
+    s = session or requests
+    last = None
+    for model in list(_models):
+        body = {
+            "systemInstruction": {"parts": [{"text": system}]},
+            "contents": [{"role": "user", "parts": [{"text": user}]}],
+            "generationConfig": {"temperature": temperature, "maxOutputTokens": max(max_tokens, 1024),
+                                 "responseMimeType": "application/json"},
+        }
+        for attempt in range(2):
+            USAGE["calls"] += 1
+            try:
+                r = s.post(f"{GEMINI_NATIVE}/models/{model}:generateContent", json=body,
+                           headers={"x-goog-api-key": LLM_API_KEY, "Content-Type": "application/json"},
+                           timeout=timeout)
+            except requests.RequestException as e:
+                last = f"{model}: {e}"
+                continue
+            if r.status_code == 404:
+                last = f"{model}: 404"
+                break
+            if r.status_code in (429, 500, 503):
+                last = f"{model}: {r.status_code} {r.text[:150]}"
+                time.sleep(6 * (attempt + 1))
+                continue
+            if r.status_code >= 400:
+                raise LLMError(f"{model}: {r.status_code}: {r.text[:300]}")
+            data = r.json()
+            u = data.get("usageMetadata") or {}
+            USAGE["prompt_tokens"] += int(u.get("promptTokenCount") or 0)
+            USAGE["completion_tokens"] += int(u.get("candidatesTokenCount") or 0) + int(u.get("thoughtsTokenCount") or 0)
+            parts = ((data.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
+            text = "".join(p.get("text", "") for p in parts)
+            if not text:
+                last = f"{model}: empty response {str(data)[:150]}"
+                continue
+            if _models[0] != model:
+                while _models and _models[0] != model:
+                    _models.pop(0)
+            return parse_json(text)
+    raise LLMError(f"Gemini native failed: {last}")
+
+
 def chat_json(system, user, max_tokens=4000, temperature=0.2, retries=3, session=None):
     if not available():
         raise LLMError("no LLM key configured")
+    if LLM_PROVIDER == "gemini":
+        try:
+            return _gemini_native(system, user, max_tokens, temperature, session)
+        except LLMError as e:
+            native_err = str(e)
+            if "401" in native_err or "403" in native_err or "API key" in native_err:
+                USAGE["failures"] += 1
+                raise
+        # fall through to the OpenAI-compatible endpoint
     s = session or requests
     body = {
         "model": _models[0],
@@ -44,7 +101,7 @@ def chat_json(system, user, max_tokens=4000, temperature=0.2, retries=3, session
     for attempt in range(retries + len(_models)):
         USAGE["calls"] += 1
         try:
-            r = s.post(f"{LLM_BASE_URL}/chat/completions", json=body, headers=headers, timeout=90)
+            r = s.post(f"{LLM_BASE_URL}/chat/completions", json=body, headers=headers, timeout=60)
             if r.status_code == 400 and "response_format" in r.text:
                 body.pop("response_format", None)
                 continue

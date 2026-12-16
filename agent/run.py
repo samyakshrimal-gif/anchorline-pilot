@@ -45,6 +45,16 @@ def healthcheck(log):
     except Exception as e:
         checks["smtp"] = f"FAIL: {str(e)[:200]}"
     try:
+        import requests as rq
+        from .config import LLM_API_KEY
+        r = rq.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=50",
+                   headers={"x-goog-api-key": LLM_API_KEY}, timeout=20)
+        names = [m["name"].split("/")[-1] for m in (r.json().get("models") or [])] if r.ok else []
+        flash = [n for n in names if "flash" in n][:8]
+        checks["gemini_models"] = f"HTTP {r.status_code}; key length {len(LLM_API_KEY)}, starts '{LLM_API_KEY[:3]}'; flash models: {flash or r.text[:200]}"
+    except Exception as e:
+        checks["gemini_models"] = f"FAIL: {str(e)[:200]}"
+    try:
         out = llm.chat_json("Reply with JSON only.", 'Return {"ok": true, "model_check": "anchorline"}', max_tokens=50)
         checks["llm"] = f"ok: {llm.usage_cost()['model']} replied {out}"
     except Exception as e:
@@ -92,6 +102,11 @@ def main():
         rules, actions, new_mail = inbox.process(emails, rules, rule_changes, log, dry=DRY_RUN)
         if new_mail:
             summary["emails"] = len(new_mail)
+            summary["emails_seen"] = [
+                {"from": e["from"], "subject": e["subject"][:80], "handled": e["handled"]}
+                if e["from"] in inbox.AUTHORISED_SENDERS else
+                {"from": "other@" + e["from"].split("@")[-1], "handled": e["handled"]}
+                for e in new_mail if not e.get("private")]
         meta.setdefault("pending_actions", []).extend(actions)
 
         # 2. Reconcile with the broker; learn from anything that closed.
