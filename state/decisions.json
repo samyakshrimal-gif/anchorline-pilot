@@ -3925,5 +3925,49 @@
     "action": "buy",
     "reason": "Georgia Ports Authority ordered four electric ship-to-shore cranes from Konecranes.",
     "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-17T16:19:16+00:00",
+    "symbol": "TMGI",
+    "source": "sec_8k",
+    "headline": "Transglobal Management Group, Inc. 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434601/000168316826009606/0001683168-26-009606-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine financing filing lacks clear short-term catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T16:19:16+00:00",
+    "symbol": "GE",
+    "source": "alpaca_news",
+    "headline": "General Electric Pension Trust Seeds JUSE ETF Launch",
+    "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Pension seed capital is immaterial to GE Aerospace.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T16:19:16+00:00",
+    "symbol": "AMZN",
+    "source": "alpaca_news",
+    "headline": "Amazon Opposes New York City Legislative Ordinance",
+    "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Lobbying against legislation is ordinary business, not a direct positive catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T16:19:16+00:00",
+    "symbol": "HD",
+    "source": "alpaca_news",
+    "headline": "The Home Depot to Showcase Hubspace Smart Home and Outdoor Product Expansion",
+    "url": "https://www.einnews.com/pr_news/963021686/showstoppers-announces-4-power-session-briefings-before-press-event-at-ces-2027",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Showcasing products at a media event is not a material financial catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
