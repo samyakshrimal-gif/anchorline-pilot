@@ -384,6 +384,8 @@
     },
     "entry_order_id": "161eee48-c2a4-4082-a0d4-cac50dc71899",
     "entry_filled_at": "2026-12-17T15:39:33.017500408Z",
-    "cost": 5836.32
+    "cost": 5836.32,
+    "last_price": 108.12,
+    "unrealised_pl": 2.16
   }
 ]
