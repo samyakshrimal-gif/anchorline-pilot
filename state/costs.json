@@ -15,8 +15,8 @@
     "llm_list_usd": 0.0064,
     "llm_actual_usd": 0.0,
     "compute_usd": 0.0,
-    "runs": 28,
+    "runs": 29,
     "total_usd": 0.0,
-    "model": "gemini/gemini-flash-latest"
+    "model": "gemini/gemini-2.5-flash"
   }
 }
