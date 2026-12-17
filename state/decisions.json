@@ -5520,5 +5520,16 @@
     "action": "skip",
     "reason": "Macro export data roundup.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:30:25+00:00",
+    "symbol": "SUNE",
+    "source": "sec_8k",
+    "headline": "SUNation Energy, Inc. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague 8-K filing without material details for a short-term trade.",
+    "why_not": "analyst: skip"
   }
 ]

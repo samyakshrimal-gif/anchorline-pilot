@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "message_id": "<9a7b9210-050a7592-1797531764-215477349708228-1022350@outbound.intercom.mail.alpaca.markets>",
+    "received_run": "2026-12-17T18:30:21+00:00",
+    "from": "app@mail.alpaca.markets",
+    "subject": "Live trading now available in Grok Build: trade from your Alpaca account using natural language",
+    "date": "Thu, 17 Dec 2026 18:22:44 +0000",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass",
+      "verified": true
+    },
+    "excerpt": "",
+    "handled": "broker trade notification: logged, no action needed"
+  }
+]
