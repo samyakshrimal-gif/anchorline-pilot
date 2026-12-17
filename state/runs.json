@@ -2338,5 +2338,27 @@
       ]
     },
     "log": []
+  },
+  {
+    "at": "2026-12-17T16:28:31+00:00",
+    "et": "2026-12-17 11:28",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "sec_8k": 1,
+      "unseen": 0,
+      "window_from": "2026-12-17T16:08:43+00:00"
+    },
+    "news_items": 0,
+    "equity": 100139.55,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
   }
 ]
