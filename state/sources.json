@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
-    "wins": 6.363000000000001,
-    "losses": 6.1535,
-    "trades": 8,
-    "pnl": -31.54,
+    "wins": 11.531500000000001,
+    "losses": 8.951,
+    "trades": 18,
+    "pnl": 127.94,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -68,9 +68,89 @@
         "pnl_pct": -1.125,
         "trust_before": 0.556,
         "trust_after": 0.508
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-AIR",
+        "symbol": "AIR",
+        "pnl_pct": 0.093,
+        "trust_before": 0.508,
+        "trust_after": 0.529
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-RTX",
+        "symbol": "RTX",
+        "pnl_pct": -0.015,
+        "trust_before": 0.529,
+        "trust_after": 0.509
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-UPS",
+        "symbol": "UPS",
+        "pnl_pct": -0.75,
+        "trust_before": 0.509,
+        "trust_after": 0.478
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-BA",
+        "symbol": "BA",
+        "pnl_pct": -0.282,
+        "trust_before": 0.478,
+        "trust_after": 0.458
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-MU",
+        "symbol": "MU",
+        "pnl_pct": 1.438,
+        "trust_before": 0.458,
+        "trust_after": 0.499
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-NOW",
+        "symbol": "NOW",
+        "pnl_pct": 1.771,
+        "trust_before": 0.499,
+        "trust_after": 0.538
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-SNPS",
+        "symbol": "SNPS",
+        "pnl_pct": 0.102,
+        "trust_before": 0.538,
+        "trust_after": 0.552
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-IBKR",
+        "symbol": "IBKR",
+        "pnl_pct": 0.618,
+        "trust_before": 0.552,
+        "trust_after": 0.571
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-BBVA",
+        "symbol": "BBVA",
+        "pnl_pct": 0.315,
+        "trust_before": 0.571,
+        "trust_after": 0.585
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-TVTX",
+        "symbol": "TVTX",
+        "pnl_pct": -0.548,
+        "trust_before": 0.585,
+        "trust_after": 0.563
       }
     ],
-    "trust": 0.508
+    "trust": 0.563
   },
   "sec_8k": {
     "wins": 2.2,
@@ -89,10 +169,10 @@
     "trust": 0.5
   },
   "alpaca_news:product": {
-    "wins": 2.4,
+    "wins": 4.428,
     "losses": 3.6,
-    "trades": 1,
-    "pnl": -257.07,
+    "trades": 3,
+    "pnl": -137.25,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -101,15 +181,31 @@
         "pnl_pct": -4.32,
         "trust_before": 0.6,
         "trust_after": 0.4
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-MU",
+        "symbol": "MU",
+        "pnl_pct": 1.438,
+        "trust_before": 0.4,
+        "trust_after": 0.501
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-IBKR",
+        "symbol": "IBKR",
+        "pnl_pct": 0.618,
+        "trust_before": 0.501,
+        "trust_after": 0.552
       }
     ],
-    "trust": 0.4
+    "trust": 0.552
   },
   "alpaca_news:contract": {
-    "wins": 5.106,
-    "losses": 2.2805,
-    "trades": 3,
-    "pnl": 297.49,
+    "wins": 7.038,
+    "losses": 4.304,
+    "trades": 8,
+    "pnl": 345.3,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -134,9 +230,49 @@
         "pnl_pct": 0.412,
         "trust_before": 0.659,
         "trust_after": 0.691
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-AIR",
+        "symbol": "AIR",
+        "pnl_pct": 0.093,
+        "trust_before": 0.691,
+        "trust_after": 0.713
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-RTX",
+        "symbol": "RTX",
+        "pnl_pct": -0.015,
+        "trust_before": 0.713,
+        "trust_after": 0.67
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-UPS",
+        "symbol": "UPS",
+        "pnl_pct": -0.75,
+        "trust_before": 0.67,
+        "trust_after": 0.607
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-BA",
+        "symbol": "BA",
+        "pnl_pct": -0.282,
+        "trust_before": 0.607,
+        "trust_after": 0.568
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-NOW",
+        "symbol": "NOW",
+        "pnl_pct": 1.771,
+        "trust_before": 0.568,
+        "trust_after": 0.621
       }
     ],
-    "trust": 0.691
+    "trust": 0.621
   },
   "alpaca_news:m&a": {
     "wins": 3.6569999999999996,
@@ -164,10 +300,10 @@
     "trust": 0.696
   },
   "alpaca_news:regulatory": {
-    "wins": 2.4,
-    "losses": 2.4105,
-    "trades": 1,
-    "pnl": -35.89,
+    "wins": 3.0575,
+    "losses": 3.1845,
+    "trades": 3,
+    "pnl": -49.8,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -176,9 +312,25 @@
         "pnl_pct": -0.621,
         "trust_before": 0.6,
         "trust_after": 0.499
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-BBVA",
+        "symbol": "BBVA",
+        "pnl_pct": 0.315,
+        "trust_before": 0.499,
+        "trust_after": 0.559
+      },
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-TVTX",
+        "symbol": "TVTX",
+        "pnl_pct": -0.548,
+        "trust_before": 0.559,
+        "trust_after": 0.49
       }
     ],
-    "trust": 0.499
+    "trust": 0.49
   },
   "alpaca_news:earnings": {
     "wins": 2.4,
@@ -196,5 +348,22 @@
       }
     ],
     "trust": 0.474
+  },
+  "alpaca_news:capital_return": {
+    "wins": 2.951,
+    "losses": 1.6,
+    "trades": 1,
+    "pnl": 5.76,
+    "history": [
+      {
+        "at": "2026-12-17T20:48:43+00:00",
+        "trade_id": "T20261217-SNPS",
+        "symbol": "SNPS",
+        "pnl_pct": 0.102,
+        "trust_before": 0.6,
+        "trust_after": 0.648
+      }
+    ],
+    "trust": 0.648
   }
 }
