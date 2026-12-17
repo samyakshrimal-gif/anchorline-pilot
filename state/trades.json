@@ -349,5 +349,41 @@
     "pnl": -66.49,
     "pnl_pct": -1.125,
     "learned": true
+  },
+  {
+    "id": "T20261217-AIR",
+    "symbol": "AIR",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-17",
+    "entry_time": "2026-12-17T15:39:32+00:00",
+    "qty": 54,
+    "entry_price": 108.08,
+    "planned_cost": 5841.18,
+    "take_profit": 115.74,
+    "stop_loss": 103.84,
+    "score": 0.6846,
+    "conviction": 0.75,
+    "source_trust": 0.563,
+    "event_type": "contract",
+    "decided_by": "llm",
+    "reason": "Airbus won a major defense contract from the German armed forces for missile detection satellites.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Airbus Wins German Armed Forces Contract for Missile Detection Satellites",
+      "url": "https://www.marketscreener.com/news/airbus-wins-german-army-contract-for-space-based-missile-detection-satellites-ce7850dddb8ef025",
+      "published": "2026-12-17T15:31:36Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 10.0,
+      "target_position_pct": 6.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "161eee48-c2a4-4082-a0d4-cac50dc71899",
+    "entry_filled_at": "2026-12-17T15:39:33.017500408Z",
+    "cost": 5836.32
   }
 ]

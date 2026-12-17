@@ -2194,5 +2194,38 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-17T15:37:26+00:00",
+    "et": "2026-12-17 10:37",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 13,
+      "unseen": 13,
+      "window_from": "2026-12-17T15:18:24+00:00"
+    },
+    "news_items": 13,
+    "decided_by": "llm",
+    "opened": [
+      "AIR"
+    ],
+    "equity": 99952.09,
+    "ok": true,
+    "llm": {
+      "calls": 8,
+      "failures": 1,
+      "prompt_tokens": 808,
+      "completion_tokens": 286,
+      "errors": [
+        "gemini-flash-latest: ReadTimeout",
+        "gemini-flash-lite-latest: ReadTimeout",
+        "discovered fallback models: ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview']",
+        "batch 1: time budget used up (last: None)",
+        "gemini-flash-latest: ReadTimeout"
+      ]
+    },
+    "log": []
   }
 ]

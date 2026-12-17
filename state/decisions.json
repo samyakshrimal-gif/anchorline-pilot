@@ -3551,5 +3551,137 @@
     "action": "buy",
     "reason": "Rule-based (LLM unavailable): headline matches a 'capital_return' positive catalyst pattern.",
     "why_not": "score 0.57 below bar 0.60"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "ATRAV",
+    "source": "alpaca_news",
+    "headline": "Mikkel Lohmann Davidsen appointed to lead Atria Denmark",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_bafe344d-4050-4285-83b0-360240939697",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "SEDG",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Downgrades SolarEdge Technologies to Underweight",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/solaredge-technologies-inc-von-morgan-stanley-auf-verkauf-zurueckgestuft-ce7850ddd98df120",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Negative or ambiguous language; long-only fallback skips it.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "OMASP",
+    "source": "alpaca_news",
+    "headline": "OmaSp to Discontinue Individual Pillar III Disclosure Reports",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423487/0/en/oma-savings-bank-plc-no-longer-publishing-pillar-iii-disclosure-reporting.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "OMASP",
+    "source": "alpaca_news",
+    "headline": "OmaSp Appoints Markus Lauri as Chief Business Officer",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423493/0/en/markus-lauri-appointed-as-chief-business-officer-at-oma-savings-bank-plc.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "AMX",
+    "source": "alpaca_news",
+    "headline": "Veea Inc. Announces Commercial Adoption of SecureConnect via Telcel",
+    "url": "https://www.morningstar.com/news/globe-newswire/9898147/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "DRTS",
+    "source": "alpaca_news",
+    "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Negative or ambiguous language; long-only fallback skips it.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "DHL",
+    "source": "alpaca_news",
+    "headline": "BofA Securities Updates DHL Group Estimates Amid Strong Fourth-Quarter Outlook",
+    "url": "https://www.moomoo.com/hant/news/post/1007908009/global-equities-roundup-market-talk",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "LONN",
+    "source": "alpaca_news",
+    "headline": "Lonza Receives Price Target Increase from Octavian",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-smi-von-schwergewichten-in-erholung-gebremst-1036845461",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "ONC",
+    "source": "alpaca_news",
+    "headline": "BeOne Medicines Announces Public Funding for TEVIMBRA in Ontario",
+    "url": "https://www.newswire.ca/fr/news-releases/tevimbra-md-est-maintenant-rembourse-par-le-regime-public-en-ontario-pour-le-traitement-de-premiere-intention-du-carcinome-nasopharynge-recurrent-ou-metastatique-832959084.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "ING",
+    "source": "alpaca_news",
+    "headline": "ING Bank \u015al\u0105ski S.A. Announces Early Repayment of Senior Non-Preferred Loan to ING Bank N.V.",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/ing-bank-slaski-sa-282026-decyzja-zarzadu-banku-w-sprawie-splaty",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "SANOMA",
+    "source": "alpaca_news",
+    "headline": "Sanoma Publishes Climate and Nature Transition Plan",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423297/0/en/sanoma-publishes-climate-and-nature-transition-plan-to-drive-progress-towards-net-zero-emissions-by-2050.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Long-term transition plan is not a short-term catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:39:33+00:00",
+    "symbol": "RMS",
+    "source": "alpaca_news",
+    "headline": "J.P. Morgan Lowers Price Target for Herm\u00e8s",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-hermes-jpm-riduce-target-price-202612171316029674",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Analyst price target cut with neutral rating; bad news is skipped.",
+    "why_not": "analyst: skip"
   }
 ]
