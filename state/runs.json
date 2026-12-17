@@ -2270,5 +2270,44 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-17T16:06:50+00:00",
+    "et": "2026-12-17 11:06",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 33,
+      "unseen": 33,
+      "window_from": "2026-12-17T15:47:47+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "RTX",
+      "UPS",
+      "BA",
+      "MU",
+      "NOW",
+      "SNPS",
+      "IBKR"
+    ],
+    "equity": 99977.34,
+    "ok": true,
+    "llm": {
+      "calls": 22,
+      "failures": 0,
+      "prompt_tokens": 5254,
+      "completion_tokens": 2531,
+      "errors": [
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": []
   }
 ]
