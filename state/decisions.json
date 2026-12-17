@@ -6180,5 +6180,16 @@
     "action": "buy",
     "reason": "Box and Anthropic expanded their partnership to integrate enterprise AI agents into the Box platform.",
     "why_not": "daily new-trade limit reached"
+  },
+  {
+    "at": "2026-12-17T19:44:17+00:00",
+    "symbol": "CMTV",
+    "source": "sec_8k",
+    "headline": "COMMUNITY BANCORP /VT 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague filing lacks material details for a short-term trade.",
+    "why_not": "analyst: skip"
   }
 ]
