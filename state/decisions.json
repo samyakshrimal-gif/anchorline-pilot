@@ -3518,5 +3518,38 @@
     "action": "skip",
     "reason": "Price target cut by BNP Paribas.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:10:03+00:00",
+    "symbol": "4013",
+    "source": "alpaca_news",
+    "headline": "Goldman Sachs Upgrades Dr. Sulaiman Al Habib Medical Services Group to Buy",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/dr-sulaiman-al-habib-medical-services-group-company-von-goldman-sachs-zum-kaufen-aufgeruestet-ce7850ddd880f321",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:10:03+00:00",
+    "symbol": "2082",
+    "source": "alpaca_news",
+    "headline": "ACWA Power to Develop 100-MW Floating Solar Project in Indonesia",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411171-realizing-new-asia-forum-s-us-dollar-194-billion-potential-011.htm",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T15:10:03+00:00",
+    "symbol": "HSBC",
+    "source": "alpaca_news",
+    "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
+    "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
+    "score": 0.5679,
+    "action": "buy",
+    "reason": "Rule-based (LLM unavailable): headline matches a 'capital_return' positive catalyst pattern.",
+    "why_not": "score 0.57 below bar 0.60"
   }
 ]
