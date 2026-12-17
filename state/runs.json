@@ -2753,5 +2753,31 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-17T19:06:49+00:00",
+    "et": "2026-12-17 14:06",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 150,
+      "unseen": 150,
+      "window_from": "2026-12-17T18:47:47+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "TVTX"
+    ],
+    "equity": 100131.23,
+    "ok": true,
+    "llm": {
+      "calls": 9,
+      "failures": 0,
+      "prompt_tokens": 5226,
+      "completion_tokens": 2590
+    },
+    "log": []
   }
 ]
