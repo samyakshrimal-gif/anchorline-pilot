@@ -5487,5 +5487,38 @@
     "action": "skip",
     "reason": "Joining an Alzheimer's study is early-stage medical research without immediate financial impact.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:12:06+00:00",
+    "symbol": "AAL",
+    "source": "alpaca_news",
+    "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Irrelevant restructuring involving unrelated companies.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:12:06+00:00",
+    "symbol": "WTW",
+    "source": "alpaca_news",
+    "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
+    "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Analyst price target change.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:12:06+00:00",
+    "symbol": "CFR",
+    "source": "alpaca_news",
+    "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
+    "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Macro export data roundup.",
+    "why_not": "analyst: skip"
   }
 ]
