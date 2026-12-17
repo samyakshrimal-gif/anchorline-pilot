@@ -2390,5 +2390,32 @@
       ]
     },
     "log": []
+  },
+  {
+    "at": "2026-12-17T16:47:28+00:00",
+    "et": "2026-12-17 11:47",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 65,
+      "sec_8k": 1,
+      "unseen": 36,
+      "window_from": "2026-12-17T16:27:41+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "BBVA"
+    ],
+    "equity": 100202.96,
+    "ok": true,
+    "llm": {
+      "calls": 9,
+      "failures": 0,
+      "prompt_tokens": 5263,
+      "completion_tokens": 2490
+    },
+    "log": []
   }
 ]
