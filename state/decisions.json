@@ -5388,5 +5388,104 @@
     "action": "buy",
     "reason": "Brightstar Lottery secured a contract extension to upgrade its central lottery system in Germany, signaling recurring revenue and operational growth.",
     "why_not": "score 0.59 below bar 0.62"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "ITH",
+    "source": "alpaca_news",
+    "headline": "Ithaca Energy Announces Share Issuance for Employee Benefit Trust",
+    "url": "https://www.investegate.co.uk/announcement/rns/ithaca-energy--ith/issue-of-shares-to-ebt-and-total-voting-rights/9931662",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Share issuance for employee benefit trust is dilutive or routine.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "PSO",
+    "source": "alpaca_news",
+    "headline": "Pearson Ventures Participates in $35 Million Series B Funding for Kira",
+    "url": "https://mlq.ai/news/andrew-ng-chaired-kira-raises-35m-series-b-for-its-ai-school-platform/",
+    "score": 0.191,
+    "action": "skip",
+    "reason": "Venture investment in a startup is immaterial to Pearson.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "RMV",
+    "source": "alpaca_news",
+    "headline": "Rightmove plc Receives Notification of Major Holdings",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70416981-rightmove-plc-holding-s-in-company-008.htm",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Standard major holdings notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "EMG",
+    "source": "alpaca_news",
+    "headline": "Man Group plc Form 8.3 Disclosure regarding RHI Magnesita N.V.",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423411/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Regulatory disclosure of interest.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "MAB",
+    "source": "alpaca_news",
+    "headline": "Mitchells & Butlers Files 2026 Annual Report and Notice of 2027 AGM",
+    "url": "https://www.investegate.co.uk/announcement/rns/mitchells-butlers--mab/annual-report-2026/9931647",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Routine annual report filing.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "VOD",
+    "source": "alpaca_news",
+    "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
+    "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html",
+    "score": 0.2429,
+    "action": "skip",
+    "reason": "Strategic plans and potential acquisition lack immediate quantified impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "SNY",
+    "source": "alpaca_news",
+    "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
+    "score": 0.3271,
+    "action": "skip",
+    "reason": "Supply agreement terms and financial magnitude are not specified.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "INF",
+    "source": "alpaca_news",
+    "headline": "Technomic Inc. Announces Leadership Transition",
+    "url": "https://www.einpresswire.com/article/962540960/technomic-marks-joe-pawlak-s-retirement-and-names-david-henkes-managing-principal",
+    "score": 0.1779,
+    "action": "skip",
+    "reason": "Subsidiary leadership change is immaterial.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-17T18:02:45+00:00",
+    "symbol": "ROP",
+    "source": "alpaca_news",
+    "headline": "AbbVie Joins Bio-Hermes-002 Alzheimer's Study Alongside Roche",
+    "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership-o88fsc",
+    "score": 0.2429,
+    "action": "skip",
+    "reason": "Joining an Alzheimer's study is early-stage medical research without immediate financial impact.",
+    "why_not": "analyst: skip"
   }
 ]
