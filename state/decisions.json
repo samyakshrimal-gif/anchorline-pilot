@@ -6521,5 +6521,16 @@
     "action": "skip",
     "reason": "No recognised catalyst pattern.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T14:59:32+00:00",
+    "symbol": "VCTR",
+    "source": "sec_8k",
+    "headline": "Victory Capital Holdings, Inc. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526502222/0001193125-26-502222-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure without specific material financial details.",
+    "why_not": "analyst: skip"
   }
 ]
