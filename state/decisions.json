@@ -6554,5 +6554,126 @@
     "action": "skip",
     "reason": "Rule-based fallback only trades tagged newswire items.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "RACE",
+    "source": "alpaca_news",
+    "headline": "HSBC Identifies F80 Ramp-up as Key Profit Driver for Ferrari in FY27",
+    "url": "https://www.marketscreener.com/news/hsbc-sees-f80-ramp-up-as-key-profit-driver-for-ferrari-in-fy27-ce7850d2d98ef620",
+    "score": 0.327,
+    "action": "skip",
+    "reason": "Analyst commentary for 2027 is not an immediate catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "MTN",
+    "source": "sec_8k",
+    "headline": "VAIL RESORTS INC 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm",
+    "score": 0.2575,
+    "action": "skip",
+    "reason": "Routine officer and director changes.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "LINDEX",
+    "source": "alpaca_news",
+    "headline": "Lindex Group Secures EUR 90 Million Revolving Credit Facility",
+    "url": "https://www.marketscreener.com/news/lindex-group-secures-eur90-million-revolving-credit-facility-ce7850d2d988f424",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Credit facility renewal is routine financing.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "REG1V",
+    "source": "alpaca_news",
+    "headline": "Revenio Group Corporation: Notification of Change in Holdings",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fsaabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Routine shareholding notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "REG1V",
+    "source": "alpaca_news",
+    "headline": "Revenio Group Corporation: Managers' Transactions",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_f0d9c327-2ff7-4750-8584-76e3fabb777c",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Insider and manager disposals.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "DHL",
+    "source": "alpaca_news",
+    "headline": "German Federal Network Agency Provisionally Approves Higher Postage Rates for Deutsche Post",
+    "url": "https://www.finanzen.net/nachricht/aktien/bundesnetzagentur-genehmigt-neue-brief-und-privatpaket-portos-vorlaeufig-16124839",
+    "score": 0.3844,
+    "action": "skip",
+    "reason": "Regulatory rate approval for future implementation.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "E",
+    "source": "alpaca_news",
+    "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+    "score": 0.327,
+    "action": "skip",
+    "reason": "Analyst target price increase.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "GLE",
+    "source": "alpaca_news",
+    "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Increases Stake in Rotork P.L.C.",
+    "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Institutional stake adjustment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "EQNR",
+    "source": "alpaca_news",
+    "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
+    "url": "https://www.moomoo.com/ja/news/post/1008014112",
+    "score": 0.4671,
+    "action": "skip",
+    "reason": "Long-term LNG supply agreement starts in 2027.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "LASTIK",
+    "source": "alpaca_news",
+    "headline": "Lassila & Tikanoja Revises 2026 Outlook Following Profitability Issues in Construction Project",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424343/0/en/inside-information-negative-profit-warning-lassila-tikanoja-revises-its-outlook-for-2026-net-sales-are-estimated-to-be-eur-425-435-million-and-adjusted-ebita-eur-29-32-million.html",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Bad news (negative profit warning) is not tradeable in our long-only system.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:40:40+00:00",
+    "symbol": "DRTS",
+    "source": "alpaca_news",
+    "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424325/0/en/alpha-tau-successfully-treats-first-two-patients-with-locally-recurrent-prostate-cancer-using-alpha-dart-in-its-u-s-multicenter-refocus-clinical-trial.html",
+    "score": 0.7483,
+    "action": "buy",
+    "reason": "Alpha Tau Medical successfully treated first patients in its ReFOCUS study, triggering a $20 million milestone payment.",
+    "why_not": "too illiquid"
   }
 ]
