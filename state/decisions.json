@@ -8435,5 +8435,137 @@
     "action": "buy",
     "reason": "Company secured a new office upgrade project contract with Railpen.",
     "why_not": "score 0.60 below bar 0.62"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "BBOX",
+    "source": "alpaca_news",
+    "headline": "Citigroup Initiates Coverage of Tritax Big Box REIT with Buy Rating",
+    "url": "https://www.marketscreener.com/news/citigroup-starts-tritax-big-box-reit-coverage-at-buy-ce7850d2d88af725",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Analyst initiations are generally weak short-term catalysts.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "DLN",
+    "source": "alpaca_news",
+    "headline": "UBS Boosts Derwent London Price Target, Maintains Sell Rating",
+    "url": "https://www.marketscreener.com/news/ubs-boosts-derwent-london-pt-keeps-sell-rating-ce7850d2d88af225",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Sell rating and bad news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "MANU",
+    "source": "alpaca_news",
+    "headline": "Manchester United in Talks With Football Regulator After Fan Protest Disrupts Match",
+    "url": "https://www.marketscreener.com/news/manchester-united-in-talks-with-football-regulator-after-fan-protest-disrupts-match-ce7850d2d88dff22",
+    "score": 0.1894,
+    "action": "skip",
+    "reason": "Regulatory scrutiny and protest disruption are negative events.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "MKS",
+    "source": "alpaca_news",
+    "headline": "Marks & Spencer Reports Cyber Incident Affecting Payments and Orders",
+    "url": "https://www.mirror.co.uk/authors/bradley-jolly/?pageNumber=79&service=responsive",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Cyber incident is bad news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "EMG",
+    "source": "alpaca_news",
+    "headline": "Man Group PLC: Form 8.3 Disclosure regarding Gamma Communications Plc",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424263/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+    "score": 0.2544,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure regarding a stake.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "HILS",
+    "source": "alpaca_news",
+    "headline": "Hill & Smith PLC Announces Dividend Currency Exchange Rate",
+    "url": "https://www.investegate.co.uk/announcement/rns/hill-and-smith--hils/notice-of-dividend-currency-exchange-rate/9934274",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Standard dividend currency exchange rate fix.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "HILS",
+    "source": "alpaca_news",
+    "headline": "Hill & Smith PLC Employee Benefit Trust Purchases Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/hill-and-smith--hils/transaction-in-own-shares/9934286",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Routine employee benefit trust share purchase.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "RMS",
+    "source": "alpaca_news",
+    "headline": "Herm\u00e8s to Present Men's Collection at Paris Fashion Week",
+    "url": "https://www.milanofinanza.it/fashion/dal-doppio-debutto-di-hermes-al-ritorno-di-atelier-versace-a-parigi-70-show-tra-uomo-e-couture-202612181308047496",
+    "score": 0.2608,
+    "action": "skip",
+    "reason": "Standard upcoming fashion show announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "CVC",
+    "source": "alpaca_news",
+    "headline": "Inditex Founder Reportedly Nearing Acquisition of 10% Stake in Exolum from CVC",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fsaabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
+    "score": 0.3363,
+    "action": "skip",
+    "reason": "Unconfirmed report of a stake sale.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "RMV",
+    "source": "alpaca_news",
+    "headline": "Rightmove plc Announces Directorate Change and Executive Share Awards",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427616-rightmove-plc-director-pdmr-shareholding-008.htm",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Routine directorate change and executive share awards.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "WSE",
+    "source": "alpaca_news",
+    "headline": "Wise Announces Date for Q3 FY2027 Revenue Update",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424399/0/en/wise-announces-date-for-q3-fy2027-revenue-update.html",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Just a future earnings date announcement, no immediate material impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:08:40+00:00",
+    "symbol": "SU",
+    "source": "alpaca_news",
+    "headline": "Lauritz Knudsen Electrical & Automation Expands Operations in Ghana",
+    "url": "https://www.einpresswire.com/article/963563648/lauritz-knudsen-deepens-ghana-investment-with-focus-on-industrial-growth-power-reliability",
+    "score": 0.2608,
+    "action": "skip",
+    "reason": "Minor geographic expansion by a subsidiary, not immediately material.",
+    "why_not": "analyst: skip"
   }
 ]
