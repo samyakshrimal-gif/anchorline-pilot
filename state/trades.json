@@ -825,7 +825,115 @@
     "entry_order_id": "d5d59bac-6067-4d22-87dc-5b559e91ae98",
     "entry_filled_at": "2026-12-18T16:11:07.323178298Z",
     "cost": 3844.4,
-    "last_price": 136.985,
-    "unrealised_pl": -8.82
+    "last_price": 136.7,
+    "unrealised_pl": -16.8
+  },
+  {
+    "id": "T20261218-PFS",
+    "symbol": "PFS",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-18",
+    "entry_time": "2026-12-18T19:14:37+00:00",
+    "qty": 207,
+    "entry_price": 19.1,
+    "planned_cost": 3952.66,
+    "take_profit": 20.43,
+    "stop_loss": 18.33,
+    "score": 0.652,
+    "conviction": 0.7,
+    "source_trust": 0.563,
+    "event_type": "capital_return",
+    "decided_by": "llm",
+    "reason": "Provident Financial Services authorized a new stock repurchase program for up to 5 million shares.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Provident Financial Services, Inc. Announces New Stock Repurchase Program",
+      "url": "https://www.quantisnow.com/insight/provident-financial-services-inc-announces-authorization-of-new-stock-repurchase-6835159",
+      "published": "2026-12-18T19:02:22Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "89d5ead3-b2df-49fd-9003-35dce57161e4",
+    "entry_filled_at": "2026-12-18T19:14:42.298806566Z",
+    "cost": 3953.7
+  },
+  {
+    "id": "T20261218-GM",
+    "symbol": "GM",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-18",
+    "entry_time": "2026-12-18T19:14:42+00:00",
+    "qty": 46,
+    "entry_price": 85.24,
+    "planned_cost": 3921.5,
+    "take_profit": 91.22,
+    "stop_loss": 81.84,
+    "score": 0.6288,
+    "conviction": 0.65,
+    "source_trust": 0.59,
+    "event_type": "m&a",
+    "decided_by": "llm",
+    "reason": "General Motors announced it will acquire Brazilian company PACE and invest $247 million.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "General Motors to Acquire Brazil's PACE and Invest $247 Million",
+      "url": "https://www.marketscreener.com/news/general-motors-to-acquire-brazil-s-pace-invest-247-million-to-expand-operations-ce7850d2da88f721",
+      "published": "2026-12-18T19:02:23Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "a49bb9ab-7766-4359-ad80-1722b24b40d7",
+    "entry_filled_at": "2026-12-18T19:14:43.728274948Z",
+    "cost": 3921.04
+  },
+  {
+    "id": "T20261218-LTC",
+    "symbol": "LTC",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-18",
+    "entry_time": "2026-12-18T19:14:44+00:00",
+    "qty": 92,
+    "entry_price": 43.04,
+    "planned_cost": 3957.84,
+    "take_profit": 46.03,
+    "stop_loss": 41.3,
+    "score": 0.6288,
+    "conviction": 0.65,
+    "source_trust": 0.59,
+    "event_type": "m&a",
+    "decided_by": "llm",
+    "reason": "LTC Properties reached its $1 billion 2026 acquisition target with a new $48 million deal, signaling strong capital deployment.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "LTC Properties Reaches $1 Billion in SHOP Acquisitions for 2026",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "published": "2026-12-18T19:02:21Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "b7f82683-a42b-4b50-bba8-119ef7d5d3e6",
+    "entry_filled_at": "2026-12-18T19:14:45.403072347Z",
+    "cost": 3959.68
   }
 ]
