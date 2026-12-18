@@ -8567,5 +8567,27 @@
     "action": "skip",
     "reason": "Minor geographic expansion by a subsidiary, not immediately material.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:55:05+00:00",
+    "symbol": "PFS",
+    "source": "sec_8k",
+    "headline": "PROVIDENT FINANCIAL SERVICES INC 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/0001628280-26-080313-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine 8-K filing without material price-moving details.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T18:55:05+00:00",
+    "symbol": "CFBK",
+    "source": "sec_8k",
+    "headline": "CF BANKSHARES INC. 8-K: Material impairments",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/0001193125-26-502986-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Material impairments are negative news, and we are long-only.",
+    "why_not": "analyst: skip"
   }
 ]
