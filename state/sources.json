@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
-    "wins": 11.531500000000001,
-    "losses": 8.951,
-    "trades": 18,
-    "pnl": 127.94,
+    "wins": 12.371500000000001,
+    "losses": 10.934000000000001,
+    "trades": 22,
+    "pnl": 117.15,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -148,9 +148,41 @@
         "pnl_pct": -0.548,
         "trust_before": 0.585,
         "trust_after": 0.563
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-MRK",
+        "symbol": "MRK",
+        "pnl_pct": -0.634,
+        "trust_before": 0.563,
+        "trust_after": 0.541
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-PFS",
+        "symbol": "PFS",
+        "pnl_pct": -0.262,
+        "trust_before": 0.541,
+        "trust_after": 0.526
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-GM",
+        "symbol": "GM",
+        "pnl_pct": 0.68,
+        "trust_before": 0.526,
+        "trust_after": 0.543
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-LTC",
+        "symbol": "LTC",
+        "pnl_pct": -0.07,
+        "trust_before": 0.543,
+        "trust_after": 0.531
       }
     ],
-    "trust": 0.563
+    "trust": 0.531
   },
   "sec_8k": {
     "wins": 2.2,
@@ -275,10 +307,10 @@
     "trust": 0.621
   },
   "alpaca_news:m&a": {
-    "wins": 3.6569999999999996,
-    "losses": 1.6,
-    "trades": 2,
-    "pnl": 30.42,
+    "wins": 4.497,
+    "losses": 2.1350000000000002,
+    "trades": 4,
+    "pnl": 54.34,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -295,15 +327,31 @@
         "pnl_pct": 0.332,
         "trust_before": 0.651,
         "trust_after": 0.696
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-GM",
+        "symbol": "GM",
+        "pnl_pct": 0.68,
+        "trust_before": 0.696,
+        "trust_after": 0.738
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-LTC",
+        "symbol": "LTC",
+        "pnl_pct": -0.07,
+        "trust_before": 0.738,
+        "trust_after": 0.678
       }
     ],
-    "trust": 0.696
+    "trust": 0.678
   },
   "alpaca_news:regulatory": {
     "wins": 3.0575,
-    "losses": 3.1845,
-    "trades": 3,
-    "pnl": -49.8,
+    "losses": 4.0015,
+    "trades": 4,
+    "pnl": -74.16,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -328,9 +376,17 @@
         "pnl_pct": -0.548,
         "trust_before": 0.559,
         "trust_after": 0.49
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-MRK",
+        "symbol": "MRK",
+        "pnl_pct": -0.634,
+        "trust_before": 0.49,
+        "trust_after": 0.433
       }
     ],
-    "trust": 0.49
+    "trust": 0.433
   },
   "alpaca_news:earnings": {
     "wins": 2.4,
@@ -351,9 +407,9 @@
   },
   "alpaca_news:capital_return": {
     "wins": 2.951,
-    "losses": 1.6,
-    "trades": 1,
-    "pnl": 5.76,
+    "losses": 2.231,
+    "trades": 2,
+    "pnl": -4.59,
     "history": [
       {
         "at": "2026-12-17T20:48:43+00:00",
@@ -362,8 +418,16 @@
         "pnl_pct": 0.102,
         "trust_before": 0.6,
         "trust_after": 0.648
+      },
+      {
+        "at": "2026-12-18T20:47:22+00:00",
+        "trade_id": "T20261218-PFS",
+        "symbol": "PFS",
+        "pnl_pct": -0.262,
+        "trust_before": 0.648,
+        "trust_after": 0.569
       }
     ],
-    "trust": 0.648
+    "trust": 0.569
   }
 }
