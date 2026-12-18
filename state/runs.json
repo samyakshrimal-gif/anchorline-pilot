@@ -3933,5 +3933,39 @@
       ]
     },
     "log": []
+  },
+  {
+    "at": "2026-12-18T16:08:51+00:00",
+    "et": "2026-12-18 11:08",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 30,
+      "sec_8k": 3,
+      "unseen": 30,
+      "window_from": "2026-12-18T15:48:59+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "MRK"
+    ],
+    "equity": 100124.61,
+    "ok": true,
+    "llm": {
+      "calls": 19,
+      "failures": 0,
+      "prompt_tokens": 7088,
+      "completion_tokens": 4681,
+      "errors": [
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "discovered fallback models: ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview']",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-3-flash-preview: unparseable JSON {\n  \"decisions\": [\n    {\n      \"id\": \"alp-147573848\",\n      \"symbol\": \"ENB\",\n      \"action\": \"skip\","
+      ]
+    },
+    "log": []
   }
 ]
