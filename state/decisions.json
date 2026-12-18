@@ -6532,5 +6532,16 @@
     "action": "skip",
     "reason": "Routine regulatory disclosure without specific material financial details.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:09:35+00:00",
+    "symbol": "ACN",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Analyst price target changes are not actionable for long-only momentum.",
+    "why_not": "analyst: skip"
   }
 ]
