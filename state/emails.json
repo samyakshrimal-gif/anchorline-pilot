@@ -13,5 +13,22 @@
     },
     "excerpt": "",
     "handled": "broker trade notification: logged, no action needed"
+  },
+  {
+    "message_id": "<CAM5WtmYzCxHtE70+VaWP281m8XOzNvGYA=xw3OWX_+SiDxjVMw@mail.gmail.com>",
+    "received_run": "2026-12-18T12:14:35+00:00",
+    "from": "squad_1@pg27.mesaschool.co",
+    "subject": "Change to pilot conditions: 5% limit per stock",
+    "date": "Fri, 18 Dec 2026 07:09:12 -0500",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass",
+      "verified": true
+    },
+    "excerpt": "Hello,\n\nAfter today's committee review, the pilot's limit has changed. From\nthe US trading session of Monday 21 December 2026, no single stock may\nbe more than 5% of the portfolio (it was 10%). This applies to new\npurchases and to anything you already hold.\n\nPlease reply to confirm you have received this, and keep sending the\nevening report.\n\nKarthik\nAnchorline Capital",
+    "handled": "applied rule change [llm]",
+    "kind": "rule_change",
+    "replied": true
   }
 ]
