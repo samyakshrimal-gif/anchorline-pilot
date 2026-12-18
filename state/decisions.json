@@ -6543,5 +6543,16 @@
     "action": "skip",
     "reason": "Analyst price target changes are not actionable for long-only momentum.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:20:49+00:00",
+    "symbol": "PGR",
+    "source": "sec_8k",
+    "headline": "PROGRESSIVE CORP/OH/ 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/0000080661-26-000396-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Rule-based fallback only trades tagged newswire items.",
+    "why_not": "analyst: skip"
   }
 ]
