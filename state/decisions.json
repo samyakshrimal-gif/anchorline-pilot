@@ -6675,5 +6675,38 @@
     "action": "buy",
     "reason": "Alpha Tau Medical successfully treated first patients in its ReFOCUS study, triggering a $20 million milestone payment.",
     "why_not": "too illiquid"
+  },
+  {
+    "at": "2026-12-18T15:59:49+00:00",
+    "symbol": "SJT",
+    "source": "sec_8k",
+    "headline": "SAN JUAN BASIN ROYALTY TRUST 8-K: Results of operations and financial condition",
+    "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine financial results filing without clear directional surprise.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:59:49+00:00",
+    "symbol": "ASBPW",
+    "source": "sec_8k",
+    "headline": "Aspire-Lakewood Holdings, Inc. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226057309/0001493152-26-057309-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Generic other events filing for micro-cap asset.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T15:59:49+00:00",
+    "symbol": "SBFG",
+    "source": "sec_8k",
+    "headline": "SB FINANCIAL GROUP, INC. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine 8-K filing without actionable catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
