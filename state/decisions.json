@@ -8303,5 +8303,137 @@
     "action": "buy",
     "reason": "Acquisition of infrastructure assets expands the company's strategic footprint in LNG.",
     "why_not": "score 0.60 below bar 0.62"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "POLN",
+    "source": "alpaca_news",
+    "headline": "Pollen Street Reported as Potential Participant in BFF Bank Capital Increase",
+    "url": "https://www.milanofinanza.it/news/bff-alla-firma-con-cerberus-cda-in-corso-per-il-via-libera-all-aumento-di-capitale-da-400-milioni-il-202612171838308747",
+    "score": 0.2063,
+    "action": "skip",
+    "reason": "Speculative discussion, not a definitive material event.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "CPRI",
+    "source": "alpaca_news",
+    "headline": "Baird Downgrades Capri Holdings to Neutral",
+    "url": "https://www.marketscreener.com/news/baird-downgrades-capri-holdings-to-neutral-from-outperform-price-target-is-18-ce7850ddd08dfe26",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Downgrade is negative news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "YOU",
+    "source": "alpaca_news",
+    "headline": "YouGov Survey Reports on British Intentions for Veganuary 2027",
+    "url": "https://tickernews.co/three-percent-of-britons-plan-vegan-diet-for-january-2027/",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "General survey data, not material to company financials.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "YOU",
+    "source": "alpaca_news",
+    "headline": "YouGov Releases Data on 2026 Black Friday and Cyber Monday Shopping",
+    "url": "https://tickernews.co/black-friday-2026-shopping-trends-in-the-u-s/",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "General survey data, not material to company financials.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "YOU",
+    "source": "alpaca_news",
+    "headline": "YouGov Publishes Third-Quarter 2026 Beer Favorability Rankings",
+    "url": "https://wjno.iheart.com/content/2026-12-18-corona-named-americas-favorite-beer-in-latest-national-poll/",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "General survey data, not material to company financials.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "ACN",
+    "source": "alpaca_news",
+    "headline": "Analysts Adjust Price Targets for Accenture Following Fiscal Q1 Results",
+    "url": "https://www.marketscreener.com/news/accenture-s-ai-cybersecurity-spending-may-crowd-out-other-services-spend-morgan-stanley-says-ce7850d2db81f724",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Roundup of analyst actions, not a primary event.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "AMS",
+    "source": "alpaca_news",
+    "headline": "Form 8.5 (EPT/RI) Disclosure for Advanced Medical Solutions Group Plc",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424205/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
+    "score": 0.1894,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure, not a material business event.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "AZN",
+    "source": "alpaca_news",
+    "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
+    "score": 0.1958,
+    "action": "skip",
+    "reason": "Ongoing clinical trial status, not a new material development.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "FSTA",
+    "source": "alpaca_news",
+    "headline": "Fuller, Smith & Turner P.L.C. Announces Director Share Purchase",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Insignificant share purchase by a director.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "N91",
+    "source": "alpaca_news",
+    "headline": "Ninety One UK Limited Form 8.3 Disclosure Regarding Melrose Industries Plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70413254-ninety-one-uk-limited-form-8-3-melrose-industries-plc-008.htm",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Standard regulatory ownership disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "JUP",
+    "source": "alpaca_news",
+    "headline": "Jupiter Fund Management CFO/COO Executes Options and Sells Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-pdmr-shareholding/9934443",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Insider share sale.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-18T17:40:17+00:00",
+    "symbol": "GFRD",
+    "source": "alpaca_news",
+    "headline": "Railpen Selects Galliford Try for Smithfield Office Upgrade",
+    "url": "https://www.finanznachrichten.de/nachrichten/nachrichten-alle.htm",
+    "score": 0.5971,
+    "action": "buy",
+    "reason": "Company secured a new office upgrade project contract with Railpen.",
+    "why_not": "score 0.60 below bar 0.62"
   }
 ]
