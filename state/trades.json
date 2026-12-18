@@ -825,8 +825,8 @@
     "entry_order_id": "d5d59bac-6067-4d22-87dc-5b559e91ae98",
     "entry_filled_at": "2026-12-18T16:11:07.323178298Z",
     "cost": 3844.4,
-    "last_price": 136.355,
-    "unrealised_pl": -26.46
+    "last_price": 136.45,
+    "unrealised_pl": -23.8
   },
   {
     "id": "T20261218-PFS",
@@ -939,7 +939,7 @@
     "entry_order_id": "b7f82683-a42b-4b50-bba8-119ef7d5d3e6",
     "entry_filled_at": "2026-12-18T19:14:45.403072347Z",
     "cost": 3959.68,
-    "last_price": 43.05,
-    "unrealised_pl": 0.92
+    "last_price": 43.01,
+    "unrealised_pl": -2.76
   }
 ]
