@@ -30,5 +30,20 @@
     "handled": "applied rule change [llm]",
     "kind": "rule_change",
     "replied": true
+  },
+  {
+    "message_id": "<e9b6b743-115f18bd-1797676887-215477380427941-1022350@outbound.intercom.mail.alpaca.markets>",
+    "received_run": "2026-12-19T11:09:36+00:00",
+    "from": "app@mail.alpaca.markets",
+    "subject": "You\u2019re almost ready to trade with Alpaca",
+    "date": "Sat, 19 Dec 2026 10:41:27 +0000",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass",
+      "verified": true
+    },
+    "excerpt": "",
+    "handled": "broker trade notification: logged, no action needed"
   }
 ]
