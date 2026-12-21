@@ -11207,5 +11207,148 @@
     "action": "skip",
     "reason": "Advisory role for Barclays, not the primary corporate target.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "HIK",
+    "source": "alpaca_news",
+    "headline": "Jefferies Lowers Hikma Pharmaceuticals Price Target, Maintains Buy Rating",
+    "url": "https://www.marketscreener.com/news/jefferies-lowers-hikma-pharmaceuticals-pt-maintains-buy-rating-ce7850d3d88ff124",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Analyst price target change, not a direct company catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "BRBY",
+    "source": "alpaca_news",
+    "headline": "Citigroup Trims Burberry Price Target, Maintains Buy Rating",
+    "url": "https://www.marketscreener.com/news/citigroup-trims-burberry-pt-maintains-buy-rating-ce7850d3d88ffe2d",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Analyst price target update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "IMI",
+    "source": "alpaca_news",
+    "headline": "JPMorgan Lifts IMI Price Target, Maintains Overweight Rating",
+    "url": "https://www.marketscreener.com/news/jpmorgan-lifts-imi-pt-keeps-overweight-rating-ce7850d3d88fff27",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Analyst price target adjustment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "MRO",
+    "source": "alpaca_news",
+    "headline": "MTU Aero Engines Considers Offer for Melrose Industries",
+    "url": "https://www.nasdaq.com/articles/european-shares-inch-higher-investors-await-us-inflation-data",
+    "score": 0.3276,
+    "action": "skip",
+    "reason": "Only considering an offer, speculative and unconfirmed.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "SVS",
+    "source": "alpaca_news",
+    "headline": "Eastdil Secured Savills Arranges $77.5 Million Financing for Miami Waterfront Tower",
+    "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-77-5-million-predevelopment-loan-for-146-biscayne-a-planned-waterfront-tower-in-downtown-miami-302972434.html",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Financing arrangement for a real estate project.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "JMAT",
+    "source": "alpaca_news",
+    "headline": "Johnson Matthey Announces Share Buyback Transactions",
+    "url": "https://www.investegate.co.uk/announcement/rns/johnson-matthey--jmat/transaction-in-own-shares/9936811",
+    "score": 0.3068,
+    "action": "skip",
+    "reason": "Routine share buyback transactions.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "EMG",
+    "source": "alpaca_news",
+    "headline": "Man Group Chief Market Strategist Comments on Semiconductor Financing and AI Infrastructure",
+    "url": "https://www.moomoo.com/news/post/1008177840/warning-signs-in-ai-debt-are-making-stock-investors-nervous",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Strategic commentary and market outlook.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "ZURN",
+    "source": "alpaca_news",
+    "headline": "Zurich Insurance to Acquire Beazley for $10.9 Billion",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/zurich-insurance-aktie-stabil-konzern-treibt-schweizer-m&a-aktivitat-im-ausland-an-1036848472",
+    "score": 0.1976,
+    "action": "skip",
+    "reason": "Acquiring company often sees short-term stock pressure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "IMB",
+    "source": "alpaca_news",
+    "headline": "Imperial Brands Rejects Fourth Takeover Proposal from Altria and Japan Tobacco",
+    "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer-/9936275",
+    "score": 0.1976,
+    "action": "skip",
+    "reason": "Rejected takeover proposal.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "HLN",
+    "source": "alpaca_news",
+    "headline": "Haleon Strengthens India's Preventive Oral Health Agenda",
+    "url": "https://www.business-standard.com/content/press-releases-ani",
+    "score": 0.2427,
+    "action": "skip",
+    "reason": "Collaborative network launch in India is minor.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "ENR",
+    "source": "alpaca_news",
+    "headline": "Siemens Energy AG Reports 13th Interim Share Buyback Results",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70442103-pta-cms-siemens-energy-ag-bekanntmachung-nach-art-5-abs-1-lit-b-abs-3-der-verordnung-eu-nr-596-2014-erwerb-eigener-aktien-13-zwischenm-015.htm",
+    "score": 0.2418,
+    "action": "skip",
+    "reason": "Routine share buyback update is already fully priced in.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "AIR",
+    "source": "alpaca_news",
+    "headline": "Airbus Reports Share Buybacks",
+    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-adhoc-airbus-reports-share-buybacks-for-week-starting-14-december-2026-1036849590",
+    "score": 0.2418,
+    "action": "skip",
+    "reason": "Routine share buyback update is not a surprise catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T18:05:47+00:00",
+    "symbol": "EXPN",
+    "source": "alpaca_news",
+    "headline": "Experian plc Announces Weekly Share Buyback Update",
+    "url": "https://www.investegate.co.uk/announcement/rns/experian--expn/transaction-in-own-shares/9936766",
+    "score": 0.2418,
+    "action": "skip",
+    "reason": "Standard weekly buyback disclosure lacks material surprise.",
+    "why_not": "analyst: skip"
   }
 ]
