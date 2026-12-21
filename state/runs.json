@@ -7430,5 +7430,36 @@
       ]
     },
     "log": []
+  },
+  {
+    "at": "2026-12-21T17:16:03+00:00",
+    "et": "2026-12-21 12:16",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 46,
+      "sec_8k": 1,
+      "unseen": 17,
+      "window_from": "2026-12-21T16:55:51+00:00"
+    },
+    "news_items": 17,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100018.81,
+    "ok": true,
+    "llm": {
+      "calls": 11,
+      "failures": 0,
+      "prompt_tokens": 3227,
+      "completion_tokens": 1527,
+      "errors": [
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "discovered fallback models: ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview']",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": []
   }
 ]

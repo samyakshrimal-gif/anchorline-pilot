@@ -10811,5 +10811,192 @@
     "action": "buy",
     "reason": "ISS secured a contract extension and expansion with a major European financial services client, providing positive revenue visibility.",
     "why_not": "score 0.58 below bar 0.62"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "BEI",
+    "source": "alpaca_news",
+    "headline": "Beiersdorf Aktiengesellschaft Reports Share Buyback Progress",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-beiersdorf-aktiengesellschaft-announcement-pursuant-to-art-5-para-1-lit-b-of-regulation-eu-no-596-2014-and-art-2-para-2-and-3-of-delegated-regulation-eu-no-2016-1052-1036848539",
+    "score": 0.1768,
+    "action": "skip",
+    "reason": "Routine share buyback progress update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "VEI",
+    "source": "alpaca_news",
+    "headline": "Veidekke: Mandatory notification of trade by board member",
+    "url": "https://www.finansavisen.no/borsmeldinger/2026/12/21/3691e58a-97fc-516d-93c3-f045a1e5b21e/veidekke-mandatory-notification-of-trade",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Routine insider purchase by a board member.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "OBS",
+    "source": "alpaca_news",
+    "headline": "Oberbank AG Reports Acquisition of Lenzing AG Shares",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-lenzing-ag-oberbank-ag-buy-1036848461",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Routine director dealings notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "TPE",
+    "source": "alpaca_news",
+    "headline": "Tauron Signs 750 Million PLN Revolving Credit Agreement",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/tauron-pe-sa-582026-podpisanie-umowy-kredytu-z-bankiem-polska-kasa-opieki-sa",
+    "score": 0.2591,
+    "action": "skip",
+    "reason": "Revolving credit agreement is standard financing, unlikely to spark major moves.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "SCHO",
+    "source": "alpaca_news",
+    "headline": "Schouw & Co. Share Buy-Back Programme, Week 51 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425071/0/en/schouw-co-share-buy-back-programme-week-51-2026.html",
+    "score": 0.1768,
+    "action": "skip",
+    "reason": "Routine weekly buy-back programme update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "PEAB.B",
+    "source": "alpaca_news",
+    "headline": "Blykalla and Peab Sign MoU for SEALER Reactor Civil Design",
+    "url": "https://www.businesswire.com/newsroom/industry/energy",
+    "score": 0.3241,
+    "action": "skip",
+    "reason": "Early-stage MoU for reactor design lacks immediate financial impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "RBREW",
+    "source": "alpaca_news",
+    "headline": "Royal Unibrew Completes Share Buy-Back Program",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425197/0/en/share-buy-back-program-completed.html",
+    "score": 0.1768,
+    "action": "skip",
+    "reason": "Conclusion of an already announced buy-back program.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "1SXP",
+    "source": "alpaca_news",
+    "headline": "SCHOTT Pharma Acquires 45% Stake in CDMO PSM to Enhance Fill-and-Finish Capabilities",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-biologika-schneller-auf-den-markt-bringen-schott-pharma-und-der-deutsche-spezial-cdmo-psm-intensivieren-partnerschaft-fuer-die-aseptische-abfuellung-neuartiger-biologika-1036849136",
+    "score": 0.3926,
+    "action": "skip",
+    "reason": "Minor stake acquisition in a CDMO is unlikely to move stock significantly.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "STR",
+    "source": "alpaca_news",
+    "headline": "Austrian Financial Market Authority Approves Release of Rasperia's STRABAG SE Shares",
+    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261221002931",
+    "score": 0.2746,
+    "action": "skip",
+    "reason": "Release of sanctioned shares could increase float and selling pressure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "DTG",
+    "source": "alpaca_news",
+    "headline": "Daimler Truck Holding AG Reports Share Buyback Progress",
+    "url": "https://www.investegate.co.uk/announcement/eqs/daimler-truck-holding-ag-e-shs--0ab9/eqs-cms-daimler-truck-holding-ag-release-of-/9936727",
+    "score": 0.1768,
+    "action": "skip",
+    "reason": "Routine share buyback progress update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "NEX",
+    "source": "alpaca_news",
+    "headline": "Nexans Denies Allegations Regarding CEO Stock Sales",
+    "url": "https://www.abcbourse.com/marches/nexans-conteste-toute-violation-des-regles-concernant-une-cession-de-titres-de-s_707976",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Denial of allegations is defensive news, not a bullish catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "HEN3",
+    "source": "alpaca_news",
+    "headline": "Henkel's All free clear Brand Announces 'Clear' as 2027 Color of the Year",
+    "url": "https://www.finanznachrichten.de/nachrichten-aktien/henkel-ag-co-kgaa-st.htm",
+    "score": 0.1777,
+    "action": "skip",
+    "reason": "Marketing announcement of color of the year is immaterial for stock price.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "SYENS",
+    "source": "alpaca_news",
+    "headline": "Brian Chung of Syensqo Continues as At-Large Director for BPSA Board",
+    "url": "https://www.prnewswire.com/news-releases/bpsa-elects-kirsten-strahlendorf-as-chair-announces-20272028-board-leadership-302972789.html",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Routine board continuation is not a material price mover.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "BAS",
+    "source": "alpaca_news",
+    "headline": "BASF SE Share Buyback Program Update",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-basf-se-release-of-a-capital-market-information-1036849146",
+    "score": 0.1768,
+    "action": "skip",
+    "reason": "Zero share repurchases during the period provides no bullish catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "EBS",
+    "source": "alpaca_news",
+    "headline": "FMR LLC Discloses 4% Voting Rights in Erste Group Bank AG",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70441561-pta-pvr-erste-group-bank-ag-veroeffentlichung-gemaess-135-abs-2-boerseg-015.htm",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Passive voting rights disclosure below major ownership thresholds.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "ITUB",
+    "source": "alpaca_news",
+    "headline": "Ita\u00fa Unibanco Receives Certification for Financial Security Initiative",
+    "url": "https://espianews.com.br/economia/pagos-participa-da-entrega-de-16-selos-antifraude/",
+    "score": 0.2096,
+    "action": "skip",
+    "reason": "Routine security certification is standard procedure, not a material growth driver.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T17:17:06+00:00",
+    "symbol": "PGIM",
+    "source": "sec_8k",
+    "headline": "PGIM Private Credit Fund 8-K: Regulation FD disclosure; Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923622/000119312526504756/0001193125-26-504756-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard Regulation FD disclosure without specific actionable financial details.",
+    "why_not": "analyst: skip"
   }
 ]
