@@ -9546,5 +9546,16 @@
     "action": "skip",
     "reason": "Routine management departure or appointment.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:14:35+00:00",
+    "symbol": "IPB",
+    "source": "sec_8k",
+    "headline": "MERRILL LYNCH DEPOSITOR INC INDEXPLUS TRUST SERIES 2003-1 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1267332/000199937126028070/0001999371-26-028070-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine filing with no actionable material event.",
+    "why_not": "analyst: skip"
   }
 ]
