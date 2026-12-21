@@ -9524,5 +9524,27 @@
     "action": "buy",
     "reason": "PriceSmart and Visa renewed their strategic partnership across Latin America.",
     "why_not": "score 0.59 below bar 0.62"
+  },
+  {
+    "at": "2026-12-21T15:04:39+00:00",
+    "symbol": "ACN",
+    "source": "alpaca_news",
+    "headline": "Deutsche Bank Adjusts Price Target on Accenture to $207 From $209",
+    "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-accenture-to-207-from-209-ce7850d3d98ef425",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Price target lowered by analyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:04:39+00:00",
+    "symbol": "CCBG",
+    "source": "sec_8k",
+    "headline": "CAPITAL CITY BANK GROUP INC 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/726601/000207187626000278/0002071876-26-000278-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine management departure or appointment.",
+    "why_not": "analyst: skip"
   }
 ]
