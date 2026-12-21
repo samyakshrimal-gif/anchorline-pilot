@@ -970,7 +970,7 @@
     "id": "T20261221-HRMY",
     "symbol": "HRMY",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-21",
     "entry_time": "2026-12-21T14:54:59+00:00",
     "qty": 100,
@@ -1001,14 +1001,20 @@
     "entry_order_id": "34bbb309-baa6-4b06-b155-cc7e7a6472a6",
     "entry_filled_at": "2026-12-21T14:55:04.892961619Z",
     "cost": 3958.0,
-    "last_price": 41.0,
-    "unrealised_pl": 142.0
+    "last_price": 40.83,
+    "exit_order_id": "3c8ef23c-7cd6-4d45-b039-0a4b14142260",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 40.72,
+    "exit_time": "2026-12-21T20:44:42.655309821Z",
+    "pnl": 114.0,
+    "pnl_pct": 2.88,
+    "learned": true
   },
   {
     "id": "T20261221-GILD",
     "symbol": "GILD",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-21",
     "entry_time": "2026-12-21T14:55:05+00:00",
     "qty": 25,
@@ -1039,8 +1045,14 @@
     "entry_order_id": "2cbe5be6-ff8e-4514-b019-265661ec96ea",
     "entry_filled_at": "2026-12-21T14:55:11.45215903Z",
     "cost": 3873.0,
-    "last_price": 155.355,
-    "unrealised_pl": 10.875
+    "last_price": 155.385,
+    "exit_order_id": "2f8cc7b1-c72c-4104-bbcc-fe5dc65bcff0",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 155.38,
+    "exit_time": "2026-12-21T20:44:45.608228041Z",
+    "pnl": 11.5,
+    "pnl_pct": 0.297,
+    "learned": true
   },
   {
     "id": "T20261221-PVLA",
@@ -1089,7 +1101,7 @@
     "id": "T20261221-DDOG",
     "symbol": "DDOG",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-21",
     "entry_time": "2026-12-21T16:06:42+00:00",
     "qty": 19,
@@ -1120,14 +1132,20 @@
     "entry_order_id": "995a6273-9344-422a-8806-9df536692462",
     "entry_filled_at": "2026-12-21T16:06:45.039416452Z",
     "cost": 3886.83,
-    "last_price": 204.055,
-    "unrealised_pl": -9.785
+    "last_price": 204.145,
+    "exit_order_id": "195289d4-93f4-4340-a663-b36617a30f69",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 204.08,
+    "exit_time": "2026-12-21T20:44:48.652225438Z",
+    "pnl": -9.31,
+    "pnl_pct": -0.24,
+    "learned": true
   },
   {
     "id": "T20261221-ERIC",
     "symbol": "ERIC",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-21",
     "entry_time": "2026-12-21T17:06:56+00:00",
     "qty": 379,
@@ -1159,6 +1177,12 @@
     "entry_filled_at": "2026-12-21T17:07:00.937245148Z",
     "cost": 3960.55,
     "last_price": 10.475,
-    "unrealised_pl": 9.475
+    "exit_order_id": "8623875e-31b8-4370-8f44-89f7992463d1",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 10.47,
+    "exit_time": "2026-12-21T20:44:52.294625613Z",
+    "pnl": 7.58,
+    "pnl_pct": 0.191,
+    "learned": true
   }
 ]

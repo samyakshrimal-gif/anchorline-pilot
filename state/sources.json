@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
-    "wins": 12.371500000000001,
-    "losses": 12.934000000000001,
-    "trades": 23,
-    "pnl": -58.1,
+    "wins": 15.5555,
+    "losses": 13.554,
+    "trades": 27,
+    "pnl": 65.67,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -188,9 +188,41 @@
         "pnl_pct": -4.462,
         "trust_before": 0.531,
         "trust_after": 0.489
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-HRMY",
+        "symbol": "HRMY",
+        "pnl_pct": 2.88,
+        "trust_before": 0.489,
+        "trust_after": 0.525
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-GILD",
+        "symbol": "GILD",
+        "pnl_pct": 0.297,
+        "trust_before": 0.525,
+        "trust_after": 0.536
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-DDOG",
+        "symbol": "DDOG",
+        "pnl_pct": -0.24,
+        "trust_before": 0.536,
+        "trust_after": 0.525
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-ERIC",
+        "symbol": "ERIC",
+        "pnl_pct": 0.191,
+        "trust_before": 0.525,
+        "trust_after": 0.534
       }
     ],
-    "trust": 0.489
+    "trust": 0.534
   },
   "sec_8k": {
     "wins": 2.2,
@@ -210,9 +242,9 @@
   },
   "alpaca_news:product": {
     "wins": 4.428,
-    "losses": 3.6,
-    "trades": 3,
-    "pnl": -137.25,
+    "losses": 4.22,
+    "trades": 4,
+    "pnl": -146.56,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -237,15 +269,23 @@
         "pnl_pct": 0.618,
         "trust_before": 0.501,
         "trust_after": 0.552
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-DDOG",
+        "symbol": "DDOG",
+        "pnl_pct": -0.24,
+        "trust_before": 0.552,
+        "trust_after": 0.512
       }
     ],
-    "trust": 0.552
+    "trust": 0.512
   },
   "alpaca_news:contract": {
-    "wins": 7.038,
+    "wins": 7.633500000000001,
     "losses": 4.304,
-    "trades": 8,
-    "pnl": 345.3,
+    "trades": 9,
+    "pnl": 352.88,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -310,15 +350,23 @@
         "pnl_pct": 1.771,
         "trust_before": 0.568,
         "trust_after": 0.621
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-ERIC",
+        "symbol": "ERIC",
+        "pnl_pct": 0.191,
+        "trust_before": 0.621,
+        "trust_after": 0.639
       }
     ],
-    "trust": 0.621
+    "trust": 0.639
   },
   "alpaca_news:m&a": {
-    "wins": 4.497,
+    "wins": 7.0855,
     "losses": 2.1350000000000002,
-    "trades": 4,
-    "pnl": 54.34,
+    "trades": 6,
+    "pnl": 179.84,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -351,9 +399,25 @@
         "pnl_pct": -0.07,
         "trust_before": 0.738,
         "trust_after": 0.678
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-HRMY",
+        "symbol": "HRMY",
+        "pnl_pct": 2.88,
+        "trust_before": 0.678,
+        "trust_after": 0.751
+      },
+      {
+        "at": "2026-12-21T20:44:53+00:00",
+        "trade_id": "T20261221-GILD",
+        "symbol": "GILD",
+        "pnl_pct": 0.297,
+        "trust_before": 0.751,
+        "trust_after": 0.768
       }
     ],
-    "trust": 0.678
+    "trust": 0.768
   },
   "alpaca_news:regulatory": {
     "wins": 3.0575,
