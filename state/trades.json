@@ -965,5 +965,113 @@
     "pnl": -2.76,
     "pnl_pct": -0.07,
     "learned": true
+  },
+  {
+    "id": "T20261221-HRMY",
+    "symbol": "HRMY",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-21",
+    "entry_time": "2026-12-21T14:54:59+00:00",
+    "qty": 100,
+    "entry_price": 39.58,
+    "planned_cost": 3948.0,
+    "take_profit": 42.24,
+    "stop_loss": 37.9,
+    "score": 0.6289,
+    "conviction": 0.65,
+    "source_trust": 0.59,
+    "event_type": "m&a",
+    "decided_by": "llm",
+    "reason": "Harmony Biosciences acquired Neurelis for $1.135 billion, expanding its product portfolio significantly.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Harmony Biosciences Acquires Neurelis",
+      "url": "https://www.biobucks.co/biotech-ma-tracker",
+      "published": "2026-12-21T14:32:52Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "34bbb309-baa6-4b06-b155-cc7e7a6472a6",
+    "entry_filled_at": "2026-12-21T14:55:04.892961619Z",
+    "cost": 3958.0
+  },
+  {
+    "id": "T20261221-GILD",
+    "symbol": "GILD",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-21",
+    "entry_time": "2026-12-21T14:55:05+00:00",
+    "qty": 25,
+    "entry_price": 154.92,
+    "planned_cost": 3865.25,
+    "take_profit": 165.43,
+    "stop_loss": 148.43,
+    "score": 0.6289,
+    "conviction": 0.65,
+    "source_trust": 0.59,
+    "event_type": "m&a",
+    "decided_by": "llm",
+    "reason": "Gilead Sciences exercised its option to acquire an immuno-oncology program from Tentarix, expanding its pipeline.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Gilead Sciences Exercises Option to Acquire Immuno-Oncology Program from Tentarix",
+      "url": "https://www.marketscreener.com/news/gilead-sciences-acquires-immuno-oncology-program-from-tentarix-ce7850d3d881f220",
+      "published": "2026-12-21T14:32:31Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "2cbe5be6-ff8e-4514-b019-265661ec96ea",
+    "entry_filled_at": "2026-12-21T14:55:11.45215903Z",
+    "cost": 3873.0
+  },
+  {
+    "id": "T20261221-PVLA",
+    "symbol": "PVLA",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-21",
+    "entry_time": "2026-12-21T14:55:11+00:00",
+    "qty": 22,
+    "entry_price": 178.516364,
+    "planned_cost": 3939.54,
+    "take_profit": 191.6,
+    "stop_loss": 171.91,
+    "score": 0.6271,
+    "conviction": 0.7,
+    "source_trust": 0.492,
+    "event_type": "regulatory",
+    "decided_by": "llm",
+    "reason": "Palvella Therapeutics has been added to the Nasdaq Biotechnology Index, which typically brings passive index fund buying.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Palvella Therapeutics Added to Nasdaq Biotechnology Index",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425052/0/en/palvella-therapeutics-added-to-the-nasdaq-biotechnology-index-nbi.html",
+      "published": "2026-12-21T14:32:34Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "eb11b83c-5f65-4ea8-90db-481a150b2ea6",
+    "entry_filled_at": "2026-12-21T14:55:14.569422603Z",
+    "cost": 3927.36
   }
 ]
