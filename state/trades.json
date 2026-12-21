@@ -1001,8 +1001,8 @@
     "entry_order_id": "34bbb309-baa6-4b06-b155-cc7e7a6472a6",
     "entry_filled_at": "2026-12-21T14:55:04.892961619Z",
     "cost": 3958.0,
-    "last_price": 39.62,
-    "unrealised_pl": 4.0
+    "last_price": 39.64,
+    "unrealised_pl": 6.0
   },
   {
     "id": "T20261221-GILD",
@@ -1039,14 +1039,14 @@
     "entry_order_id": "2cbe5be6-ff8e-4514-b019-265661ec96ea",
     "entry_filled_at": "2026-12-21T14:55:11.45215903Z",
     "cost": 3873.0,
-    "last_price": 154.91,
-    "unrealised_pl": -0.25
+    "last_price": 155.8,
+    "unrealised_pl": 22.0
   },
   {
     "id": "T20261221-PVLA",
     "symbol": "PVLA",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-21",
     "entry_time": "2026-12-21T14:55:11+00:00",
     "qty": 22,
@@ -1078,6 +1078,11 @@
     "entry_filled_at": "2026-12-21T14:55:14.569422603Z",
     "cost": 3927.36,
     "last_price": 172.6101,
-    "unrealised_pl": -129.937808
+    "exit_price": 170.5505,
+    "exit_reason": "stop-loss hit",
+    "exit_time": "2026-12-21T15:26:21.268137843Z",
+    "pnl": -175.25,
+    "pnl_pct": -4.462,
+    "learned": true
   }
 ]

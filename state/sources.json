@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
     "wins": 12.371500000000001,
-    "losses": 10.934000000000001,
-    "trades": 22,
-    "pnl": 117.15,
+    "losses": 12.934000000000001,
+    "trades": 23,
+    "pnl": -58.1,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -180,9 +180,17 @@
         "pnl_pct": -0.07,
         "trust_before": 0.543,
         "trust_after": 0.531
+      },
+      {
+        "at": "2026-12-21T15:34:00+00:00",
+        "trade_id": "T20261221-PVLA",
+        "symbol": "PVLA",
+        "pnl_pct": -4.462,
+        "trust_before": 0.531,
+        "trust_after": 0.489
       }
     ],
-    "trust": 0.531
+    "trust": 0.489
   },
   "sec_8k": {
     "wins": 2.2,
@@ -349,9 +357,9 @@
   },
   "alpaca_news:regulatory": {
     "wins": 3.0575,
-    "losses": 4.0015,
-    "trades": 4,
-    "pnl": -74.16,
+    "losses": 6.0015,
+    "trades": 5,
+    "pnl": -249.41,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -384,9 +392,17 @@
         "pnl_pct": -0.634,
         "trust_before": 0.49,
         "trust_after": 0.433
+      },
+      {
+        "at": "2026-12-21T15:34:00+00:00",
+        "trade_id": "T20261221-PVLA",
+        "symbol": "PVLA",
+        "pnl_pct": -4.462,
+        "trust_before": 0.433,
+        "trust_after": 0.338
       }
     ],
-    "trust": 0.433
+    "trust": 0.338
   },
   "alpaca_news:earnings": {
     "wins": 2.4,

@@ -9557,5 +9557,126 @@
     "action": "skip",
     "reason": "Routine filing with no actionable material event.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "CB",
+    "source": "alpaca_news",
+    "headline": "Piper Sandler Adjusts Price Target on Chubb to $380 From $367",
+    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-price-target-on-chubb-to-380-from-367-ce7850d3db8df623",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Analyst price target changes are not actionable triggers.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "OLVAS",
+    "source": "alpaca_news",
+    "headline": "Johanna Hulkko Appointed Chief People and Culture Officer of Olvi Group",
+    "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Routine executive appointment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "DSX",
+    "source": "alpaca_news",
+    "headline": "Diana Shipping Inc. Releases 2025 Environmental, Social and Governance Report",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425154/10065/en/diana-shipping-inc-announces-release-of-its-2025-environmental-social-and-governance-report.html",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Routine ESG report publication.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "GLE",
+    "source": "alpaca_news",
+    "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale discloses position in DCC Energy",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-8-3-dcc-energy-plc-/9936861",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Regulatory position disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "PRX",
+    "source": "alpaca_news",
+    "headline": "Just Eat Finalizes Social Plan for Swiss Workforce Reduction",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/prosus-aktie-klettert-just-eat-baut-stellen-ab-sozialplan-in-der-schweiz-steht-1036849124",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Workforce reduction and restructuring.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "HO",
+    "source": "alpaca_news",
+    "headline": "Thales Secures Contract for Long-Range Air Surveillance Radar in Peru",
+    "url": "https://www.abcbourse.com/marches/thales-vend-un-radar-de-surveillance-aerienne-a-longue-portee-au-perou_707975",
+    "score": 0.5265,
+    "action": "skip",
+    "reason": "Minor contract win for a very large conglomerate.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "UBS",
+    "source": "alpaca_news",
+    "headline": "UBS Maintains 'Buy' Rating on Zalando",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/buy-analyse-ubs-ag-bewertet-zalando-aktie-1036849088",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Maintained analyst rating on a different stock.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "DHL",
+    "source": "alpaca_news",
+    "headline": "DHL Express Appoints Rishi Marwah as Managing Director for Malaysia and Brunei",
+    "url": "https://themalaysianreserve.com/2026/12/21/dhl-express-names-rishi-marwah-as-malaysia-brunei-md/",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Routine regional managing director appointment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "ETOR",
+    "source": "alpaca_news",
+    "headline": "eToro Investigating Extortion Claim by Hacker Group",
+    "url": "https://www.odaily.news/zh-CN/newsflash/549352",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Cybersecurity extortion threat.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "OR",
+    "source": "alpaca_news",
+    "headline": "L'Or\u00e9al Expands into Cosmetic Injectables",
+    "url": "https://www.marketscreener.com/news/bookmarked-news-stories-on-our-reading-list-ce7850d3d98dfe20",
+    "score": 0.318,
+    "action": "skip",
+    "reason": "Strategic expansion is too broad and lacks immediate short-term catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:34:00+00:00",
+    "symbol": "DRD",
+    "source": "alpaca_news",
+    "headline": "Sibanye-Stillwater to Sell South African Gold Surface Assets to DRDGOLD",
+    "url": "https://irw-press.com/en/voluntary-announcement-sibanye-stillwater-disposes-of-certain-south-african-gold-surface-assets-to-drdgold-limited/",
+    "score": 0.5964,
+    "action": "buy",
+    "reason": "DRDGOLD is acquiring productive processing assets and tailings facilities in exchange for shares, which is expansionary.",
+    "why_not": "score 0.60 below bar 0.62"
   }
 ]
