@@ -10305,5 +10305,192 @@
     "action": "buy",
     "reason": "New partnership for defense vehicle development signals future revenue potential.",
     "why_not": "score 0.52 below bar 0.62"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "PNE3",
+    "source": "alpaca_news",
+    "headline": "PNE Sells \u201cHeitzelberg\u201d Wind Energy Project and \u201cNetze\u201d Substation to BLG Group",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-pne-verkauft-windenergieprojekt-%E2%80%9Eheitzelberg%E2%80%9C-und-umspannwerk-%E2%80%9Enetze%E2%80%9C-an-blg-gruppe-1036849228",
+    "score": 0.2626,
+    "action": "skip",
+    "reason": "Asset sale is routine project execution, unlikely to drive major near-term gains.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "NBTX",
+    "source": "alpaca_news",
+    "headline": "Shareholder Rights Investigation Announced Regarding Nanobiotix S.A.",
+    "url": "https://www.barchart.com/press-releases/9372496/nbtx-investors-have-opportunity-to-join-nanobiotix-s-a-fraud-investigation-with-sbs-law",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Bad news; long-only strategy.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "KSB3",
+    "source": "alpaca_news",
+    "headline": "KSB SE & Co. KGaA Completes Full Acquisition of ai-omatic solutions",
+    "url": "https://www.finanzen.at/nachrichten/aktien/ots-ksb-se-&-co-kgaa-ksb-uebernimmt-ai-omatic-komplett-foto-1036848928",
+    "score": 0.3276,
+    "action": "skip",
+    "reason": "Small startup acquisition is unlikely to move the parent stock significantly.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "DJUR",
+    "source": "alpaca_news",
+    "headline": "Djurslands Bank Announces Share Buyback Transactions for Week 51",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3424914/0/da/aktietilbagek%C3%B8b-i-djurslands-bank-transaktioner-i-uge-51.html",
+    "score": 0.2418,
+    "action": "skip",
+    "reason": "Routine weekly share buyback update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "DOCM",
+    "source": "alpaca_news",
+    "headline": "DocMorris CEO Walter Hess Confirms Mid-Term Guidance and Strategic Independence",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/docmorris-aktie-springt-an-ceo-hess-spricht-von-durchbruchsjahr-2026-1036849107",
+    "score": 0.3011,
+    "action": "skip",
+    "reason": "Reaffirming existing guidance is not a new material catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "MMK",
+    "source": "alpaca_news",
+    "headline": "Mayr-Melnhof Karton AG Announces Share Repurchase Programme",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-mayr-melnhof-karton-ag-mayr-melnhof-karton-aktiengesellschaft-decides-on-share-repurchase-programme-1036849221",
+    "score": 0.3718,
+    "action": "skip",
+    "reason": "Share repurchase program announcement lacks immediate short-term catalyst punch.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "RIO",
+    "source": "alpaca_news",
+    "headline": "Rio Tinto Increases Stake in McEwen Copper",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+    "score": 0.3926,
+    "action": "skip",
+    "reason": "Minor stake increase in a copper project is small for mega-cap Rio Tinto.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "1AST",
+    "source": "alpaca_news",
+    "headline": "ASTA Energy Solutions AG Announces Change in Total Voting Rights",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-nvr-asta-energy-solutions-ag-veroeffentlichung-der-gesamtstimmrechte-nach-%C2%A7-135-abs-1-boerseg-mit-dem-ziel-der-europaweiten-verbreitung-1036848970",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Routine voting rights notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "LIGHT",
+    "source": "alpaca_news",
+    "headline": "Signify Partners with DEEP C Industrial Zones for Green Lighting Solutions in Vietnam",
+    "url": "https://vir.com.vn/deep-cs-operational-ecosystem-in-haiphong-ftz-167661-167661.html",
+    "score": 0.3891,
+    "action": "skip",
+    "reason": "Regional lighting partnership is too small to move a global stock.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "PSQL",
+    "source": "alpaca_news",
+    "headline": "Pasqal and FPT Corporation Announce Seven-Year Strategic Quantum Computing Partnership",
+    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425033/0/en/pasqal-and-fpt-to-deploy-vietnam-s-first-100-qubit-quantum-computer-and-advance-the-quantum-computing-ecosystem-across-asia.html",
+    "score": 0.1941,
+    "action": "skip",
+    "reason": "Avoid chasing large moves; stock already dropped over 16%.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "SL",
+    "source": "alpaca_news",
+    "headline": "Florence Court Rejects Sanlorenzo's Request to Block TISG Sale",
+    "url": "https://it.marketscreener.com/notizie/tisg-tribunale-boccia-richiesta-di-sanlorenzo-avanti-con-vendita-a-sri-ce7850d3db88fe23",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Court ruling rejecting block is negative/legal dispute.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "PFV",
+    "source": "alpaca_news",
+    "headline": "Settlement Reached in Appraisal Proceedings Regarding Pfeiffer Vacuum Domination Agreement",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-pfeiffer-vacuum-technology-ag-ad-hoc-mitteilung-zum-mehrheitsvergleich-im-spruchverfahren-zum-bgav-1036849108",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Appraisal settlement regarding domination agreement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "UCG",
+    "source": "alpaca_news",
+    "headline": "UniCredit Releases Outlook on Italian Debt Issuance for 2027",
+    "url": "https://www.milanofinanza.it/mfnewswires/focus-emissioni-italia-in-2027-in-continuita-col-2026-unicredit-202612211444015594",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "General macro outlook report on debt issuance.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "TKCC",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Reports Change in Voting Rights in tk accelis Group AG & Co. KGaA",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-tk-accelis-group-ag-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036849533",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Routine voting rights disclosure showing reduced stake.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "LXS",
+    "source": "alpaca_news",
+    "headline": "LANXESS AG Receives Voting Rights Notification from DWS Investment GmbH",
+    "url": "https://www.eqs-news.com/news/voting-rights/dws-investment-gmbh-frankfurt-am-main-germany/8c0c6249-d4c7-4e68-a5e7-fdf8777ec9fe_en",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Routine voting rights notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "WAF",
+    "source": "alpaca_news",
+    "headline": "Siltronic AG Announces Advance Notice of Financial Report Publication",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-afr-siltronic-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-finanzberichten-gemass-%C2%A7%C2%A7-114-115-117-wphg-1036849080",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Advance notice of financial report publication.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T16:47:20+00:00",
+    "symbol": "LT",
+    "source": "alpaca_news",
+    "headline": "Larsen & Toubro Limited Secures Construction Contracts in Uzbekistan",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/equnico-se-812026-informacja-o-zawarciu-znaczacych-umow-przez-spolke-zalezna-od",
+    "score": 0.6491,
+    "action": "buy",
+    "reason": "Larsen & Toubro secured two new construction contracts for energy infrastructure projects in Uzbekistan.",
+    "why_not": "not a tradable listed US stock"
   }
 ]
