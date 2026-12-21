@@ -11361,5 +11361,16 @@
     "action": "skip",
     "reason": "Routine officer and director changes lack clear bullish catalysts.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T19:01:52+00:00",
+    "symbol": "ILXP",
+    "source": "sec_8k",
+    "headline": "ECOMINAS CORP. 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1115864/000147793226007661/0001477932-26-007661-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Change in control and management departures are complex and rarely spark a predictable immediate rally.",
+    "why_not": "analyst: skip"
   }
 ]
