@@ -9678,5 +9678,49 @@
     "action": "buy",
     "reason": "DRDGOLD is acquiring productive processing assets and tailings facilities in exchange for shares, which is expansionary.",
     "why_not": "score 0.60 below bar 0.62"
+  },
+  {
+    "at": "2026-12-21T15:44:05+00:00",
+    "symbol": "FRES",
+    "source": "alpaca_news",
+    "headline": "Citigroup Maintains Buy Rating and Reduces Price Target for Fresnillo plc",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/fresnillo-plc-citi-bekraeftigt-seine-kaufempfehlung-ce7850d3d880f423",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Analyst rating maintenance is not a catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:44:05+00:00",
+    "symbol": "GLEN",
+    "source": "alpaca_news",
+    "headline": "Citigroup Trims Glencore Price Target, Affirms Buy Rating",
+    "url": "https://www.marketscreener.com/news/citigroup-trims-glencore-pt-affirms-buy-rating-ce7850d3d88fff24",
+    "score": 0.1711,
+    "action": "skip",
+    "reason": "Analyst target adjustment is not a catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:44:05+00:00",
+    "symbol": "CTY1S",
+    "source": "alpaca_news",
+    "headline": "Citycon Sells Norwegian Shopping Center for EUR 75 Million",
+    "url": "https://ch.marketscreener.com/boerse-nachrichten/citycon-verkauft-norwegisches-einkaufszentrum-fuer-75-mio-eur-ce7850d2d189f322",
+    "score": 0.1976,
+    "action": "skip",
+    "reason": "Asset sale is minor and priced in.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-21T15:44:05+00:00",
+    "symbol": "E",
+    "source": "alpaca_news",
+    "headline": "Eni Plans Third Liquefied Natural Gas Platform in Mozambique",
+    "url": "https://www.marketscreener.com/news/eni-plans-to-build-third-liquefied-natural-gas-platform-in-mozambique-s-waters-ce7850d3db88f42d",
+    "score": 0.5677,
+    "action": "buy",
+    "reason": "Eni plans a new major LNG platform in Mozambique, expanding production.",
+    "why_not": "score 0.57 below bar 0.62"
   }
 ]
