@@ -14452,5 +14452,16 @@
     "action": "skip",
     "reason": "Management changes do not provide a clear short-term bullish catalyst.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:33:08+00:00",
+    "symbol": "HURC",
+    "source": "sec_8k",
+    "headline": "HURCO COMPANIES INC 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/315374/000110465926140016/0001104659-26-140016-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague filing details without specifics.",
+    "why_not": "analyst: skip"
   }
 ]
