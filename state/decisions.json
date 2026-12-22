@@ -12439,5 +12439,93 @@
     "action": "skip",
     "reason": "Regulation FD disclosure lacks specific material catalysts.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "ANORA",
+    "source": "alpaca_news",
+    "headline": "Anora Group Plc: Repurchase of own shares in week 51, 2026",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_828d6985-563e-4db1-b1f5-22c709cca6dd",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "ALLT",
+    "source": "alpaca_news",
+    "headline": "Allot Ltd. Announces Participation in 29th Annual Needham Growth Conference",
+    "url": "https://quantisnow.com/insight/allot-to-present-at-the-29th-annual-needham-growth-conference-6838361",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "BAYN",
+    "source": "alpaca_news",
+    "headline": "Bayer AG Receives Voting Rights Notification from Amundi S.A.",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-bayer-ag-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036850388",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "GSL",
+    "source": "alpaca_news",
+    "headline": "Global Ship Lease Announces Retirement of Director Ian Webber and Appointment of Anastasios Pantelias to the Board",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425944/0/en/global-ship-lease-announces-retirement-of-director-ian-webber-and-appointment-of-anastasios-pantelias-to-the-board.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "IFX",
+    "source": "alpaca_news",
+    "headline": "Infineon Reports Growing Momentum in Post-Quantum Cryptography Solutions",
+    "url": "https://www.businesswire.com/newsroom/industry/automotive",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "AIR",
+    "source": "alpaca_news",
+    "headline": "Quantum Systems Expands Funding Round with Participation from Airbus SE",
+    "url": "https://www.euro2day.gr/news/world/article/2386015/h-quantum-systems-anevazei-thn-apotimhsh-ths-sta-1.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "CB",
+    "source": "alpaca_news",
+    "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
+    "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:34:01+00:00",
+    "symbol": "LMED",
+    "source": "sec_8k",
+    "headline": "LataMed AI Corp. 8-K: Entry into a material definitive agreement; Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477960/000147793226007673/0001477932-26-007673-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Rule-based fallback only trades tagged newswire items.",
+    "why_not": "analyst: skip"
   }
 ]
