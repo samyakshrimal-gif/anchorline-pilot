@@ -13836,5 +13836,192 @@
     "action": "buy",
     "reason": "Aptiv expanded its collaboration with NVIDIA to provide commercial Linux support and channel programs for Jetson platforms.",
     "why_not": "score 0.61 below bar 0.62"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "TRCK",
+    "source": "sec_8k",
+    "headline": "Track Group, Inc. 8-K: Results of operations and financial condition",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine financial results filing without clear directional surprise.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "HEN3",
+    "source": "alpaca_news",
+    "headline": "Bernstein Research Maintains 'Market-Perform' Rating for Henkel",
+    "url": "https://www.finanzen.at/nachrichten/aktien/bernstein-research-veroeffentlicht-bewertung-henkel-vz-aktie-mit-market-perform-1036850398",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Market-perform rating is not a buy catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "BSP",
+    "source": "alpaca_news",
+    "headline": "Bending Spoons S.p.A. General Counsel Sells Shares",
+    "url": "https://news.futunn.com/hk/post/1008035270/bending-spoons-sp-a-insider-sold-shares-worth-913676-according",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Insider selling is negative or neutral.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "RIG",
+    "source": "alpaca_news",
+    "headline": "Citigroup Maintains Neutral Rating and Raises Price Target for Transocean Ltd.",
+    "url": "https://www.moomoo.com/ja/news/post/1008296043/citi-maintains-transocean-rigus-with-hold-rating-raises-target-price",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Neutral rating maintenance.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "VAHN",
+    "source": "alpaca_news",
+    "headline": "Vaudoise Insurance Reports Cyberattack and Data Theft",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/vaudoise-versicherungen-von-datendiebstahl-betroffen-1036850389",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Cyberattack and data theft is negative news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "BOL",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Lowers Price Target for Boliden",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fdnb-carnegie-nu-ar-det-koplage-i-ssab-2026-12-22",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Price target lowered.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "AZM",
+    "source": "alpaca_news",
+    "headline": "Azimut Holding S.p.A. Advances Authorization Process for New Wealth Fintech Bank (Tnb)",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-azimut-3-4-avvio-iter-autorizzativo-di-tnb-202612220956022975",
+    "score": 0.2826,
+    "action": "skip",
+    "reason": "Authorization process started, too early for immediate price impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "SPM",
+    "source": "alpaca_news",
+    "headline": "S&P Upgrades Saipem to Investment Grade",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-saipem-potenziali-benefici-su-costo-garanzie-da-upgrade-s-p-equita-202612221516013299",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Credit rating upgrade is not a direct equity catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "NDA",
+    "source": "alpaca_news",
+    "headline": "Aurubis AG Announces Financial Reporting Schedule",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-afr-aurubis-ag-vorabbekanntmachung-ueber-die-veroeffentlichung-von-quartalsberichten-und-quartals-zwischenmitteilungen-1036850777",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Routine financial reporting schedule announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "SWED.A",
+    "source": "alpaca_news",
+    "headline": "Swedbank Reaches Debt Settlement Agreement with Havila Shipping ASA",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425826/0/en/havila-shipping-asa-sale-of-vessel-redemption-of-bond-loan-and-partial-settlement-in-connection-with-bank-litigation.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Debt settlement and withdrawal of enforcement proceedings.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "JYSK",
+    "source": "alpaca_news",
+    "headline": "Jyske Realkredit Announces Upcoming Loan Auction",
+    "url": "https://www.globenewswire.com/news/banks-financial-services",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Routine loan auction announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "CAN",
+    "source": "alpaca_news",
+    "headline": "Canal+ Threatens to Terminate Film Funding Agreements Following Tax Hike",
+    "url": "https://www.modernghana.com/news/1555918/canal-threatens-to-withdraw-french-cinema-funding.html",
+    "score": 0.1526,
+    "action": "skip",
+    "reason": "Negative news regarding tax hikes and contract terminations.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "RWE",
+    "source": "alpaca_news",
+    "headline": "RWE Increases Stake in Transmission System Operator Amprion to Approximately 59%",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/rwe-stockt-bei-amprion-auf-rund-59-prozent-auf-ce7959dad98af227",
+    "score": 0.358,
+    "action": "skip",
+    "reason": "Incremental stake increase is unlikely to drive significant short-term price movement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "PKN",
+    "source": "alpaca_news",
+    "headline": "ORLEN S.A. Reaches Agreement with Lithuanian Government on Windfall Tax",
+    "url": "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=0e783d3420dcd5c0",
+    "score": 0.1526,
+    "action": "skip",
+    "reason": "Tax liability and solidarity contribution payment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "MTX",
+    "source": "alpaca_news",
+    "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for MTU Aero Engines AG",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-mtu-aero-engines-ag-1036850413",
+    "score": 0.1526,
+    "action": "skip",
+    "reason": "Routine regulatory position disclosure filing.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "DANSKE",
+    "source": "alpaca_news",
+    "headline": "Danske Bank Announces Implementation of New Share Buyback Programme",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3426291/0/en/implementation-of-share-buyback-programme.html",
+    "score": 0.677,
+    "action": "buy",
+    "reason": "Danske Bank announced a new DKK 400 million share buyback programme.",
+    "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-22T17:16:43+00:00",
+    "symbol": "KBX",
+    "source": "alpaca_news",
+    "headline": "Knorr-Bremse to Acquire Majority Stake in Brazilian E-Tech Firm Isolet",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-energie-der-zukunft-gestalten-knorr-bremse-starkt-den-bereich-energy-solutions-durch-akquisition-von-isolet-1036850431",
+    "score": 0.6505,
+    "action": "buy",
+    "reason": "Knorr-Bremse is acquiring a majority stake in Brazilian E-Tech firm Isolet.",
+    "why_not": "not a tradable listed US stock"
   }
 ]
