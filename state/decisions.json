@@ -12527,5 +12527,82 @@
     "action": "skip",
     "reason": "Rule-based fallback only trades tagged newswire items.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:44:28+00:00",
+    "symbol": "CCAQW",
+    "source": "sec_8k",
+    "headline": "COLLECTIVE ACQUISITION CORP. 8-K: Notice of delisting",
+    "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Rule-based fallback only trades tagged newswire items.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:44:28+00:00",
+    "symbol": "PERI",
+    "source": "alpaca_news",
+    "headline": "Lake Street Analyst Downgrades Perion Network to Hold",
+    "url": "https://www.moomoo.com/stock/PERI-US?chain_id=Name1K9-3FXPhg.1likbg0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FATHM-US%22%7D",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Negative or ambiguous language; long-only fallback skips it.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:44:28+00:00",
+    "symbol": "PUUILO",
+    "source": "alpaca_news",
+    "headline": "Puuilo Oyj - Managers' Transactions",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F41_f8127d39-211b-4dcb-95ac-7aa9d863d31a",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:44:28+00:00",
+    "symbol": "SLGL",
+    "source": "alpaca_news",
+    "headline": "Sol-Gel Technologies Insider Sold Shares Worth $465,746",
+    "url": "https://www.marketscreener.com/news/sol-gel-technologies-insider-sold-shares-worth-465-746-according-to-a-recent-sec-filing-ce7850d3dd89f722",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:44:28+00:00",
+    "symbol": "SAN",
+    "source": "alpaca_news",
+    "headline": "Banco Santander Ordered to Pay EUR 41 Million in Andrea Orcel Contract Case",
+    "url": "https://www.marketscreener.com/news/banco-santander-ordered-to-pay-andrea-orcel-eur41-million-for-withdrawing-ceo-job-offer-ce7850d3d081f225",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:44:28+00:00",
+    "symbol": "DHL",
+    "source": "alpaca_news",
+    "headline": "DHL Express Expands Sustainable Aviation Fuel Agreement with SAF One",
+    "url": "https://www.marketscreener.com/news/dhl-unit-expands-sustainable-aviation-fuel-supply-deal-with-uae-s-saf-one-ce7850d3d08eff25",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:44:28+00:00",
+    "symbol": "NVS",
+    "source": "alpaca_news",
+    "headline": "AlphaValue/Baader Europe Upgrades Novartis to Add",
+    "url": "https://de.marketscreener.com/kurs/aktie/NOVARTIS-AG-9364983/news/Novartis-AG-Ist-fur-AlphaValue-Baader-Europe-nicht-mehr-eine-Verkaufs-sondern-eine-Kaufgelegenh-54999549/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "No recognised catalyst pattern.",
+    "why_not": "analyst: skip"
   }
 ]
