@@ -1189,7 +1189,7 @@
     "id": "T20261222-MTRN",
     "symbol": "MTRN",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-22",
     "entry_time": "2026-12-22T19:11:33+00:00",
     "qty": 19,
@@ -1220,7 +1220,13 @@
     "entry_order_id": "7f478ebb-2b3f-4c52-b8e8-48b3a13c0fd4",
     "entry_filled_at": "2026-12-22T19:11:35.869594878Z",
     "cost": 3958.84,
-    "last_price": 207.61,
-    "unrealised_pl": -14.25
+    "last_price": 207.81,
+    "exit_order_id": "e3d782ea-36f7-4e3f-9f63-e41a33d492b9",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 207.36,
+    "exit_time": "2026-12-22T20:44:06.127195499Z",
+    "pnl": -19.0,
+    "pnl_pct": -0.48,
+    "learned": true
   }
 ]
