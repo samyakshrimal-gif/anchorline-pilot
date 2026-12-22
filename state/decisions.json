@@ -14320,5 +14320,104 @@
     "action": "skip",
     "reason": "Filing lacks material details on the agreement terms.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "BRBY",
+    "source": "alpaca_news",
+    "headline": "Frasers Group Increases Economic Interest in Burberry Group plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939763",
+    "score": 0.293,
+    "action": "skip",
+    "reason": "Minor stake increase by another group, not a direct catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "JAZZ",
+    "source": "alpaca_news",
+    "headline": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_8dc3f858-e903-4993-8444-4fc9294bd2be",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Standard conference participation notice.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "SPX",
+    "source": "alpaca_news",
+    "headline": "Spirax Group plc Announces Admission of New Ordinary Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/admission-to-trading/9939370",
+    "score": 0.1895,
+    "action": "skip",
+    "reason": "Routine share issuance for employee options.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "AAL",
+    "source": "alpaca_news",
+    "headline": "Chilean Regulator Takes Legal Action Against Anglo American Over Environmental Concerns",
+    "url": "https://www.marketscreener.com/news/anglo-american-shares-fall-after-chile-files-criminal-complaint-over-mine-spills-ce7959dad98eff2c",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Negative news; long-only strategy skips bad news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "DCC",
+    "source": "alpaca_news",
+    "headline": "Regulatory Disclosures Regarding DCC Energy plc Takeover Process",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5-ept-ri-dcc-energy-plc-bnp-sa-/9939082",
+    "score": 0.1526,
+    "action": "skip",
+    "reason": "Routine regulatory disclosures.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "SUBC",
+    "source": "alpaca_news",
+    "headline": "Subsea 7 S.A. Agrees to Sell Seven Borealis Vessel to Allseas for $260 Million",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425877/0/en/subsea-7-proposed-divestment-of-seven-borealis.html",
+    "score": 0.358,
+    "action": "skip",
+    "reason": "Vessel sale as part of merger commitments.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "ABDN",
+    "source": "alpaca_news",
+    "headline": "Removal of Aberdeen UK Smaller Companies Growth Trust PLC",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70446718-removal-aberdeen-uk-smaller-companies-growth-trust-plc-015.htm",
+    "score": 0.1526,
+    "action": "skip",
+    "reason": "Trust removal from official list.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "CS",
+    "source": "alpaca_news",
+    "headline": "UBS Maintains 'Buy' Rating on AXA SA",
+    "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-ubs-belasst-axa-auf-buy-ziel-55-euro-1036850368",
+    "score": 0.252,
+    "action": "skip",
+    "reason": "Analyst reiteration, not a primary company event.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:03:05+00:00",
+    "symbol": "SU",
+    "source": "alpaca_news",
+    "headline": "Jefferies Maintains 'Buy' Rating on Schneider Electric",
+    "url": "https://www.finanzen.ch/analyse/schneider-electric-buy-1125662",
+    "score": 0.252,
+    "action": "skip",
+    "reason": "Analyst reiteration, not a primary company event.",
+    "why_not": "analyst: skip"
   }
 ]
