@@ -14309,5 +14309,16 @@
     "action": "buy",
     "reason": "Kistos Holdings has secured ministerial and joint venture partner approval for its Block 9 acquisition in Oman, which is a key growth catalyst.",
     "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-22T17:44:39+00:00",
+    "symbol": "MAGE",
+    "source": "sec_8k",
+    "headline": "MAGELLAN COPPER & GOLD Corp 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1515317/000168316826009727/0001683168-26-009727-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Filing lacks material details on the agreement terms.",
+    "why_not": "analyst: skip"
   }
 ]
