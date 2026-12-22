@@ -1184,5 +1184,41 @@
     "pnl": 7.58,
     "pnl_pct": 0.191,
     "learned": true
+  },
+  {
+    "id": "T20261222-MTRN",
+    "symbol": "MTRN",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-22",
+    "entry_time": "2026-12-22T19:11:33+00:00",
+    "qty": 19,
+    "entry_price": 208.36,
+    "planned_cost": 3940.22,
+    "take_profit": 221.9,
+    "stop_loss": 199.08,
+    "score": 0.6279,
+    "conviction": 0.65,
+    "source_trust": 0.587,
+    "event_type": "contract",
+    "decided_by": "llm",
+    "reason": "Materion secured a new supply agreement with Commonwealth Fusion Systems for fusion energy technology.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Materion Corporation Enters Supply Agreement with Commonwealth Fusion Systems",
+      "url": "https://stockanalysis.com/private/commonwealth-fusion-systems/",
+      "published": "2026-12-22T19:02:06Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "7f478ebb-2b3f-4c52-b8e8-48b3a13c0fd4",
+    "entry_filled_at": "2026-12-22T19:11:35.869594878Z",
+    "cost": 3958.84
   }
 ]
