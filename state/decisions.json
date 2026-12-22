@@ -14419,5 +14419,38 @@
     "action": "skip",
     "reason": "Analyst reiteration, not a primary company event.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:23:02+00:00",
+    "symbol": "SVAQW",
+    "source": "sec_8k",
+    "headline": "Silicon Valley Acquisition Corp. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131785/0001213900-26-131785-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure; price already moved 12.5%.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:23:02+00:00",
+    "symbol": "WNDW",
+    "source": "sec_8k",
+    "headline": "SolarWindow Technologies, Inc. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326008218/0001171843-26-008218-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine Regulation FD disclosure filing without substantive bullish catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T18:23:02+00:00",
+    "symbol": "ITOX",
+    "source": "sec_8k",
+    "headline": "IIOT-OXYS, Inc. 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009730/0001683168-26-009730-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Management changes do not provide a clear short-term bullish catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
