@@ -12604,5 +12604,203 @@
     "action": "skip",
     "reason": "No recognised catalyst pattern.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "MU",
+    "source": "alpaca_news",
+    "headline": "Congress Passes Export Controls Modernization Act of 2026",
+    "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Semiconductor-Stocks-Come-Under-Pressure-After-Export-Controls-Bill-Passes-54999408/?utm_medium=RSS&utm_source=googlenews&utm_content=20261222",
+    "score": 0.1526,
+    "action": "skip",
+    "reason": "Export restrictions on chips are negative for MU.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "CMCSA",
+    "source": "alpaca_news",
+    "headline": "Brian L. Roberts to Focus on Comcast and NBCUniversal Following Versant Media Group Stake Sale",
+    "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Routine leadership focus shift and spin-off planning.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "MRVL",
+    "source": "alpaca_news",
+    "headline": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
+    "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor",
+    "score": 0.1839,
+    "action": "skip",
+    "reason": "Move today exceeds 8% threshold.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "MCO",
+    "source": "alpaca_news",
+    "headline": "Moody's Ratings Downgrades Landal to Caa1",
+    "url": "https://ratings.moodys.com/ratings-news",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Credit downgrade is bad news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "SPGI",
+    "source": "alpaca_news",
+    "headline": "S&P Global Ratings Affirms Northwestern Mutual's 'AA+' Financial Strength Rating",
+    "url": "https://www.prnewswire.com/news-releases/for-36th-consecutive-year-northwestern-mutual-earns-the-highest-available-financial-strength-ratings-from-all-four-major-agencies-302973012.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Rating affirmation for another company has minor impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "WFC",
+    "source": "alpaca_news",
+    "headline": "Wells Fargo Names AMD and Broadcom as Top Picks for 2027",
+    "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Commentary on other stocks.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "COST",
+    "source": "alpaca_news",
+    "headline": "Roth Capital Partners Maintains Sell Rating on Costco Wholesale",
+    "url": "https://www.cantechletter.com/2026/12/costco-is-a-bad-investment-right-now-analyst-says/",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Sell rating reiteration.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "PEP",
+    "source": "alpaca_news",
+    "headline": "PepsiCo Launches 'Field to Future' Workforce Development Program",
+    "url": "https://www.accessnewswire.com/newsroom/en/food-and-beverage-products/agriculture-doesnt-just-have-an-aging-problem.-it-has-an-access-problem-1563489",
+    "score": 0.1839,
+    "action": "skip",
+    "reason": "Minor workforce development program announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "CVS",
+    "source": "alpaca_news",
+    "headline": "CVS Pharmacy Opens 24-Hour Store in Beverly Hills",
+    "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-cvs-pharmacy-opens-24-hour-store-in-beverly-hills-golden-triangl-1563530",
+    "score": 0.1839,
+    "action": "skip",
+    "reason": "Routine store opening is not material.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "LMT",
+    "source": "alpaca_news",
+    "headline": "Airpower Foundation Named Two-Star Sponsor for Lockheed Martin Armed Forces Bowl",
+    "url": "https://www.einpresswire.com/article/964288289/airpower-foundation-named-a-two-star-sponsor-for-lockheed-martin-armed-forces-bowl-christmas-week",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Sponsorship news is not material.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "CSX",
+    "source": "alpaca_news",
+    "headline": "CSX Unveils 200th Anniversary Locomotive",
+    "url": "https://www.trains.com/railroads/",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Anniversary locomotive paint schemes are not material business events.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "DUK",
+    "source": "alpaca_news",
+    "headline": "Duke Energy and Foundation Provide Over $3.3 Million in South Carolina Philanthropic Support for 2026",
+    "url": "https://www.prnewswire.com/news-releases/duke-energy-gives-more-than-3-3-million-across-south-carolina-in-2026-to-fight-hunger-prepare-for-storms-and-strengthen-communities-302973701.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Philanthropic grants do not drive short-term share price gains.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "2222",
+    "source": "alpaca_news",
+    "headline": "Saudi Aramco Facilities Targeted in Recent Houthi Attacks",
+    "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Attacks on facilities are negative news and this system is long-only.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "NVDA",
+    "source": "alpaca_news",
+    "headline": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
+    "url": "https://www.moomoo.com/news/post/1008313114/jensen-huang-says-nvidia-now-has-succession-plan-bloomberg-reports",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Succession plan confirmation is not an immediate price catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "DAC",
+    "source": "alpaca_news",
+    "headline": "Danaos Corporation CFO Evangelos Chatzis Sells Shares Worth Over $1.2 Million",
+    "url": "https://www.moomoo.com/news/post/1008271367/danaos-insider-sold-shares-worth-1275679-according-to-a-recent",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Insider share sales are negative/insider selling.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "HUM",
+    "source": "alpaca_news",
+    "headline": "Humana Study Links Mail-Order Pharmacy to Improved Health Outcomes",
+    "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+    "score": 0.1839,
+    "action": "skip",
+    "reason": "Observational study on pharmacy outcomes is not an immediate financial catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "TSLA",
+    "source": "alpaca_news",
+    "headline": "FP Markets Extends Trading Hours for Tesla Share CFDs",
+    "url": "https://www.newswire.ca/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-806579704.html",
+    "score": 0.187,
+    "action": "skip",
+    "reason": "Brokerage extending CFD trading hours does not affect company fundamentals.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T16:04:18+00:00",
+    "symbol": "INBKZ",
+    "source": "sec_8k",
+    "headline": "First Internet Bancorp 8-K: Departure or appointment of directors or officers; Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562463/000156246326000116/0001562463-26-000116-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard executive/director changes do not provide a clear short-term buying catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
