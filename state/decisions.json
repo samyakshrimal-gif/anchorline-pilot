@@ -12395,5 +12395,38 @@
     "action": "buy",
     "reason": "Rule-based (LLM unavailable): headline matches a 'contract' positive catalyst pattern.",
     "why_not": "score 0.61 below bar 0.62"
+  },
+  {
+    "at": "2026-12-22T15:04:53+00:00",
+    "symbol": "VLRS",
+    "source": "alpaca_news",
+    "headline": "Volaris Announces Resolution Issued by the Mexican National Antitrust Commission",
+    "url": "https://www.globenewswire.com/news/consumer-products-services",
+    "score": 0.2176,
+    "action": "skip",
+    "reason": "Resolution details are vague without clear positive material impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:04:53+00:00",
+    "symbol": "ACN",
+    "source": "alpaca_news",
+    "headline": "DA Davidson Adjusts Accenture Price Target",
+    "url": "https://www.marketscreener.com/news/da-davidson-adjusts-accenture-price-target-to-265-from-252-maintains-buy-rating-ce7850d3d081f222",
+    "score": 0.252,
+    "action": "skip",
+    "reason": "Analyst price target changes are secondary commentary, not primary events.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:04:53+00:00",
+    "symbol": "SHEL",
+    "source": "alpaca_news",
+    "headline": "Shell Reports Daily Share Repurchases",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425809/0/en/transaction-in-own-shares.html",
+    "score": 0.3195,
+    "action": "skip",
+    "reason": "Routine daily share repurchases are already fully priced in.",
+    "why_not": "analyst: skip"
   }
 ]
