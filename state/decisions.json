@@ -12428,5 +12428,16 @@
     "action": "skip",
     "reason": "Routine daily share repurchases are already fully priced in.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-22T15:14:21+00:00",
+    "symbol": "GLXY",
+    "source": "sec_8k",
+    "headline": "Galaxy Digital Inc. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000122/0001859392-26-000122-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Regulation FD disclosure lacks specific material catalysts.",
+    "why_not": "analyst: skip"
   }
 ]
