@@ -15992,5 +15992,104 @@
     "action": "buy",
     "reason": "Hypoport SE is selling a subsidiary with an expected one-off EBIT contribution of approximately 7 million euros in 2026.",
     "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "CLA.B",
+    "source": "alpaca_news",
+    "headline": "Handelsbanken Downgrades Cloetta to Hold",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_7ea72e3b-18be-4857-a528-522ae7246d3b",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Analyst downgrade.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "BKS",
+    "source": "alpaca_news",
+    "headline": "Generali Versicherung AG Sells Shares in BKS Bank AG",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70456090-pta-dd-bks-bank-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Insider share sale.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "IBN",
+    "source": "alpaca_news",
+    "headline": "ICICI Life Insurance Recognized as ESG Company of the Year",
+    "url": "https://www.prnewswire.com/in/news-releases/icici-life-insurance-wins-esg-company-of-the-year-award-at-india-esg-summit-2026-302974323.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "ESG award recognition.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "RHIM",
+    "source": "alpaca_news",
+    "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for RHI Magnesita N.V.",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-rhi-magnesita-n-v--1036851629",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Regulatory ownership disclosure filing.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "FACC",
+    "source": "alpaca_news",
+    "headline": "FACC Breaks Ground on \u20ac120 Million Aerostructures Plant in Austria",
+    "url": "https://avi-go.com/news/articles/500721ffebec9b06923c3b4e5fc56d20",
+    "score": 0.3761,
+    "action": "skip",
+    "reason": "Breaking ground on a new manufacturing plant is a long-term capital expenditure, not an immediate catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "ALV",
+    "source": "alpaca_news",
+    "headline": "Allianz Chief Economic Advisor Mohamed El-Erian Warns of Potential Failure of 'Buy the Dip' Strategy in 2027",
+    "url": "https://www.moomoo.com/news/post/1008404200/allianz-chief-economic-advisor-warns-the-buy-the-dip-strategy",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "General market commentary and warning.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "GLE",
+    "source": "alpaca_news",
+    "headline": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Launches New Turbo Open End Certificates on SeDeX",
+    "url": "https://www.milanofinanza.it/investimenti-trading/oltre-50-nuovi-turbo-open-end-da-sg-202612231609305849",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine issuance of structured financial certificates.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "NORBT",
+    "source": "alpaca_news",
+    "headline": "NORBIT ASA Secures NOK 180 Million Order for GNSS On-Board Units",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426644/0/en/new-nok-180-million-order-for-gnss-on-board-units.html",
+    "score": 0.6516,
+    "action": "buy",
+    "reason": "NORBIT ASA secured a NOK 180 million order for GNSS On-Board Units.",
+    "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-23T16:44:58+00:00",
+    "symbol": "MLTX",
+    "source": "alpaca_news",
+    "headline": "MoonLake Immunotherapeutics Inks Three-Year Technology Partnership With Komodo Health",
+    "url": "https://stockanalysis.com/private/komodo-health/",
+    "score": 0.6191,
+    "action": "buy",
+    "reason": "MoonLake Immunotherapeutics entered into a three-year technology partnership with Komodo Health to enhance research efforts.",
+    "why_not": "score 0.62 below bar 0.62"
   }
 ]
