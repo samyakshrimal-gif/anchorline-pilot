@@ -10932,5 +10932,28 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-23T19:35:48+00:00",
+    "et": "2026-12-23 14:35",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "unseen": 0,
+      "window_from": "2026-12-23T19:16:46+00:00"
+    },
+    "news_items": 0,
+    "equity": 100301.77,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": [
+      "1 unrelated or bulk emails skipped (not logged)"
+    ]
   }
 ]
