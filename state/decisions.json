@@ -16443,5 +16443,16 @@
     "action": "skip",
     "reason": "Apprenticeship program expansion is not a material financial catalyst.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:50:52+00:00",
+    "symbol": "CHDN",
+    "source": "sec_8k",
+    "headline": "Churchill Downs Inc 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/20212/000002021226000093/0000020212-26-000093-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard Regulation FD disclosure without specific actionable material news.",
+    "why_not": "analyst: skip"
   }
 ]

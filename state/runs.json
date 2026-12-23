@@ -10674,5 +10674,30 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-23T17:50:42+00:00",
+    "et": "2026-12-23 12:50",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 4,
+      "sec_8k": 1,
+      "unseen": 1,
+      "window_from": "2026-12-23T17:31:40+00:00"
+    },
+    "news_items": 1,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100109.66,
+    "ok": true,
+    "llm": {
+      "calls": 3,
+      "failures": 0,
+      "prompt_tokens": 602,
+      "completion_tokens": 76
+    },
+    "log": []
   }
 ]
