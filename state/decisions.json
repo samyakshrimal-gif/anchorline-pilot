@@ -1,116 +1,6 @@
 [
   {
     "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "MS",
-    "source": "alpaca_news",
-    "headline": "Morgan Stanley Involved in AS Watson Group IPO Preparations",
-    "url": "https://themalaysianreserve.com/2026/12/16/ck-hutchisons-as-watson-said-to-be-planning-ipo-filings-by-year-end/",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "Negative or ambiguous language; long-only fallback skips it.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "MS",
-    "source": "alpaca_news",
-    "headline": "Morgan Stanley & Co. LLC Serves as Financial Advisor in Reservoir Media Acquisition",
-    "url": "https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "LMT",
-    "source": "alpaca_news",
-    "headline": "Morgan Stanley Adjusts Price Target on Lockheed Martin to $696 From $835",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lockheed-martin-to-696-from-835-keeps-overweight-rating-ce7850dcd888f323",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "TPG",
-    "source": "alpaca_news",
-    "headline": "TPG Co-Leads $4 Billion Funding Round for Databricks",
-    "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "TPG",
-    "source": "alpaca_news",
-    "headline": "TPG Participates in Funding Round for Ramp",
-    "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "TROW",
-    "source": "alpaca_news",
-    "headline": "T. Rowe Price Leads $4 Billion Funding Round for Databricks",
-    "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "LNT",
-    "source": "alpaca_news",
-    "headline": "Scotiabank Adjusts Price Target on Alliant Energy to $77 From $73",
-    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-alliant-energy-to-77-from-73-ce7850dcd98aff27",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "INCY",
-    "source": "alpaca_news",
-    "headline": "BofA Securities Adjusts Price Target on Incyte to $169",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-incyte-to-169-from-168-maintains-buy-rating-ce7850dcd88bf124",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "TFX",
-    "source": "alpaca_news",
-    "headline": "UK Regulator Initiates Probe into Planned Intersurgical-Teleflex Deal",
-    "url": "https://www.marketscreener.com/news/uk-regulator-starts-probing-planned-intersurgical-teleflex-deal-ce7850dfd18cf525",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "Negative or ambiguous language; long-only fallback skips it.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "ILMN",
-    "source": "alpaca_news",
-    "headline": "Barclays Adjusts Illumina Price Target to $180 From $200",
-    "url": "https://www.marketscreener.com/news/barclays-adjusts-illumina-price-target-to-180-from-200-ce7850dcd98afe2c",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
     "symbol": "PRK",
     "source": "alpaca_news",
     "headline": "DA Davidson Initiates Park National Corporation at Neutral With $176 Price Target",
@@ -16453,6 +16343,160 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Standard Regulation FD disclosure without specific actionable material news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "LGVT",
+    "source": "sec_8k",
+    "headline": "Longevity Diversified Holdings, Inc. 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626013768/0001829126-26-013768-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine officer or director changes do not trigger immediate positive momentum.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "BKG",
+    "source": "alpaca_news",
+    "headline": "Citigroup Adjusts Price Target for The Berkeley Group Holdings plc",
+    "url": "https://www.marketscreener.com/news/citigroup-cuts-berkeley-group-pt-keeps-at-neutral-ce7959dadf8cf425",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Price target lowered.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "INF",
+    "source": "alpaca_news",
+    "headline": "UBS Lifts Informa PLC Price Target, Maintains Buy Rating",
+    "url": "https://www.marketscreener.com/news/ubs-lifts-informa-pt-maintains-buy-rating-ce7959dadf8cf521",
+    "score": 0.3124,
+    "action": "skip",
+    "reason": "Analyst price target hikes are secondary commentary and rarely tradeable catalysts.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "DCC",
+    "source": "alpaca_news",
+    "headline": "The Vanguard Group, Inc. Discloses 5.77% Interest in DCC plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-dcc-plc-1036851626",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Standard institutional stake disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "DCC",
+    "source": "alpaca_news",
+    "headline": "Goldman Sachs Bank Europe SE Discloses Dealings in DCC Energy plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5b-dcc-energy-plc/9941660",
+    "score": 0.2257,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure of dealings related to takeover process.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "CVC",
+    "source": "alpaca_news",
+    "headline": "Investors to Set Up Continuation Fund for RAC",
+    "url": "https://www.marketscreener.com/news/investors-to-set-up-continuation-fund-for-ipo-hopeful-breakdown-recovery-service-provider-rac-ce7959dadf81f627",
+    "score": 0.2257,
+    "action": "skip",
+    "reason": "Reported continuation fund setup is speculative or routine fund administration.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "SBRY",
+    "source": "alpaca_news",
+    "headline": "UBS Trims Sainsbury's Price Target, Maintains Buy Rating",
+    "url": "https://www.marketscreener.com/news/ubs-trims-sainsbury-s-pt-keeps-buy-rating-ce7959dadf8cf720",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Price target trimmed.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "RKT",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Analyst downgrade.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "ITRK",
+    "source": "alpaca_news",
+    "headline": "UBS Downgrades Intertek Group to Neutral Rating",
+    "url": "https://www.marketscreener.com/news/ubs-downgrades-intertek-group-to-neutral-rating-ce7959dadf8cf524",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Analyst downgrade.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "ACGL",
+    "source": "alpaca_news",
+    "headline": "Arch Insurance North America Appoints D. Matthew Olsen as Head of Surety",
+    "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Executive appointment is routine personnel news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "IHG",
+    "source": "alpaca_news",
+    "headline": "InterContinental Hotels Group Completes Share Buyback Programme",
+    "url": "https://www.investegate.co.uk/announcement/rns/intercontinental-hotels-group--ihg/transaction-in-own-shares/9939953",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Completion of a buyback program is typically priced in.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "CB",
+    "source": "alpaca_news",
+    "headline": "BofA Securities Maintains Sell Rating on Chubb Limited",
+    "url": "https://www.moomoo.com/news/post/1008407209/bofa-securities-maintains-chubb-ltd-cbus-with-sell-rating-cuts",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Analyst downgrade; long-only strategy.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "ASML",
+    "source": "alpaca_news",
+    "headline": "U.S. House Passes MATCH Act, Impacting ASML's China Operations",
+    "url": "https://www.barchart.com/story/news/9415419/asml-stock-alert-why-the-match-act-could-be-bad-news-for-asml-and-its-peers",
+    "score": 0.1503,
+    "action": "skip",
+    "reason": "Negative regulatory news; long-only strategy.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:09:28+00:00",
+    "symbol": "MNDI",
+    "source": "alpaca_news",
+    "headline": "Silchester International Investors LLP Increases Stake in Mondi plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70460147-mondi-plc-holding-s-in-company-008.htm",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Passive stake increase by institutional investor.",
     "why_not": "analyst: skip"
   }
 ]
