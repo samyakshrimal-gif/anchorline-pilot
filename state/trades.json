@@ -1264,8 +1264,8 @@
     "entry_order_id": "f0d02cca-b395-4548-82c2-de446a308b12",
     "entry_filled_at": "2026-12-23T14:49:05.261593555Z",
     "cost": 3453.45,
-    "last_price": 497.48,
-    "unrealised_pl": 28.91
+    "last_price": 497.045,
+    "unrealised_pl": 25.865
   },
   {
     "id": "T20261223-VERA",
@@ -1302,8 +1302,8 @@
     "entry_order_id": "a91b8d6d-8205-4e29-9bfb-c9344868fd63",
     "entry_filled_at": "2026-12-23T14:49:05.818726656Z",
     "cost": 4010.15,
-    "last_price": 29.395,
-    "unrealised_pl": 75.755
+    "last_price": 29.4725,
+    "unrealised_pl": 86.5275
   },
   {
     "id": "T20261223-LIND",
@@ -1378,8 +1378,8 @@
     "entry_order_id": "85084f67-35fb-4867-96ba-3b2ccb73ac4d",
     "entry_filled_at": "2026-12-23T16:06:38.567264244Z",
     "cost": 3921.1,
-    "last_price": 391.23,
-    "unrealised_pl": -8.8
+    "last_price": 392.0,
+    "unrealised_pl": -1.1
   },
   {
     "id": "T20261223-LMT",
@@ -1416,7 +1416,43 @@
     "entry_order_id": "f08e786e-e234-498b-be0d-5f4751719559",
     "entry_filled_at": "2026-12-23T16:06:40.063567095Z",
     "cost": 3721.38,
-    "last_price": 621.17,
-    "unrealised_pl": 5.64
+    "last_price": 621.23,
+    "unrealised_pl": 6.0
+  },
+  {
+    "id": "T20261223-CMPS",
+    "symbol": "CMPS",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-23",
+    "entry_time": "2026-12-23T17:32:24+00:00",
+    "qty": 357,
+    "entry_price": 11.12,
+    "planned_cost": 3966.27,
+    "take_profit": 11.89,
+    "stop_loss": 10.67,
+    "score": 0.6703,
+    "conviction": 0.8,
+    "source_trust": 0.429,
+    "event_type": "regulatory",
+    "decided_by": "llm",
+    "reason": "The FDA accepted the New Drug Application for COMP360 and granted Priority Review, a major positive catalyst for the company.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
+      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+      "published": "2026-12-23T17:31:38Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "49468608-bfcd-46c5-9e46-11c78243e686",
+    "entry_filled_at": "2026-12-23T17:32:24.527154523Z",
+    "cost": 3969.84
   }
 ]

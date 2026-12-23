@@ -16322,5 +16322,126 @@
     "action": "buy",
     "reason": "EQT Real Estate completed the acquisition of the Panattoni Park \u0141\u00f3d\u017a West I logistics facility.",
     "why_not": "score 0.62 below bar 0.62"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "PAY",
+    "source": "alpaca_news",
+    "headline": "PayPoint plc Announces Director/PDMR Shareholding Notification",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426592/0/en/paypoint-plc-director-pdmr-shareholding.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine insider shareholding notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "CREI",
+    "source": "alpaca_news",
+    "headline": "Custodian Property Income REIT plc Reports PDMR Transaction",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/custodian-property-income-reit-plc-notification-and-public-disclosure-of-transactions-by-persons-discharging-managerial-responsibilities-and-persons-closely-associated-with-them-1036851550",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine PDMR transaction.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "ZTF",
+    "source": "alpaca_news",
+    "headline": "Zotefoams plc: Notification of Major Holdings",
+    "url": "https://www.investegate.co.uk/announcement/rns/zotefoams--ztf/holding-s-in-company/9939086",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Standard major holdings notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "NET",
+    "source": "alpaca_news",
+    "headline": "Netcall plc Announces Ex-Dividend Date for December 24, 2026",
+    "url": "https://www.moomoo.com/hans/news/post/1008343320/netcall-plc-to-go-ex-dividend-on-december-24th-2026",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Routine ex-dividend date announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "SUPR",
+    "source": "alpaca_news",
+    "headline": "Supermarket Income REIT Completes \u00a398 Million in Acquisitions and Agrees to \u00a332 Million Asset Disposal",
+    "url": "https://www.investegate.co.uk/announcement/rns/supermarket-income-reit--supr/transactions-update/9939979",
+    "score": 0.2907,
+    "action": "skip",
+    "reason": "Property acquisitions and disposals are routine REIT portfolio management.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "KNOP",
+    "source": "alpaca_news",
+    "headline": "Director Trygve Seglem Reports Significant Open-Market Purchases of KNOT Offshore Partners LP Shares",
+    "url": "https://optimistfi.com/insider-buying",
+    "score": 0.3774,
+    "action": "skip",
+    "reason": "Open-market insider purchases are generally positive but rarely drive immediate short-term trading momentum.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "GRI",
+    "source": "alpaca_news",
+    "headline": "Grainger plc Publishes Notice of 2027 Annual General Meeting",
+    "url": "https://www.investegate.co.uk/announcement/rns/grainger--gri/publication-of-the-notice-of-agm-2027/9941377",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine AGM notice.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "EEE",
+    "source": "alpaca_news",
+    "headline": "Empire Metals Limited Receives Conditional Approval for ASX Listing",
+    "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/empire-metals-limited-announces-asx-listing-conditional-approval-and-timetable-up-1563922",
+    "score": 0.2803,
+    "action": "skip",
+    "reason": "Conditional approval for ASX listing following an IPO; price already up nearly 8%.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "PTSB",
+    "source": "alpaca_news",
+    "headline": "Form 8.3 Disclosure by The Vanguard Group, Inc. regarding Permanent TSB Group Holdings plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-permanent-tsb-group-holdings-plc-1036851628",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine regulatory stake disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "AVCT",
+    "source": "alpaca_news",
+    "headline": "Avacta Group plc Provides Q4 2026 Business Update and 2027 Outlook",
+    "url": "https://www.voxmarkets.com/articles/rns-hotlist-december-22-aptamer-avacta-cobra-gcm-resources-kistos-ondo-petro-matad-tern",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine business update and outlook lacking immediate short-term catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T17:32:25+00:00",
+    "symbol": "AON",
+    "source": "alpaca_news",
+    "headline": "Aon Expands U.S. Apprenticeship Program to Six Additional Markets",
+    "url": "https://www.poppress.de/de/aon-plc-aktie-ausbildungsprogramm-waechst-auf-15-us-maerkte-52704/",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Apprenticeship program expansion is not a material financial catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
