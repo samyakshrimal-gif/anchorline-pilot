@@ -10477,5 +10477,36 @@
     "log": [
       "1 unrelated or bulk emails skipped (not logged)"
     ]
+  },
+  {
+    "at": "2026-12-23T16:34:20+00:00",
+    "et": "2026-12-23 11:34",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 39,
+      "unseen": 39,
+      "window_from": "2026-12-23T16:15:16+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100180.6,
+    "ok": true,
+    "llm": {
+      "calls": 15,
+      "failures": 0,
+      "prompt_tokens": 5206,
+      "completion_tokens": 2675,
+      "errors": [
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: daily/minute quota used up",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": []
   }
 ]
