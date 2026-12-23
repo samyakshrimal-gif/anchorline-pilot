@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-16T14:54:27+00:00",
-    "symbol": "PRK",
-    "source": "alpaca_news",
-    "headline": "DA Davidson Initiates Park National Corporation at Neutral With $176 Price Target",
-    "url": "https://www.marketscreener.com/news/da-davidson-initiates-park-national-corporation-at-neutral-with-176-price-target-ce7850dfd08ef121",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T14:54:27+00:00",
     "symbol": "PIPR",
     "source": "alpaca_news",
     "headline": "Piper Sandler Downgrades The Hershey Company to Neutral",
@@ -16497,6 +16486,17 @@
     "score": 0.1824,
     "action": "skip",
     "reason": "Passive stake increase by institutional investor.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T18:56:31+00:00",
+    "symbol": "GLOH",
+    "source": "sec_8k",
+    "headline": "Glow Holdings, Inc. 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009751/0001683168-26-009751-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Officer changes do not reliably drive short-term price gains.",
     "why_not": "analyst: skip"
   }
 ]
