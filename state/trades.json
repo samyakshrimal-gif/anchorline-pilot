@@ -1264,8 +1264,8 @@
     "entry_order_id": "f0d02cca-b395-4548-82c2-de446a308b12",
     "entry_filled_at": "2026-12-23T14:49:05.261593555Z",
     "cost": 3453.45,
-    "last_price": 495.955,
-    "unrealised_pl": 18.235
+    "last_price": 495.8206,
+    "unrealised_pl": 17.2942
   },
   {
     "id": "T20261223-VERA",
@@ -1302,8 +1302,8 @@
     "entry_order_id": "a91b8d6d-8205-4e29-9bfb-c9344868fd63",
     "entry_filled_at": "2026-12-23T14:49:05.818726656Z",
     "cost": 4010.15,
-    "last_price": 29.985,
-    "unrealised_pl": 157.765
+    "last_price": 29.97,
+    "unrealised_pl": 155.68
   },
   {
     "id": "T20261223-LIND",
@@ -1378,8 +1378,8 @@
     "entry_order_id": "85084f67-35fb-4867-96ba-3b2ccb73ac4d",
     "entry_filled_at": "2026-12-23T16:06:38.567264244Z",
     "cost": 3921.1,
-    "last_price": 394.625,
-    "unrealised_pl": 25.15
+    "last_price": 394.345,
+    "unrealised_pl": 22.35
   },
   {
     "id": "T20261223-LMT",
@@ -1416,8 +1416,8 @@
     "entry_order_id": "f08e786e-e234-498b-be0d-5f4751719559",
     "entry_filled_at": "2026-12-23T16:06:40.063567095Z",
     "cost": 3721.38,
-    "last_price": 621.6775,
-    "unrealised_pl": 8.685
+    "last_price": 621.73,
+    "unrealised_pl": 9.0
   },
   {
     "id": "T20261223-CMPS",
@@ -1454,7 +1454,7 @@
     "entry_order_id": "49468608-bfcd-46c5-9e46-11c78243e686",
     "entry_filled_at": "2026-12-23T17:32:24.527154523Z",
     "cost": 3969.84,
-    "last_price": 11.265,
-    "unrealised_pl": 51.765
+    "last_price": 11.25,
+    "unrealised_pl": 46.41
   }
 ]

@@ -1,27 +1,5 @@
 [
   {
-    "at": "2026-12-16T16:08:46+00:00",
-    "symbol": "AMZN",
-    "source": "alpaca_news",
-    "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "Research report commentary on holiday strategies.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:08:46+00:00",
-    "symbol": "MSFT",
-    "source": "alpaca_news",
-    "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
-    "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
-    "score": 0.21,
-    "action": "skip",
-    "reason": "Security incident reports are negative news; long-only strategy avoids bad news.",
-    "why_not": "analyst: skip"
-  },
-  {
     "at": "2026-12-16T16:17:56+00:00",
     "symbol": "T",
     "source": "alpaca_news",
@@ -16497,6 +16475,28 @@
     "score": 0.1824,
     "action": "skip",
     "reason": "Law firm investigations are negative or uncertain catalysts.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T19:45:30+00:00",
+    "symbol": "AVR",
+    "source": "sec_8k",
+    "headline": "Anteris Technologies Global Corp. 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126049431/0001140361-26-049431-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague material definitive agreement without specified commercial details.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T19:45:30+00:00",
+    "symbol": "BNAIW",
+    "source": "sec_8k",
+    "headline": "Brand Engagement Network Inc. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/0001493152-26-058101-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Generic 'other events' filing with no actionable positive catalyst.",
     "why_not": "analyst: skip"
   }
 ]
