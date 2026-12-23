@@ -15442,5 +15442,16 @@
     "action": "buy",
     "reason": "The KSM Project received a substantially started designation, validating its environmental certificate.",
     "why_not": "too illiquid"
+  },
+  {
+    "at": "2026-12-23T14:58:36+00:00",
+    "symbol": "ADBT",
+    "source": "sec_8k",
+    "headline": "Advasa Holdings, Inc. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058025/0001493152-26-058025-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Bad news and sharp drop; long-only strategy cannot profit.",
+    "why_not": "analyst: skip"
   }
 ]
