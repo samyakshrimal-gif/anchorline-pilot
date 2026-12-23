@@ -10356,5 +10356,27 @@
       ]
     },
     "log": []
+  },
+  {
+    "at": "2026-12-23T15:46:12+00:00",
+    "et": "2026-12-23 10:46",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 3,
+      "unseen": 0,
+      "window_from": "2026-12-23T15:26:45+00:00"
+    },
+    "news_items": 0,
+    "equity": 100104.76,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
   }
 ]
