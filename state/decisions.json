@@ -15464,5 +15464,38 @@
     "action": "skip",
     "reason": "Potential project is very long-term and lacks immediate near-term price catalyst.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T15:37:10+00:00",
+    "symbol": "FVRR",
+    "source": "alpaca_news",
+    "headline": "Citigroup Adjusts Fiverr International Price Target",
+    "url": "https://www.moomoo.com/ja/news/post/1008407115/citi-maintains-fiverr-international-fvrrus-with-hold-rating-cuts-target",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Price target lowered",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T15:37:10+00:00",
+    "symbol": "ISP",
+    "source": "alpaca_news",
+    "headline": "Intesa Sanpaolo Participates in Sale of Training Firm Digit'Ed",
+    "url": "https://it.marketscreener.com/notizie/digit-ed-nextalia-vende-il-polo-della-formazione-a-cordata-f2i-ce7959dadf88f22d",
+    "score": 0.2907,
+    "action": "skip",
+    "reason": "Minor consortium investment not material enough to move stock.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T15:37:10+00:00",
+    "symbol": "BNP",
+    "source": "alpaca_news",
+    "headline": "BNP Paribas SA Files Amended Disclosure Regarding DCC Energy Plc Dealings",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5a-dcc-energy-plc-bnp-sa-amendment/9941520",
+    "score": 0.1503,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure filing.",
+    "why_not": "analyst: skip"
   }
 ]
