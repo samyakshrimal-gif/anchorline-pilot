@@ -10192,5 +10192,41 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-23T14:47:22+00:00",
+    "et": "2026-12-23 09:47",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 149,
+      "sec_8k": 77,
+      "unseen": 226,
+      "window_from": "2026-12-22T19:48:29+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "PANW",
+      "VERA",
+      "LIND"
+    ],
+    "equity": 100007.72,
+    "ok": true,
+    "llm": {
+      "calls": 15,
+      "failures": 0,
+      "prompt_tokens": 5314,
+      "completion_tokens": 2461,
+      "errors": [
+        "gemini-flash-latest: ReadTimeout",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": []
   }
 ]

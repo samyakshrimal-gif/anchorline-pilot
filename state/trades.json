@@ -1228,5 +1228,113 @@
     "pnl": -19.0,
     "pnl_pct": -0.48,
     "learned": true
+  },
+  {
+    "id": "T20261223-PANW",
+    "symbol": "PANW",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-23",
+    "entry_time": "2026-12-23T14:49:04+00:00",
+    "qty": 7,
+    "entry_price": 493.35,
+    "planned_cost": 3468.64,
+    "take_profit": 530.21,
+    "stop_loss": 475.7,
+    "score": 0.7132,
+    "conviction": 0.75,
+    "source_trust": 0.645,
+    "event_type": "m&a",
+    "decided_by": "llm",
+    "reason": "Palo Alto Networks announced plans to acquire Terra Security to enhance its platform.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Palo Alto Networks to Acquire Terra Security",
+      "url": "https://www.marketscreener.com/news/palo-alto-networks-to-acquire-terra-security-ce7959dadf81f326",
+      "published": "2026-12-23T14:32:06Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "f0d02cca-b395-4548-82c2-de446a308b12",
+    "entry_filled_at": "2026-12-23T14:49:05.261593555Z",
+    "cost": 3453.45
+  },
+  {
+    "id": "T20261223-VERA",
+    "symbol": "VERA",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-23",
+    "entry_time": "2026-12-23T14:49:05+00:00",
+    "qty": 139,
+    "entry_price": 28.85,
+    "planned_cost": 3947.6,
+    "take_profit": 30.39,
+    "stop_loss": 27.26,
+    "score": 0.6703,
+    "conviction": 0.8,
+    "source_trust": 0.429,
+    "event_type": "regulatory",
+    "decided_by": "llm",
+    "reason": "FDA granted Priority Review for TRUTAKNA supplemental BLA, which is a major positive regulatory catalyst.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Vera Therapeutics Announces FDA Priority Review for TRUTAKNA Supplemental Biologics License Application",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426687/0/en/vera-therapeutics-announces-u-s-fda-granted-priority-review-for-the-trutakna-atacicept-vymj-supplemental-biologics-license-application-for-full-approval-in-adults-with-iga-nephropa.html",
+      "published": "2026-12-23T14:32:19Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "a91b8d6d-8205-4e29-9bfb-c9344868fd63",
+    "entry_filled_at": "2026-12-23T14:49:05.818726656Z",
+    "cost": 4010.15
+  },
+  {
+    "id": "T20261223-LIND",
+    "symbol": "LIND",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-23",
+    "entry_time": "2026-12-23T14:49:06+00:00",
+    "qty": 98,
+    "entry_price": 40.39,
+    "planned_cost": 3958.22,
+    "take_profit": 43.22,
+    "stop_loss": 38.77,
+    "score": 0.6361,
+    "conviction": 0.7,
+    "source_trust": 0.517,
+    "event_type": "product",
+    "decided_by": "llm",
+    "reason": "Lindblad expanded its fleet by adding two new expedition ships via charter agreements.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Lindblad Expeditions Announces Addition of Two New Expedition Ships",
+      "url": "https://www.newswire.ca/news-releases/lindblad-expeditions-expands-fleet-with-new-purpose-built-polar-class-expedition-ships-819938254.html",
+      "published": "2026-12-23T14:32:04Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "bc5e4fda-9230-4b47-afa8-0651d119af4b",
+    "entry_filled_at": "2026-12-23T14:49:08.151104539Z",
+    "cost": 3958.22
   }
 ]
