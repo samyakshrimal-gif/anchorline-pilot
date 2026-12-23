@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
-    "wins": 15.5555,
-    "losses": 14.294,
-    "trades": 28,
-    "pnl": 46.67,
+    "wins": 19.758499999999998,
+    "losses": 15.3465,
+    "trades": 34,
+    "pnl": 281.21,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -228,9 +228,57 @@
         "pnl_pct": -0.48,
         "trust_before": 0.534,
         "trust_after": 0.521
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-PANW",
+        "symbol": "PANW",
+        "pnl_pct": 0.343,
+        "trust_before": 0.521,
+        "trust_after": 0.532
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-VERA",
+        "symbol": "VERA",
+        "pnl_pct": 4.61,
+        "trust_before": 0.532,
+        "trust_after": 0.56
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-LIND",
+        "symbol": "LIND",
+        "pnl_pct": -0.099,
+        "trust_before": 0.56,
+        "trust_after": 0.551
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-TSLA",
+        "symbol": "TSLA",
+        "pnl_pct": 0.434,
+        "trust_before": 0.551,
+        "trust_after": 0.561
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-LMT",
+        "symbol": "LMT",
+        "pnl_pct": -0.006,
+        "trust_before": 0.561,
+        "trust_after": 0.552
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-CMPS",
+        "symbol": "CMPS",
+        "pnl_pct": 0.629,
+        "trust_before": 0.552,
+        "trust_after": 0.563
       }
     ],
-    "trust": 0.521
+    "trust": 0.563
   },
   "sec_8k": {
     "wins": 2.2,
@@ -249,10 +297,10 @@
     "trust": 0.5
   },
   "alpaca_news:product": {
-    "wins": 4.428,
-    "losses": 4.22,
-    "trades": 4,
-    "pnl": -146.56,
+    "wins": 5.145,
+    "losses": 4.7695,
+    "trades": 6,
+    "pnl": -133.48,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -285,15 +333,31 @@
         "pnl_pct": -0.24,
         "trust_before": 0.552,
         "trust_after": 0.512
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-LIND",
+        "symbol": "LIND",
+        "pnl_pct": -0.099,
+        "trust_before": 0.512,
+        "trust_after": 0.481
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-TSLA",
+        "symbol": "TSLA",
+        "pnl_pct": 0.434,
+        "trust_before": 0.481,
+        "trust_after": 0.519
       }
     ],
-    "trust": 0.512
+    "trust": 0.519
   },
   "alpaca_news:contract": {
     "wins": 7.633500000000001,
-    "losses": 5.0440000000000005,
-    "trades": 10,
-    "pnl": 333.88,
+    "losses": 5.547000000000001,
+    "trades": 11,
+    "pnl": 333.64,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -374,15 +438,23 @@
         "pnl_pct": -0.48,
         "trust_before": 0.639,
         "trust_after": 0.602
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-LMT",
+        "symbol": "LMT",
+        "pnl_pct": -0.006,
+        "trust_before": 0.602,
+        "trust_after": 0.579
       }
     ],
-    "trust": 0.602
+    "trust": 0.579
   },
   "alpaca_news:m&a": {
-    "wins": 7.0855,
+    "wins": 7.757,
     "losses": 2.1350000000000002,
-    "trades": 6,
-    "pnl": 179.84,
+    "trades": 7,
+    "pnl": 191.68,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -431,15 +503,23 @@
         "pnl_pct": 0.297,
         "trust_before": 0.751,
         "trust_after": 0.768
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-PANW",
+        "symbol": "PANW",
+        "pnl_pct": 0.343,
+        "trust_before": 0.768,
+        "trust_after": 0.784
       }
     ],
-    "trust": 0.768
+    "trust": 0.784
   },
   "alpaca_news:regulatory": {
-    "wins": 3.0575,
+    "wins": 5.872,
     "losses": 6.0015,
-    "trades": 5,
-    "pnl": -249.41,
+    "trades": 7,
+    "pnl": -39.55,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -480,9 +560,25 @@
         "pnl_pct": -4.462,
         "trust_before": 0.433,
         "trust_after": 0.338
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-VERA",
+        "symbol": "VERA",
+        "pnl_pct": 4.61,
+        "trust_before": 0.338,
+        "trust_after": 0.457
+      },
+      {
+        "at": "2026-12-23T20:42:01+00:00",
+        "trade_id": "T20261223-CMPS",
+        "symbol": "CMPS",
+        "pnl_pct": 0.629,
+        "trust_before": 0.457,
+        "trust_after": 0.495
       }
     ],
-    "trust": 0.338
+    "trust": 0.495
   },
   "alpaca_news:earnings": {
     "wins": 2.4,
