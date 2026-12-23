@@ -15453,5 +15453,16 @@
     "action": "skip",
     "reason": "Bad news and sharp drop; long-only strategy cannot profit.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T15:08:50+00:00",
+    "symbol": "SHEL",
+    "source": "alpaca_news",
+    "headline": "Shell and YPF Partner in Potential $23.07 Billion Argentine Oil-and-Gas Venture",
+    "url": "https://www.marketscreener.com/news/shell-ypf-partner-in-possible-23-07-billion-argentine-oil-and-gas-venture-ce7959dadd8dfe2d",
+    "score": 0.3266,
+    "action": "skip",
+    "reason": "Potential project is very long-term and lacks immediate near-term price catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
