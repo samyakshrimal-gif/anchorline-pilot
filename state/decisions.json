@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-16T16:17:56+00:00",
-    "symbol": "T",
-    "source": "alpaca_news",
-    "headline": "AT&T Challenges SpaceX and Grain Management in FCC Filing Regarding 800-MHz Licenses",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Regulatory filings and disputes create uncertainty rather than immediate upward momentum.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:17:56+00:00",
     "symbol": "SPCX",
     "source": "alpaca_news",
     "headline": "SpaceX Rebuts AT&T Allegations in FCC Spectrum License Dispute",
@@ -16497,6 +16486,17 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Generic 'other events' filing with no actionable positive catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T19:54:57+00:00",
+    "symbol": "DOMH",
+    "source": "sec_8k",
+    "headline": "Dominari Holdings Inc. 8-K: Notice of delisting",
+    "url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026132386/0001213900-26-132386-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Delisting notice is negative news, and system only goes long.",
     "why_not": "analyst: skip"
   }
 ]
