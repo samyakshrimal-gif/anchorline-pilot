@@ -70,12 +70,12 @@
     "model": "gemini/gemini-2.5-flash"
   },
   "2026-12-23": {
-    "llm_calls": 98,
-    "tokens": 47523,
-    "llm_list_usd": 0.0461,
+    "llm_calls": 107,
+    "tokens": 53879,
+    "llm_list_usd": 0.052,
     "llm_actual_usd": 0.0,
     "compute_usd": 0.0,
-    "runs": 54,
+    "runs": 55,
     "total_usd": 0.0,
     "model": "gemini/gemini-flash-lite-latest"
   }
