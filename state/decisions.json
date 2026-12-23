@@ -15497,5 +15497,170 @@
     "action": "skip",
     "reason": "Routine regulatory disclosure filing.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "INTU",
+    "source": "alpaca_news",
+    "headline": "Citigroup Adjusts Price Target on Intuit to $320 From $343",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-intuit-to-320-from-343-ce7959dade88f42c",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Price target lowered.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "MS",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-downgrades-reckitt-benckiser-to-equalweight-ce7959dadf8cf621",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Downgrade is bad news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "CP",
+    "source": "alpaca_news",
+    "headline": "CPKC Announces Results of 2026 Holiday Train Program",
+    "url": "https://www.newswire.ca/news-releases/cpkc-holiday-train-raises-nearly-2-million-to-fight-hunger-across-canada-and-the-u-s--873119897.html",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Holiday train charity program results are immaterial to stock price.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "CNQ",
+    "source": "alpaca_news",
+    "headline": "LithiumBank Resources Corp. Enters Option Agreement with Canadian Natural Resources Limited",
+    "url": "https://www.newsfilecorp.com/release/329982/LithiumBank-Signs-Option-for-CNRL-Infrastructure-at-Boardwalk",
+    "score": 0.3557,
+    "action": "skip",
+    "reason": "Option agreement for infrastructure assets is minor for CNQ.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "PGR",
+    "source": "alpaca_news",
+    "headline": "Progressive Corporation Insider Executes Stock Sale",
+    "url": "https://www.marketscreener.com/news/progressive-corp-insider-sold-shares-worth-277-781-according-to-a-recent-sec-filing-ce7959dade88f127",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Insider stock sale.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "META",
+    "source": "alpaca_news",
+    "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
+    "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522",
+    "score": 0.1503,
+    "action": "skip",
+    "reason": "Regulatory scrutiny and potential ban are negative.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "IQMX",
+    "source": "alpaca_news",
+    "headline": "IQM Quantum Computers Plc: Managers' Transactions",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426595/0/en/iqm-quantum-computers-plc-managers-transactions-tremson-capital-management-llc.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine insider or associated person transaction.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "KALMAR",
+    "source": "alpaca_news",
+    "headline": "Kalmar Completes Complex Structural Repair for Puerto Antioquia",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_558fd0ea-dcd8-47af-bed8-e06fed779d9c",
+    "score": 0.3266,
+    "action": "skip",
+    "reason": "Single crane repair project is immaterial for the company.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "NOK",
+    "source": "alpaca_news",
+    "headline": "Nokia Divests Public API Marketplace Business",
+    "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
+    "score": 0.3557,
+    "action": "skip",
+    "reason": "Divestiture of a small API marketplace business is immaterial.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "GEV",
+    "source": "alpaca_news",
+    "headline": "GE Vernova Receives Analyst Downgrade",
+    "url": "https://www.moomoo.com/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Analyst downgrade is negative.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "VST",
+    "source": "alpaca_news",
+    "headline": "New Era Energy & Digital Announces $5.2 Billion AI Data Center Lease",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+    "score": 0.3916,
+    "action": "skip",
+    "reason": "Involves a 5% stake company, not a direct material contract for VST.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "CVS",
+    "source": "alpaca_news",
+    "headline": "CVS Health Issues Public Health Update on Respiratory Virus Season",
+    "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-covid-19-and-flu-are-spreading.-heres-how-to-protect-yours-1563993",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "General public health advisory, not a material financial event.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "CL",
+    "source": "alpaca_news",
+    "headline": "UBS Highlights Colgate-Palmolive as a Top Pick for 2027",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_428ffb53-6181-4d35-95b1-241f1c2f412b",
+    "score": 0.3124,
+    "action": "skip",
+    "reason": "Analyst recommendation, not a primary company report.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "TITC",
+    "source": "alpaca_news",
+    "headline": "Titan Group Expands Startup Investment Portfolio",
+    "url": "https://www.euro2day.gr/news/enterprises/article/2386213/titan-stis-koryfaies-epiheirhseis-sthn-ellada-gia.html",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Minor venture portfolio update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-23T16:06:40+00:00",
+    "symbol": "NVDA",
+    "source": "alpaca_news",
+    "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
+    "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap",
+    "score": 0.3124,
+    "action": "skip",
+    "reason": "Operational supply chain control announcement, not a direct financial catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
