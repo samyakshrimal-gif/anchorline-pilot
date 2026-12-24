@@ -12061,5 +12061,33 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-24T16:06:56+00:00",
+    "et": "2026-12-24 11:06",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 9,
+      "unseen": 9,
+      "window_from": "2026-12-24T15:47:53+00:00"
+    },
+    "news_items": 9,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100273.81,
+    "ok": true,
+    "llm": {
+      "calls": 5,
+      "failures": 0,
+      "prompt_tokens": 1619,
+      "completion_tokens": 756,
+      "errors": [
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": []
   }
 ]

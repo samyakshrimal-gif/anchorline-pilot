@@ -1,105 +1,6 @@
 [
   {
     "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "LNZ",
-    "source": "alpaca_news",
-    "headline": "Lenzing AG: Managers' Transaction Notification",
-    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261216001136",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "SFER",
-    "source": "alpaca_news",
-    "headline": "Banca Akros Lowers Salvatore Ferragamo Target Price",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-5-4-b-akros-taglia-stime-e-tp-202612161156021173",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "LAND",
-    "source": "alpaca_news",
-    "headline": "Landis+Gyr Completes Major Revelo Platform Deployment",
-    "url": "https://www.newswire.ca/news-releases/rhode-island-energy-completes-installation-of-landis-gyr-s-revelo-meters-for-electric-customers-to-unlock-efficiencies-in-electric-distribution-grid-803461864.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "RKET",
-    "source": "alpaca_news",
-    "headline": "Rocket Internet SE Issues Voting Rights Notification Regarding Westwing Group SE",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-westwing-group-se-veroeffentlichung-gemass-%C2%A7-43-abs-1-wphg-1036844437",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "SFER",
-    "source": "alpaca_news",
-    "headline": "Citi Revises Salvatore Ferragamo Estimates and Target Price",
-    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-3-5-citi-abbassa-stime-e-tp-202612161012029651",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "NAPA",
-    "source": "alpaca_news",
-    "headline": "SEB Initiates Coverage on Napatech with Buy Rating",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_22cf2548-c9b1-4e36-950c-3e119e1312f2",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "RCS",
-    "source": "alpaca_news",
-    "headline": "RCS Sport Launches Regional Roadshow for Giro d'Italia",
-    "url": "https://endurance.biz/2026/industry-news/rcs-sport-launches-giro-ditalia-regional-roadshow-in-venice-ahead-of-2027-edition/",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "TRIFOR",
-    "source": "alpaca_news",
-    "headline": "Trifork Group AG Reports PDMR Share Transaction",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422373/0/en/82-2026-trifork-group-reporting-of-transactions-made-by-persons-discharging-managerial-responsibilities.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "ATO",
-    "source": "alpaca_news",
-    "headline": "Atos Extends Data Center Services Contract with Weidm\u00fcller",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422413/0/en/atos-and-weidm%C3%BCller-extend-data-center-services-contract-for-another-five-years.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Contract extension is routine business and unlikely to drive immediate gains.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
     "symbol": "LIGHT",
     "source": "alpaca_news",
     "headline": "Pull Logic and IDEA Announce ProjectNexus Beta for the Electrical Industry",
@@ -16497,6 +16398,105 @@
     "score": 0.652,
     "action": "skip",
     "reason": "Analyst lowered price target, negative sentiment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "COR",
+    "source": "alpaca_news",
+    "headline": "Argus Adjusts Price Target on Cencora to $410 From $380",
+    "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-cencora-to-410-from-380-ce7959dbd880fe27",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Analyst price target change.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "ECO",
+    "source": "alpaca_news",
+    "headline": "Okeanis Eco Tankers Corp. Announces Financial Calendar for 2026 and 2027",
+    "url": "https://www.quantisnow.com/insight/okeanis-eco-tankers-corp-financial-calendar-6840117",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Routine financial calendar release.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "NDAQ",
+    "source": "alpaca_news",
+    "headline": "Nasdaq Issues Non-Compliance Notification to Maison Solutions Inc.",
+    "url": "https://www.quantisnow.com/insight/maison-solutions-inc-receives-additional-nasdaq-notification-regarding-delayed-filing-6840562",
+    "score": 0.185,
+    "action": "skip",
+    "reason": "Non-compliance notice for another company.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "NVDA",
+    "source": "alpaca_news",
+    "headline": "NVIDIA Joins Frontier Model Forum",
+    "url": "https://www.marketscreener.com/news/nvidia-spacex-join-frontier-model-forum-as-trump-administration-seeks-stronger-ai-safety-work-ce7959dbdb89f72d",
+    "score": 0.3193,
+    "action": "skip",
+    "reason": "Joining forum for AI safety standards is not a direct commercial catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "KCR",
+    "source": "alpaca_news",
+    "headline": "Konecranes Plc: Acquisition of own shares during week 52/2026",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_e2b4f642-f7fa-41c9-a6b0-cd5d4961fa1a",
+    "score": 0.2625,
+    "action": "skip",
+    "reason": "Routine share repurchase announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "WFC",
+    "source": "alpaca_news",
+    "headline": "Wells Fargo Maintains Sell Rating on KB Home",
+    "url": "https://www.moomoo.com/news/post/1008515107/a-quick-look-at-today-s-ratings-for-kb-home",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Sell rating maintained.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "MS",
+    "source": "alpaca_news",
+    "headline": "Morgan Stanley Files Routine Dealing Disclosure for DCC Energy plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/rule-38-5_a-dcc-energy-plc/9943128",
+    "score": 0.185,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "KO",
+    "source": "alpaca_news",
+    "headline": "Coca-Cola Launches Real-Time Caravan Tracking via Yandex Maps in Uzbekistan",
+    "url": "https://www.uzdaily.uz/en/yandex-maps-to-track-coca-colas-new-year-caravan-in-uzbekistan/",
+    "score": 0.2543,
+    "action": "skip",
+    "reason": "Minor regional promotional tracking feature.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:07:33+00:00",
+    "symbol": "ANT",
+    "source": "alpaca_news",
+    "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Significant Cost Efficiency",
+    "url": "https://www.techflowpost.com/en-US/newsletter/151121/jefferies-claude-opus-5-6-task-cost-down-88-percent",
+    "score": 0.3193,
+    "action": "skip",
+    "reason": "Private company product launch.",
     "why_not": "analyst: skip"
   }
 ]
