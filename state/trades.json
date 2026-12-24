@@ -1528,7 +1528,43 @@
     "entry_order_id": "def061ae-7491-4aa7-bec5-8e15af52b112",
     "entry_filled_at": "2026-12-24T14:52:48.431646564Z",
     "cost": 3473.16,
-    "last_price": 579.65,
-    "unrealised_pl": 4.74
+    "last_price": 579.74,
+    "unrealised_pl": 5.28
+  },
+  {
+    "id": "T20261224-ORA",
+    "symbol": "ORA",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-24",
+    "entry_time": "2026-12-24T17:08:20+00:00",
+    "qty": 44,
+    "entry_price": 89.24,
+    "planned_cost": 3916.88,
+    "take_profit": 95.25,
+    "stop_loss": 85.46,
+    "score": 0.6582,
+    "conviction": 0.65,
+    "source_trust": 0.674,
+    "event_type": "m&a",
+    "decided_by": "llm",
+    "reason": "Orange signed definitive agreements with Morrison to create a data center joint venture in France.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Orange and Morrison sign definitive agreements for data center joint venture in France",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427290/0/en/orange-orange-and-morrison-sign-definitive-agreements-for-their-data-centre-joint-venture-in-france.html",
+      "published": "2026-12-24T17:01:54Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "e0a6e2e4-d881-4d11-85cd-49fc3ebeda8b",
+    "entry_filled_at": "2026-12-24T17:08:23.560388866Z",
+    "cost": 3926.56
   }
 ]

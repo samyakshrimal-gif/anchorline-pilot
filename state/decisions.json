@@ -1,82 +1,5 @@
 [
   {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "STAN",
-    "source": "alpaca_news",
-    "headline": "Standard Chartered Participates in Financing for Oman Power Projects",
-    "url": "https://www.einnews.com/pr_news/962071182/bahwan-infrastructure-services-and-partners-reach-financial-close-on-oman-s-2-600-mw-misfah-and-duqm-power-projects",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Standard banking project financing, lacks near-term price catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "SAN",
-    "source": "alpaca_news",
-    "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
-    "url": "https://www.moomoo.com/news/post/1007794222/sector-update-financial-stocks-flat-pre-bell-wednesday",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Share issuance for buyout is dilutive and usually not an immediate positive catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "HSBC",
-    "source": "alpaca_news",
-    "headline": "HSBC Holdings plc Reports Recent Share Repurchase Activity",
-    "url": "https://www.moomoo.com/news/post/1007762374/hsbc-holdings-00005-hk-repurchases-800000-shares-in-london",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Routine share buyback reporting.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "IPS",
-    "source": "alpaca_news",
-    "headline": "Ipsos Releases 2026 China Brand Global Trust Index",
-    "url": "https://www.moomoo.com/hans/news/post/1007761970",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Market research report publication.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "SHEL",
-    "source": "alpaca_news",
-    "headline": "Bank of America and Shell Launch Fuel Rewards Partnership",
-    "url": "https://www.prnewswire.com/news-releases/bank-of-america-and-shell-deliver-more-savings-at-the-pump-302969289.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Minor consumer rewards partnership unlikely to move stock significantly.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "LT",
-    "source": "alpaca_news",
-    "headline": "NVIDIA Acquires Stake in L&T's LTN Compute",
-    "url": "https://www.varindia.com/news/NVIDIA-Bets-on-India%E2%80%99s-AI-Infrastructure",
-    "score": 0.6275,
-    "action": "buy",
-    "reason": "NVIDIA acquiring a stake in L&T's subsidiary LTN Compute provides strong strategic validation.",
-    "why_not": "not a tradable listed US stock"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "MLP",
-    "source": "alpaca_news",
-    "headline": "MLP SE Announces Share Buyback Program",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-mlp-se-veroeffentlichung-einer-kapitalmarktinformation-1036843966",
-    "score": 0.53,
-    "action": "buy",
-    "reason": "Rule-based (LLM unavailable): headline matches a 'capital_return' positive catalyst pattern.",
-    "why_not": "score 0.53 below bar 0.62"
-  },
-  {
     "at": "2026-12-16T17:05:53+00:00",
     "symbol": "STLA",
     "source": "alpaca_news",
@@ -16497,6 +16420,83 @@
     "score": 0.197,
     "action": "skip",
     "reason": "Routine regulatory listing of securities.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T17:08:24+00:00",
+    "symbol": "ALE",
+    "source": "alpaca_news",
+    "headline": "AlphaValue/Baader Europe Downgrades Allegro.eu to Reduce",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-allegro-eu-to-reduce-ce7959dbd88ffe24",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Downgrades are bad news; system is long-only.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T17:08:24+00:00",
+    "symbol": "TIT",
+    "source": "alpaca_news",
+    "headline": "FiberCop CEO Outlines Strategic Goals and Potential Open Fiber Integration",
+    "url": "https://www.milanofinanza.it/news/fibercop-prima-completiamo-la-rete-poi-si-puo-pensare-alla-borsa-parla-il-ceo-marco-nespolo-202612231601264420",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Interview and strategic goals lack immediate catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T17:08:24+00:00",
+    "symbol": "ORA",
+    "source": "alpaca_news",
+    "headline": "AlphaValue/Baader Europe downgrades Orange to Reduce",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-orange-to-reduce-ce7959dbd88ff12d",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Downgrades are bad news; system is long-only.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T17:08:24+00:00",
+    "symbol": "JEN",
+    "source": "alpaca_news",
+    "headline": "Jenoptik Signs Agreement to Sell Hommel Etamic and Adjusts Guidance",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_e2b4f642-f7fa-41c9-a6b0-cd5d4961fa1a",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Divestment and guidance adjustment details lack clear upside catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T17:08:24+00:00",
+    "symbol": "IRE",
+    "source": "alpaca_news",
+    "headline": "Astea Financial Restructuring Involves Shareholder Iren S.p.A.",
+    "url": "https://www.milanofinanza.it/news/reti-elettriche-la-crescita-di-dea-spa-passa-dalle-acquisizioni-il-nodo-dei-capitali-per-il-2027-202612241031312657",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Move today exceeds 8% threshold.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T17:08:24+00:00",
+    "symbol": "SCMN",
+    "source": "alpaca_news",
+    "headline": "Swiss Federal Supreme Court Rules on Fiber Optic Network Access Following Swisscom Request",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/swiss4net-warnt-nach-bundesgerichtsurteil-vor-folgen-fuer-glasfaserausbau-1036852515",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Court ruling on network access is not a direct material revenue event.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T17:08:24+00:00",
+    "symbol": "2222",
+    "source": "alpaca_news",
+    "headline": "Houthi Rebels Claim Attacks on Saudi Arabian Infrastructure",
+    "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Attacks on infrastructure are bad news; system is long-only.",
     "why_not": "analyst: skip"
   }
 ]
