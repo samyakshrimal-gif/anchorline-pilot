@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "HBH",
-    "source": "alpaca_news",
-    "headline": "HORNBACH Holding AG & Co. KGaA: Publication of a Voting Rights Notification",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-hornbach-holding-ag-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036843930",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
     "symbol": "LNZ",
     "source": "alpaca_news",
     "headline": "Lenzing AG: Managers' Transaction Notification",
@@ -16498,5 +16487,16 @@
     "action": "buy",
     "reason": "EDM Resources received final federal approval to restart the Scotia Mine, removing a major regulatory hurdle.",
     "why_not": "score 0.57 below bar 0.62"
+  },
+  {
+    "at": "2026-12-24T15:12:03+00:00",
+    "symbol": "1060",
+    "source": "alpaca_news",
+    "headline": "SNB Capital Adjusts Saudi Awwal Bank Price Target",
+    "url": "https://www.marketscreener.com/news/snb-capital-reduces-saudi-awwal-bank-pt-affirms-overweight-rating-ce7959dbd88fff20",
+    "score": 0.652,
+    "action": "skip",
+    "reason": "Analyst lowered price target, negative sentiment.",
+    "why_not": "analyst: skip"
   }
 ]
