@@ -1492,5 +1492,41 @@
     "pnl": 24.99,
     "pnl_pct": 0.629,
     "learned": true
+  },
+  {
+    "id": "T20261224-NOC",
+    "symbol": "NOC",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-24",
+    "entry_time": "2026-12-24T14:52:46+00:00",
+    "qty": 6,
+    "entry_price": 578.86,
+    "planned_cost": 3468.54,
+    "take_profit": 618.56,
+    "stop_loss": 554.97,
+    "score": 0.6548,
+    "conviction": 0.7,
+    "source_trust": 0.571,
+    "event_type": "contract",
+    "decided_by": "llm",
+    "reason": "NASA selected a lunar mission utilizing Northrop Grumman's LID-1 payload.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Northrop Grumman's LID-1 Payload Selected for NASA Moon Base Mission",
+      "url": "https://www.newswire.ca/news-releases/nasa-awards-voyager-approx-160-million-moon-base-contract-nyse-content-update-832986363.html",
+      "published": "2026-12-24T14:31:50Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "def061ae-7491-4aa7-bec5-8e15af52b112",
+    "entry_filled_at": "2026-12-24T14:52:48.431646564Z",
+    "cost": 3473.16
   }
 ]
