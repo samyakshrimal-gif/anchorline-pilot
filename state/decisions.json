@@ -1,105 +1,6 @@
 [
   {
     "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "LIGHT",
-    "source": "alpaca_news",
-    "headline": "Pull Logic and IDEA Announce ProjectNexus Beta for the Electrical Industry",
-    "url": "https://www.einpresswire.com/article/962969556/pull-logic-and-idea-announce-projectnexus-beta-for-the-electrical-industry",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Beta pilot participation is too early stage to move stock.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "LT",
-    "source": "alpaca_news",
-    "headline": "Passing of Chairman Emeritus Anil Manibhai Naik",
-    "url": "https://www.varindia.com/news/a-m-naik-india-loses-an-industrial-legend-but-his-legacy-lives-on",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Passing of chairman emeritus is a sad event, not bullish.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "QDT",
-    "source": "alpaca_news",
-    "headline": "Quadient Named a Leader in 2026 IDC MarketScape for AI-Enabled Accounts Payable Automation Software",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422353/0/en/quadient-named-a-leader-in-2026-idc-marketscape-for-ai-enabled-accounts-payable-automation-software-for-the-midmarket.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "IDC MarketScape leader recognition is a lagging marketing accolade.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "TIV",
-    "source": "alpaca_news",
-    "headline": "Tivoli A/S Announces Financial Calendar for 2027",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422361/0/en/financial-calender-2027.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Financial calendar release is standard administrative disclosure.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "BIOG",
-    "source": "alpaca_news",
-    "headline": "Biogena Good Vibes AG: Executive Share Purchase",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70387742-pta-dd-biogena-good-vibes-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Small executive share purchase is immaterial.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "NEWA.B",
-    "source": "alpaca_news",
-    "headline": "New Wave Group Settles Whistleblower Lawsuit Regarding PPP Loans",
-    "url": "https://www.24-7pressrelease.com/press-release/541368/whistleblower-case-leads-to-667-million-ppp-settlement-with-new-wave-group-and-subsidiaries",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Lawsuit settlement involving penalty payment is negative news.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "BA.",
-    "source": "alpaca_news",
-    "headline": "Analyst Upgrade for BAE Systems",
-    "url": "https://www.moomoo.com/hans/news/post/1007803284/erste-group-upgrades-bae-systems-plc-sponsored-adr-baesyus-to",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Single analyst upgrade lacks primary operational catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "NVCR",
-    "source": "alpaca_news",
-    "headline": "Novocure Announces Leadership Transition for External Research",
-    "url": "https://stocktwits.com/symbol/NVCR/news",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Internal leadership transition is routine corporate reshuffling.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
-    "symbol": "STM",
-    "source": "alpaca_news",
-    "headline": "Stabilus SE Announces Annual General Meeting for February 2027",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-stabilus-se-bekanntmachung-der-einberufung-zur-hauptversammlung-am-03-02-2027-in-koblenz-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036844051",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Routine AGM announcement.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T16:46:58+00:00",
     "symbol": "STAN",
     "source": "alpaca_news",
     "headline": "Standard Chartered Participates in Financing for Oman Power Projects",
@@ -16497,6 +16398,105 @@
     "score": 0.3193,
     "action": "skip",
     "reason": "Private company product launch.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "HBH",
+    "source": "alpaca_news",
+    "headline": "Analyst Updates for HORNBACH Holding Following Fiscal Q3 Results",
+    "url": "https://www.marketscreener.com/news/berenberg-maintains-hornbach-at-hold-after-fiscal-q3-earnings-ce7959dade8ef726",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Analyst roundup commentary.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "MFEA",
+    "source": "alpaca_news",
+    "headline": "MFE-MEDIAFOREUROPE Reports Nine-Month 2026 Financial Results and Synergy Progress",
+    "url": "https://www.milanofinanza.it/news/parla-pier-silvio-berlusconi-presidente-mfe-il-mercato-della-tv-ha-bisogno-di-regole-eque-per-competere-202612231803215541",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Retrospective earnings report.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "LONN",
+    "source": "alpaca_news",
+    "headline": "AlphaValue/Baader Europe Downgrades Lonza Group to Reduce",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-lonza-group-to-reduce-ce7959dbd88ff221",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Downgrade.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "ACOMO",
+    "source": "alpaca_news",
+    "headline": "Acomo Amends Financing Facilities to Raise Capacity and Extend Maturity",
+    "url": "https://www.marketscreener.com/news/acomo-amends-financing-facilities-to-raise-capacity-extend-maturity-ce7959dbd98af626",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Routine financing facility amendment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "AKSO",
+    "source": "alpaca_news",
+    "headline": "Aker Solutions ASA: Reporting of transactions made by persons discharging managerial responsibilities",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F41_2c55ddf6-7e5c-41f3-95a2-0589ac1b3cba",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Routine insider transaction filing.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "SANN",
+    "source": "alpaca_news",
+    "headline": "Vamorolone Receives Orphan Drug Designation in Japan",
+    "url": "https://www.globenewswire.com/news-release/2026/12/24/3427218/0/en/nxera-pharma-announces-orphan-drug-designation-in-japan-for-duchenne-muscular-dystrophy-treatment-vamorolone.html",
+    "score": 0.315,
+    "action": "skip",
+    "reason": "Orphan drug designation is minor for Santhera.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "QDT",
+    "source": "alpaca_news",
+    "headline": "Quadient S.A. Monthly Disclosure of Shares and Voting Rights",
+    "url": "https://www.wallstreet-online.de/aktien/919272-quadient-aktie/nachrichten",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Routine monthly share count disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "DEO",
+    "source": "alpaca_news",
+    "headline": "Diageo India Opens Applications for 2027 World Class Bartending Competition",
+    "url": "https://www.prnewswire.com/in/news-releases/world-class-by-diageo-returns-in-2027-with-more-to-discover-across-south-asias-cocktail-scene-302974793.html",
+    "score": 0.1893,
+    "action": "skip",
+    "reason": "Marketing event announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-24T16:39:53+00:00",
+    "symbol": "BCS",
+    "source": "alpaca_news",
+    "headline": "Barclays Bank PLC Securities Admitted to Official List by FCA",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70464440-financial-conduct-authority-notice-of-admission-to-the-official-list-015.htm",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Routine regulatory listing of securities.",
     "why_not": "analyst: skip"
   }
 ]
