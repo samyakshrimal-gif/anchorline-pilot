@@ -12111,5 +12111,26 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-24T16:29:53+00:00",
+    "et": "2026-12-24 11:29",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "unseen": 0,
+      "window_from": "2026-12-24T16:10:50+00:00"
+    },
+    "news_items": 0,
+    "equity": 100284.25,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
   }
 ]
