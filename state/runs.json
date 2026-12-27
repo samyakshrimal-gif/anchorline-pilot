@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T13:40:58+00:00",
-    "et": "2026-12-16 08:40",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": true,
-    "equity": 100000.0,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-16T13:50:02+00:00",
     "et": "2026-12-16 08:50",
     "dry_run": false,
@@ -14881,6 +14865,22 @@
   {
     "at": "2026-12-27T01:48:25+00:00",
     "et": "2026-12-26 20:48",
+    "dry_run": false,
+    "market_open": false,
+    "trading_day": false,
+    "equity": 100286.04,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-27T02:17:36+00:00",
+    "et": "2026-12-26 21:17",
     "dry_run": false,
     "market_open": false,
     "trading_day": false,
