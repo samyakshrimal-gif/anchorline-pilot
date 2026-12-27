@@ -1,24 +1,5 @@
 [
   {
-    "at": "2026-12-16T15:03:29+00:00",
-    "et": "2026-12-16 10:03",
-    "dry_run": false,
-    "market_open": true,
-    "trading_day": true,
-    "news_items": 0,
-    "equity": 99974.92,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": [
-      "news source errors: {'sec_8k': 'SEC ticker map unavailable (check User-Agent / rate limit)'}"
-    ]
-  },
-  {
     "at": "2026-12-16T15:12:33+00:00",
     "et": "2026-12-16 10:12",
     "dry_run": false,
@@ -14869,6 +14850,22 @@
   {
     "at": "2026-12-27T06:11:32+00:00",
     "et": "2026-12-27 01:11",
+    "dry_run": false,
+    "market_open": false,
+    "trading_day": false,
+    "equity": 100286.04,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-27T06:40:48+00:00",
+    "et": "2026-12-27 01:40",
     "dry_run": false,
     "market_open": false,
     "trading_day": false,
