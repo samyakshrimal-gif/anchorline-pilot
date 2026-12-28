@@ -1,32 +1,5 @@
 [
   {
-    "at": "2026-12-17T16:47:28+00:00",
-    "et": "2026-12-17 11:47",
-    "dry_run": false,
-    "market_open": true,
-    "trading_day": true,
-    "news_raw": {
-      "alpaca_news": 65,
-      "sec_8k": 1,
-      "unseen": 36,
-      "window_from": "2026-12-17T16:27:41+00:00"
-    },
-    "news_items": 30,
-    "decided_by": "llm",
-    "opened": [
-      "BBVA"
-    ],
-    "equity": 100202.96,
-    "ok": true,
-    "llm": {
-      "calls": 9,
-      "failures": 0,
-      "prompt_tokens": 5263,
-      "completion_tokens": 2490
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-17T16:57:02+00:00",
     "et": "2026-12-17 11:57",
     "dry_run": false,
@@ -14690,6 +14663,31 @@
       "errors": [
         "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
       ]
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-28T19:12:07+00:00",
+    "et": "2026-12-28 14:12",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 46,
+      "sec_8k": 2,
+      "unseen": 23,
+      "window_from": "2026-12-28T18:52:37+00:00"
+    },
+    "news_items": 23,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100139.33,
+    "ok": true,
+    "llm": {
+      "calls": 9,
+      "failures": 0,
+      "prompt_tokens": 4313,
+      "completion_tokens": 1959
     },
     "log": []
   }
