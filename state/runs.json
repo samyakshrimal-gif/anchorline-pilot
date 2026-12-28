@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-17T14:11:00+00:00",
-    "et": "2026-12-17 09:11",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": true,
-    "equity": 99967.48,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-17T14:20:05+00:00",
     "et": "2026-12-17 09:20",
     "dry_run": false,
@@ -14684,6 +14668,37 @@
       "errors": [
         "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
         "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-28T16:37:07+00:00",
+    "et": "2026-12-28 11:37",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 13,
+      "sec_8k": 1,
+      "unseen": 13,
+      "window_from": "2026-12-28T16:17:49+00:00"
+    },
+    "news_items": 13,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100121.74,
+    "ok": true,
+    "llm": {
+      "calls": 10,
+      "failures": 0,
+      "prompt_tokens": 2522,
+      "completion_tokens": 1089,
+      "errors": [
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-latest: ReadTimeout"
       ]
     },
     "log": []
