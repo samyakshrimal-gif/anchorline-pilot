@@ -1,83 +1,6 @@
 [
   {
     "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "HLAG",
-    "source": "alpaca_news",
-    "headline": "Hapag-Lloyd AG Announces Financial Reporting Schedule",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-afr-hapag-lloyd-ag-preliminary-announcement-of-the-publication-of-quarterly-reports-and-quarterly-interim-statements-1036843951",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Financial reporting schedule is not material.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "SCR",
-    "source": "alpaca_news",
-    "headline": "SCOR Announces Winners of the 2026 Actuarial Awards",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422837/0/en/scor-s-actuarial-awards-reward-outstanding-research-across-five-countries-in-2026.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Actuarial awards are irrelevant to stock price.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "BSBR",
-    "source": "alpaca_news",
-    "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
-    "url": "https://www.moomoo.com/hans/news/post/1007794222/sector-update-financial-stocks-flat-pre-bell-wednesday",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Share issuance for buyout is dilutive/negative.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "OHB",
-    "source": "alpaca_news",
-    "headline": "OHB SE Welcomes ESA Ministerial Meeting Decisions on European Space Exploration",
-    "url": "https://www.finanzen.at/nachrichten/aktien/eqs-news-esa-ministertreffen-in-rom-historische-weichenstellung-fuer-europas-zukunft-in-der-raumfahrt-1036844091",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "General industry funding support is not company-specific.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "KLAR",
-    "source": "alpaca_news",
-    "headline": "Wells Fargo Analyst Raises Klarna Price Target to $30",
-    "url": "https://www.moomoo.com/ja/news/post/1007776740/wells-fargo-maintains-klarna-group-klarus-with-buy-rating-raises",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Analyst price target changes are excluded.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "MBG",
-    "source": "alpaca_news",
-    "headline": "Mercedes-Benz, Momenta and LUMO Achieve End-to-End Ride Experience for Luxury Robolimousine Service in Abu Dhabi",
-    "url": "https://www.einpresswire.com/article/962984148/mercedes-benz-momenta-and-lumo-achieve-end-to-end-ride-experience-for-luxury-robolimousine-service-in-abu-dhabi",
-    "score": 0.27,
-    "action": "skip",
-    "reason": "Technology demonstration is not a material short-term price catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "VOW3",
-    "source": "alpaca_news",
-    "headline": "Volkswagen Labor Negotiations Fail, Increasing Strike Risk",
-    "url": "https://www.finanzen.net/nachricht/aktien/tarifstreit-volkswagen-aktie-sinkt-tarifverhandlungen-gescheitert-streikrisiko-im-januar-steigt-00-16119256",
-    "score": 0.465,
-    "action": "skip",
-    "reason": "Negative news regarding labor negotiations and strike risk.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
     "symbol": "SOBI",
     "source": "alpaca_news",
     "headline": "Sobi and NV Therapeutics Announce Strategic Research Collaboration for Hemophilia A",
@@ -16497,6 +16420,83 @@
     "score": 0.2648,
     "action": "skip",
     "reason": "Equipment purchase is routine capex, unlikely to drive significant short-term stock price movement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:40:34+00:00",
+    "symbol": "BNP",
+    "source": "alpaca_news",
+    "headline": "BNP Paribas Acts as Advisor for Snam Divestment",
+    "url": "https://www.milanofinanza.it/news/snam-ecco-cosa-cambiera-con-la-vendita-di-bioenerys-secondo-gli-analisti-202612281243525039",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Routine advisory role is not material to the stock.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:40:34+00:00",
+    "symbol": "ENENTO",
+    "source": "alpaca_news",
+    "headline": "Enento Group Plc Appoints Tuomas Ropponen as Chief Technology Officer",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70476035-enento-group-oyj-tuomas-ropponen-appointed-to-enento-group-s-executive-management-team-as-chief-technology-officer-399.htm",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Standard executive appointment far in advance.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:40:34+00:00",
+    "symbol": "ITRN",
+    "source": "alpaca_news",
+    "headline": "Ituran Location and Control Ltd. to Present at the 29th Annual Needham Growth Conference",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261228ln26972/ituran-to-present-at-the-29th-annual-needham-growth-conference-in-new-york",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Conference presentation is not a primary price catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:40:34+00:00",
+    "symbol": "DRTS",
+    "source": "alpaca_news",
+    "headline": "Alpha Tau Medical Receives Marketing Approval for Alpha DaRT in Israel for Pancreatic Cancer",
+    "url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
+    "score": 0.38,
+    "action": "skip",
+    "reason": "Move today already near 8 percent threshold.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:40:34+00:00",
+    "symbol": "BAYN",
+    "source": "alpaca_news",
+    "headline": "Plaintiffs File Appeals Against Bayer's Glyphosate Settlement Approval",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/bayer-aktie-unverandert-klager-legen-berufung-gegen-glyphosat-vergleich-ein-1036853820",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Legal appeals and litigation are negative news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:40:34+00:00",
+    "symbol": "VIST",
+    "source": "alpaca_news",
+    "headline": "Vista Energy, S.A.B. de C.V. Files Form 6-K with the SEC",
+    "url": "https://www.finanznachrichten.de/nachrichten-branche/oel-gas.htm",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Standard SEC filing without new material details.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:40:34+00:00",
+    "symbol": "SPOT",
+    "source": "alpaca_news",
+    "headline": "Fast Moving Consumer Goods, Inc. Sponsors 'Behind The Bottle' Podcast Episode on Spotify",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70476016-behind-the-bottle-caliente-spirits-fest-podcast-now-streaming-on-spotify-sponsored-by-fast-moving-consumer-goods-inc-200.htm",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Podcast sponsorship is immaterial to Spotify financials.",
     "why_not": "analyst: skip"
   }
 ]
