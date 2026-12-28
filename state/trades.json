@@ -1528,14 +1528,14 @@
     "entry_order_id": "def061ae-7491-4aa7-bec5-8e15af52b112",
     "entry_filled_at": "2026-12-24T14:52:48.431646564Z",
     "cost": 3473.16,
-    "last_price": 583.045,
-    "unrealised_pl": 25.11
+    "last_price": 583.63,
+    "unrealised_pl": 28.62
   },
   {
     "id": "T20261224-ORA",
     "symbol": "ORA",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-24",
     "entry_time": "2026-12-24T17:08:20+00:00",
     "qty": 44,
@@ -1567,7 +1567,12 @@
     "entry_filled_at": "2026-12-24T17:08:23.560388866Z",
     "cost": 3926.56,
     "last_price": 85.53,
-    "unrealised_pl": -163.24
+    "exit_price": 85.44,
+    "exit_reason": "stop-loss hit",
+    "exit_time": "2026-12-28T17:45:20.685767506Z",
+    "pnl": -167.2,
+    "pnl_pct": -4.258,
+    "learned": true
   },
   {
     "id": "T20261228-AU",
@@ -1604,7 +1609,7 @@
     "entry_order_id": "a2599172-956c-41f1-b94b-28ddc5b433b4",
     "entry_filled_at": "2026-12-28T14:51:32.885869678Z",
     "cost": 3902.6,
-    "last_price": 74.63,
-    "unrealised_pl": -21.84
+    "last_price": 74.69,
+    "unrealised_pl": -18.72
   }
 ]

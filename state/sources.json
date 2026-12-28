@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
     "wins": 19.758499999999998,
-    "losses": 15.3465,
-    "trades": 34,
-    "pnl": 281.21,
+    "losses": 17.3465,
+    "trades": 35,
+    "pnl": 114.01,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -276,9 +276,17 @@
         "pnl_pct": 0.629,
         "trust_before": 0.552,
         "trust_after": 0.563
+      },
+      {
+        "at": "2026-12-28T17:47:41+00:00",
+        "trade_id": "T20261224-ORA",
+        "symbol": "ORA",
+        "pnl_pct": -4.258,
+        "trust_before": 0.563,
+        "trust_after": 0.533
       }
     ],
-    "trust": 0.563
+    "trust": 0.533
   },
   "sec_8k": {
     "wins": 2.2,
@@ -452,9 +460,9 @@
   },
   "alpaca_news:m&a": {
     "wins": 7.757,
-    "losses": 2.1350000000000002,
-    "trades": 7,
-    "pnl": 191.68,
+    "losses": 4.135,
+    "trades": 8,
+    "pnl": 24.48,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -511,9 +519,17 @@
         "pnl_pct": 0.343,
         "trust_before": 0.768,
         "trust_after": 0.784
+      },
+      {
+        "at": "2026-12-28T17:47:41+00:00",
+        "trade_id": "T20261224-ORA",
+        "symbol": "ORA",
+        "pnl_pct": -4.258,
+        "trust_before": 0.784,
+        "trust_after": 0.652
       }
     ],
-    "trust": 0.784
+    "trust": 0.652
   },
   "alpaca_news:regulatory": {
     "wins": 5.872,
