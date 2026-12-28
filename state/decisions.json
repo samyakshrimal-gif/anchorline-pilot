@@ -1,39 +1,6 @@
 [
   {
     "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "PSO",
-    "source": "alpaca_news",
-    "headline": "Pearson Hosts Roundtable on AI in Education",
-    "url": "https://natlawreview.com/press-releases/qadt-aljamat-alkhlyjyt-yhddwn-5-awlwyat-ltahyl-alkhryjyn-lsr-aldhka-alastnay",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Roundtable discussion event, lacking material financial impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "JD.",
-    "source": "alpaca_news",
-    "headline": "JD Sports Fashion Shares Decline Amid FTSE 100 Market Weakness",
-    "url": "https://www.finanzen.at/nachrichten/aktien/ftse-100-retreats-0-77percent-on-rate-hike-caution-sector-weakness-1036843915",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Broad market decline recap, not a specific company catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "INF",
-    "source": "alpaca_news",
-    "headline": "Technomic, an Informa Company, Launches Ignite AI MCP",
-    "url": "https://www.einpresswire.com/article/962532433/technomic-launches-ignite-ai-mcp-to-bring-foodservice-data-into-the-ai-tools-teams-already-use",
-    "score": 0.27,
-    "action": "skip",
-    "reason": "Product launch is minor relative to Informa's large scale.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
     "symbol": "KRX",
     "source": "alpaca_news",
     "headline": "Kingspan Announces Primary Sponsorship of Alex Dunne for 2027 IndyCar Season",
@@ -16498,5 +16465,38 @@
     "action": "buy",
     "reason": "Rule-based (LLM unavailable): headline matches a 'contract' positive catalyst pattern.",
     "why_not": "score 0.60 below bar 0.62"
+  },
+  {
+    "at": "2026-12-28T17:38:31+00:00",
+    "symbol": "STAN",
+    "source": "alpaca_news",
+    "headline": "Standard Chartered Experiences Digital Banking Service Disruptions in Asia",
+    "url": "https://www.marketscreener.com/news/stanchart-s-faces-service-disruptions-in-singapore-and-malaysia-ce7959dbde8df122",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Service disruption is negative news; long-only strategy.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T17:38:31+00:00",
+    "symbol": "PDD",
+    "source": "alpaca_news",
+    "headline": "PDD Holdings Inc. Insider Files Form 144",
+    "url": "https://www.streetinsider.com/SEC+Filings?before_id=27515503",
+    "score": 0.197,
+    "action": "skip",
+    "reason": "Insider sale filing indicates negative sentiment.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T17:38:31+00:00",
+    "symbol": "ECX",
+    "source": "alpaca_news",
+    "headline": "ECARX Receives Nasdaq Minimum Bid Price Notification",
+    "url": "https://www.prnewswire.com/news-releases/ecarx-announces-receipt-of-nasdaq-minimum-bid-price-notification-and-reaffirms-its-ai-native-compute-strategy-302975193.html",
+    "score": 0.185,
+    "action": "skip",
+    "reason": "Nasdaq minimum bid price deficiency notice is negative.",
+    "why_not": "analyst: skip"
   }
 ]
