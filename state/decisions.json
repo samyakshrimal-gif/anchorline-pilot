@@ -1,50 +1,6 @@
 [
   {
     "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "MRO",
-    "source": "alpaca_news",
-    "headline": "Ninety One UK Limited Discloses Position in Melrose Industries PLC",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70401226-ninety-one-uk-limited-form-8-3-melrose-industries-plc-008.htm",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Standard position disclosure filing.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "SCT",
-    "source": "alpaca_news",
-    "headline": "Softcat plc Announces Results of Annual General Meeting",
-    "url": "https://www.investegate.co.uk/announcement/rns/softcat--sct/result-of-agm/9929289",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Routine AGM results passage.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "OR",
-    "source": "alpaca_news",
-    "headline": "L'Or\u00e9al to Acquire 10% Stake in Giorgio Armani",
-    "url": "https://www.marketscreener.com/news/giorgio-armani-sells-15-stake-to-l-oreal-essilorluxottica-heirs-ce7850dcda80f32d",
-    "score": 0.335,
-    "action": "skip",
-    "reason": "Minority stake acquisition by L'Or\u00e9al is a strategic investment rather than a major immediate value driver.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "IMB",
-    "source": "alpaca_news",
-    "headline": "Altria and Japan Tobacco Increase Takeover Offer for Imperial Brands",
-    "url": "https://www.marketscreener.com/news/altria-japan-tobacco-raise-latest-offer-for-imperial-brands-to-about-48-per-share-ce7850dcda89f521",
-    "score": 0.66,
-    "action": "buy",
-    "reason": "Altria and Japan Tobacco submitted an increased cash takeover offer.",
-    "why_not": "not a tradable listed US stock"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
     "symbol": "HTWS",
     "source": "alpaca_news",
     "headline": "Helios Towers Raises Full-Year Guidance Following Record Leasing Activity",
@@ -16497,6 +16453,50 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Already moved significantly today.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T18:06:52+00:00",
+    "symbol": "LIVN",
+    "source": "alpaca_news",
+    "headline": "LivaNova PLC to Present at 45th Annual J.P. Morgan Healthcare Conference",
+    "url": "https://ayondo.com/en/bwr/GB00BYMT0J19/livanova/livanova-to-present-at-jp-morgan-healthcare-conference-in-january-20261228850488r1",
+    "score": 0.1864,
+    "action": "skip",
+    "reason": "Conference presentations are routine events and do not justify a trade.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T18:06:52+00:00",
+    "symbol": "SAP",
+    "source": "alpaca_news",
+    "headline": "BlackRock, Inc. Increases Voting Rights in SAP SE",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-sap-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036854623",
+    "score": 0.1864,
+    "action": "skip",
+    "reason": "Standard institutional stake disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T18:06:52+00:00",
+    "symbol": "DCC",
+    "source": "alpaca_news",
+    "headline": "The Vanguard Group, Inc. Discloses Interest in DCC plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-dcc-plc-1036854276",
+    "score": 0.1864,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T18:06:52+00:00",
+    "symbol": "ITRK",
+    "source": "alpaca_news",
+    "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for Intertek Group plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-intertek-group-plc-1036854275",
+    "score": 0.1864,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure.",
     "why_not": "analyst: skip"
   }
 ]
