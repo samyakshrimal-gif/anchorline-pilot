@@ -1528,8 +1528,8 @@
     "entry_order_id": "def061ae-7491-4aa7-bec5-8e15af52b112",
     "entry_filled_at": "2026-12-24T14:52:48.431646564Z",
     "cost": 3473.16,
-    "last_price": 581.9138,
-    "unrealised_pl": 18.3228
+    "last_price": 582.475,
+    "unrealised_pl": 21.69
   },
   {
     "id": "T20261224-ORA",
@@ -1609,7 +1609,7 @@
     "entry_order_id": "a2599172-956c-41f1-b94b-28ddc5b433b4",
     "entry_filled_at": "2026-12-28T14:51:32.885869678Z",
     "cost": 3902.6,
-    "last_price": 74.85,
-    "unrealised_pl": -10.4
+    "last_price": 74.97,
+    "unrealised_pl": -4.16
   }
 ]
