@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "KRX",
-    "source": "alpaca_news",
-    "headline": "Kingspan Announces Primary Sponsorship of Alex Dunne for 2027 IndyCar Season",
-    "url": "https://www.prnewswire.com/es/comunicados-de-prensa/kingspan-apoya-al-campeon-de-formula-2-de-2026-alex-dunne-en-su-paso-a-la-indycar-para-la-temporada-2027-302968170.html",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Sponsorship announcement has negligible financial impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T18:04:00+00:00",
     "symbol": "MRO",
     "source": "alpaca_news",
     "headline": "Ninety One UK Limited Discloses Position in Melrose Industries PLC",
@@ -16497,6 +16486,17 @@
     "score": 0.185,
     "action": "skip",
     "reason": "Nasdaq minimum bid price deficiency notice is negative.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T17:57:33+00:00",
+    "symbol": "XCUR",
+    "source": "sec_8k",
+    "headline": "EXICURE, INC. 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526510027/0001193125-26-510027-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Already moved significantly today.",
     "why_not": "analyst: skip"
   }
 ]
