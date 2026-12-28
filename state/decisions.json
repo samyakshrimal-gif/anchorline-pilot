@@ -1,28 +1,6 @@
 [
   {
     "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "ERIC",
-    "source": "alpaca_news",
-    "headline": "Ericsson Selected as Platform Provider for Verizon's Navy Federal Credit Union Network Buildout",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422614/0/en/verizon-business-secures-multisite-wireless-infrastructure-contract-to-modernize-navy-federal-credit-union-campuses.html",
-    "score": 0.335,
-    "action": "skip",
-    "reason": "Contract win is minor for a large-cap company.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "DANSKE",
-    "source": "alpaca_news",
-    "headline": "Danske Bank Executes Internal Brokerage Trade in Better Collective",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_0662993a-969b-462e-9b25-ec67291ded46",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Internal brokerage trade is not material.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
     "symbol": "HLAG",
     "source": "alpaca_news",
     "headline": "Hapag-Lloyd AG Announces Financial Reporting Schedule",
@@ -16497,6 +16475,28 @@
     "score": 0.197,
     "action": "skip",
     "reason": "Conference presentation is not a material catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:10:38+00:00",
+    "symbol": "NFEGP",
+    "source": "sec_8k",
+    "headline": "New Fortress Energy Inc. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000192/0001749723-26-000192-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague 8-K filing without clear material positive catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T15:10:38+00:00",
+    "symbol": "DELTA",
+    "source": "alpaca_news",
+    "headline": "Delta Electronics (Thailand) Purchases $33 Million in Equipment from Chroma ATE",
+    "url": "https://www.marketscreener.com/news/delta-electronics-thailand-buys-33-million-equipment-from-chroma-ate-ce7959dbde8ef02d",
+    "score": 0.2648,
+    "action": "skip",
+    "reason": "Equipment purchase is routine capex, unlikely to drive significant short-term stock price movement.",
     "why_not": "analyst: skip"
   }
 ]
