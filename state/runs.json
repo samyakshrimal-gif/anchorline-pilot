@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-17T13:43:46+00:00",
-    "et": "2026-12-17 08:43",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": true,
-    "equity": 99967.48,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-17T13:52:52+00:00",
     "et": "2026-12-17 08:52",
     "dry_run": false,
@@ -14658,6 +14642,33 @@
       "failures": 0,
       "prompt_tokens": 0,
       "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-28T16:08:25+00:00",
+    "et": "2026-12-28 11:08",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 4,
+      "unseen": 4,
+      "window_from": "2026-12-28T15:49:23+00:00"
+    },
+    "news_items": 4,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 100143.06,
+    "ok": true,
+    "llm": {
+      "calls": 4,
+      "failures": 0,
+      "prompt_tokens": 950,
+      "completion_tokens": 369,
+      "errors": [
+        "gemini-flash-latest: ReadTimeout"
+      ]
     },
     "log": []
   }

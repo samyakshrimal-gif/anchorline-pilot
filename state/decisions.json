@@ -1,49 +1,5 @@
 [
   {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "SOBI",
-    "source": "alpaca_news",
-    "headline": "Sobi and NV Therapeutics Announce Strategic Research Collaboration for Hemophilia A",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422516/0/en/nv-therapeutics-announces-strategic-collaboration-with-sobi-to-advance-genomic-medicine-for-hemophilia-a.html",
-    "score": 0.335,
-    "action": "skip",
-    "reason": "Early-stage research collaboration lacks immediate material financial impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "GIVN",
-    "source": "alpaca_news",
-    "headline": "Barclays Raises Givaudan Price Target to 4700 CHF",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/overweight-fuer-givaudan-aktie-nach-barclays-capital-analyse-1036843887",
-    "score": 0.205,
-    "action": "skip",
-    "reason": "Analyst price target update is commentary, not a primary event.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "ACA",
-    "source": "alpaca_news",
-    "headline": "Cr\u00e9dit Agricole S.A. Publishes October 2026 Voting Rights Declaration",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422383/0/fr/credit-agricole-sa-declaration-des-droits-de-vote-octobre-2026.html",
-    "score": 0.205,
-    "action": "skip",
-    "reason": "Routine regulatory filing of voting rights is not material.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:16:55+00:00",
-    "symbol": "PHG",
-    "source": "alpaca_news",
-    "headline": "Philips Avent Launches New Warming Wearable Breast Pump in U.S. and Canada",
-    "url": "https://www.prnewswire.com/news-releases/philips-avent-launches-its-first-ever-fully-hands-free-wearable-warming-electric-breast-pump-to-the-us-and-canada-designed-with-moms-in-mind-emphasizing-comfort-and-freedom-302969383.html",
-    "score": 0.53,
-    "action": "buy",
-    "reason": "New product launch in major markets provides a clear growth catalyst.",
-    "why_not": "score 0.53 below bar 0.62"
-  },
-  {
     "at": "2026-12-16T17:36:08+00:00",
     "symbol": "TEL",
     "source": "alpaca_news",
@@ -16497,6 +16453,50 @@
     "score": 0.197,
     "action": "skip",
     "reason": "Podcast sponsorship is immaterial to Spotify financials.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T16:09:16+00:00",
+    "symbol": "ENLT",
+    "source": "alpaca_news",
+    "headline": "Enlight Renewable Energy Insiders Report Multiple Share Sales",
+    "url": "https://ch.marketscreener.com/boerse-nachrichten/enlight-renewable-energy-insider-veraeusserte-laut-aktueller-sec-meldung-aktien-im-wert-von-2-829-746-ce7959dbd18bf225",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Insider share sales are negative and long-only system skips bad news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T16:09:16+00:00",
+    "symbol": "ABX",
+    "source": "alpaca_news",
+    "headline": "Pakistan Suspends Al Jazeera Operations Over Coverage of Barrick Mine Attack",
+    "url": "https://www.mining.com/press-release?id=6b32701be26578870cb658bf",
+    "score": 0.262,
+    "action": "skip",
+    "reason": "Negative news involving an attack; long-only system skips bad news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T16:09:16+00:00",
+    "symbol": "MTLN",
+    "source": "alpaca_news",
+    "headline": "PPC to Take Full Ownership of Energy Storage Projects Under Metlen Energy JV",
+    "url": "https://www.marketscreener.com/news/ppc-to-take-full-ownership-of-energy-storage-projects-under-metlen-energy-jv-ce7959dbde81f42d",
+    "score": 0.3007,
+    "action": "skip",
+    "reason": "Details lack clear near-term price catalyst magnitude.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T16:09:16+00:00",
+    "symbol": "CRWD",
+    "source": "alpaca_news",
+    "headline": "CrowdStrike Named a Frost Radar\u2122 Visionary Leader in Exposure Discovery, Assessment, and Prioritization",
+    "url": "https://www.morningstar.com/news/business-wire",
+    "score": 0.3193,
+    "action": "skip",
+    "reason": "Industry award is routine marketing rather than immediate material catalyst.",
     "why_not": "analyst: skip"
   }
 ]
