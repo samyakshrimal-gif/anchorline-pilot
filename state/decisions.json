@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-16T18:04:00+00:00",
-    "symbol": "HTWS",
-    "source": "alpaca_news",
-    "headline": "Helios Towers Raises Full-Year Guidance Following Record Leasing Activity",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_72e20c29-f47a-4efd-8347-9d16af5b59cc",
-    "score": 0.6275,
-    "action": "buy",
-    "reason": "Helios Towers raised full-year financial guidance following record mobile tower leasing activity.",
-    "why_not": "not a tradable listed US stock"
-  },
-  {
     "at": "2026-12-16T18:13:10+00:00",
     "symbol": "INTG",
     "source": "sec_8k",
@@ -16497,6 +16486,17 @@
     "score": 0.1864,
     "action": "skip",
     "reason": "Routine regulatory disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T18:34:56+00:00",
+    "symbol": "MDXG",
+    "source": "sec_8k",
+    "headline": "MIMEDX GROUP, INC. 8-K: Entry into a material definitive agreement; Termination of a material definitive agreement; Completion of acquisition or disposition of assets; Regulation FD disclosure; Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Filing details complex material events without immediate clear catalyst.",
     "why_not": "analyst: skip"
   }
 ]
