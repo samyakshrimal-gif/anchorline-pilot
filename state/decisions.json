@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-16T17:36:08+00:00",
-    "symbol": "TEL",
-    "source": "alpaca_news",
-    "headline": "Barclays Downgrades TE Connectivity to Equalweight",
-    "url": "https://www.marketscreener.com/news/barclays-downgrades-te-connectivity-to-equalweight-price-target-is-242-ce7850dcda8bfe22",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Downgrades are bad news; system is long-only.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T17:36:08+00:00",
     "symbol": "CSHR",
     "source": "alpaca_news",
     "headline": "CoinShares Insider Executes Stock Sale",
@@ -16497,6 +16486,17 @@
     "score": 0.3193,
     "action": "skip",
     "reason": "Industry award is routine marketing rather than immediate material catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T16:28:05+00:00",
+    "symbol": "CNDT",
+    "source": "sec_8k",
+    "headline": "CONDUENT Inc 8-K: Entry into a material definitive agreement; Termination of a material definitive agreement; Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000166/0001677703-26-000166-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Price moved 31.75% today, already priced in.",
     "why_not": "analyst: skip"
   }
 ]
