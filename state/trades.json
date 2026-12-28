@@ -1497,7 +1497,7 @@
     "id": "T20261224-NOC",
     "symbol": "NOC",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-24",
     "entry_time": "2026-12-24T14:52:46+00:00",
     "qty": 6,
@@ -1528,8 +1528,14 @@
     "entry_order_id": "def061ae-7491-4aa7-bec5-8e15af52b112",
     "entry_filled_at": "2026-12-24T14:52:48.431646564Z",
     "cost": 3473.16,
-    "last_price": 581.96,
-    "unrealised_pl": 18.6
+    "last_price": 581.09,
+    "exit_order_id": "298a15d2-92d7-426f-baab-9cfb94eb632c",
+    "exit_reason": "planned exit after 2 trading days",
+    "exit_price": 581.09,
+    "exit_time": "2026-12-28T20:44:39.76349407Z",
+    "pnl": 13.38,
+    "pnl_pct": 0.385,
+    "learned": true
   },
   {
     "id": "T20261224-ORA",
@@ -1578,7 +1584,7 @@
     "id": "T20261228-AU",
     "symbol": "AU",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-28",
     "entry_time": "2026-12-28T14:51:31+00:00",
     "qty": 52,
@@ -1609,7 +1615,13 @@
     "entry_order_id": "a2599172-956c-41f1-b94b-28ddc5b433b4",
     "entry_filled_at": "2026-12-28T14:51:32.885869678Z",
     "cost": 3902.6,
-    "last_price": 75.27,
-    "unrealised_pl": 11.44
+    "last_price": 75.245,
+    "exit_order_id": "9fa1b05f-5795-4907-895e-c4605b106e86",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 75.22,
+    "exit_time": "2026-12-28T20:44:43.353235518Z",
+    "pnl": 8.84,
+    "pnl_pct": 0.227,
+    "learned": true
   }
 ]

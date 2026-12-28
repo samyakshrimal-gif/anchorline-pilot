@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
-    "wins": 19.758499999999998,
+    "wins": 21.064499999999995,
     "losses": 17.3465,
-    "trades": 35,
-    "pnl": 114.01,
+    "trades": 37,
+    "pnl": 136.23,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -284,9 +284,25 @@
         "pnl_pct": -4.258,
         "trust_before": 0.563,
         "trust_after": 0.533
+      },
+      {
+        "at": "2026-12-28T20:44:43+00:00",
+        "trade_id": "T20261224-NOC",
+        "symbol": "NOC",
+        "pnl_pct": 0.385,
+        "trust_before": 0.533,
+        "trust_after": 0.541
+      },
+      {
+        "at": "2026-12-28T20:44:43+00:00",
+        "trade_id": "T20261228-AU",
+        "symbol": "AU",
+        "pnl_pct": 0.227,
+        "trust_before": 0.541,
+        "trust_after": 0.548
       }
     ],
-    "trust": 0.533
+    "trust": 0.548
   },
   "sec_8k": {
     "wins": 2.2,
@@ -362,10 +378,10 @@
     "trust": 0.519
   },
   "alpaca_news:contract": {
-    "wins": 7.633500000000001,
+    "wins": 8.9395,
     "losses": 5.547000000000001,
-    "trades": 11,
-    "pnl": 333.64,
+    "trades": 13,
+    "pnl": 355.86,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -454,9 +470,25 @@
         "pnl_pct": -0.006,
         "trust_before": 0.602,
         "trust_after": 0.579
+      },
+      {
+        "at": "2026-12-28T20:44:43+00:00",
+        "trade_id": "T20261224-NOC",
+        "symbol": "NOC",
+        "pnl_pct": 0.385,
+        "trust_before": 0.579,
+        "trust_after": 0.6
+      },
+      {
+        "at": "2026-12-28T20:44:43+00:00",
+        "trade_id": "T20261228-AU",
+        "symbol": "AU",
+        "pnl_pct": 0.227,
+        "trust_before": 0.6,
+        "trust_after": 0.617
       }
     ],
-    "trust": 0.579
+    "trust": 0.617
   },
   "alpaca_news:m&a": {
     "wins": 7.757,
