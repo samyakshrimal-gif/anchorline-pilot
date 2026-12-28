@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-16T19:19:22+00:00",
-    "symbol": "VFC",
-    "source": "alpaca_news",
-    "headline": "The North Face Launches 'Year of the Goat' Exploration Series in Shanghai",
-    "url": "https://moneycompass.com.my/cn/%E3%80%8C%E6%96%B0%E5%B9%B4%E5%BC%80%E6%96%B0%E8%B7%AF%EF%BC%9A%E5%8C%97%E9%9D%A2%E7%BE%8A%E5%B9%B4%E6%8E%A2%E7%B4%A2%E7%B3%BB%E5%88%97%E3%80%8D%E5%8F%91%E5%B8%83%E6%B4%BB%E5%8A%A8%E4%B8%8A%E6%B5%B7/",
-    "score": 0.14,
-    "action": "skip",
-    "reason": "Routine brand marketing event lacks material financial impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-16T19:19:22+00:00",
     "symbol": "OR",
     "source": "alpaca_news",
     "headline": "OR Royalties Inc. Joins THE 2027 Student Partnership Program",
@@ -16497,6 +16486,17 @@
     "score": 0.1864,
     "action": "skip",
     "reason": "Board renewal process is administrative and lacks immediate price catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-28T19:21:53+00:00",
+    "symbol": "UCFIW",
+    "source": "sec_8k",
+    "headline": "CN Healthy Food Tech Group Corp. 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026133017/0001213900-26-133017-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Microcap filing details lack clear short-term bullish catalysts.",
     "why_not": "analyst: skip"
   }
 ]
