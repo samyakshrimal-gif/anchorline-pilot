@@ -1,116 +1,6 @@
 [
   {
     "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "VOW3",
-    "source": "alpaca_news",
-    "headline": "BofA Revises Volkswagen Earnings Estimates and Price Objective",
-    "url": "https://www.marketscreener.com/news/bofa-still-sees-earnings-trough-for-volkswagen-in-2027-estimates-price-objective-revised-ce7850ddd98ef422",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst estimate revision and earnings trough warning.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "BEIJ.B",
-    "source": "alpaca_news",
-    "headline": "Marshall Wace Reports New Short Position in Beijer Ref",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fhemliga-klubben-for-cyberforsvar-svenska-bolag-lamnas-utanfor-2026-12-17",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "New short position disclosed.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "BMA",
-    "source": "alpaca_news",
-    "headline": "UBS Maintains Buy Rating on Banco Macro S.A.",
-    "url": "https://de.marketscreener.com/kurs/aktie/BANCO-MACRO-S-A-6494050/news/Banco-Macro-S-A-erhalt-Kaufen-Rating-von-UBS-54972696/?utm_medium=RSS&utm_source=googlenews&utm_content=20261217",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst reiteration, not a primary corporate event.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "SY1",
-    "source": "alpaca_news",
-    "headline": "Symrise AG: Release according to Article 40, Section 1 of the WpHG",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F8_330f99d1-d398-4630-a6da-5ebd747639f3",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Routine regulatory disclosure without immediate material price catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "JBS",
-    "source": "alpaca_news",
-    "headline": "Pilgrim's Pride Faces Investigation Over $5 Million Inauguration Donation",
-    "url": "https://www.marketscreener.com/news/jbs-unit-pilgrim-s-pride-faces-probe-over-5-million-trump-inauguration-donation-ce7850ddd88ff02d",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Negative news; long-only strategy avoids investigations.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "HPOL.B",
-    "source": "alpaca_news",
-    "headline": "SHB Fonder Increases Ownership in HEXPOL",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Ownership threshold crossing lacks immediate directional catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "SSAB.B",
-    "source": "alpaca_news",
-    "headline": "Danske Bank Lowers Target Price for SSAB",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target lowered.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "MICC",
-    "source": "alpaca_news",
-    "headline": "Kwality Wall's (India) Limited to Acquire Go Zero",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F17_3c98c7e0-d24f-464b-83b2-d058e3e32846",
-    "score": 0.386,
-    "action": "skip",
-    "reason": "Subsidiary acquisition of Go Zero is minor and stock is down today.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "MTX",
-    "source": "alpaca_news",
-    "headline": "AlphaValue/Baader Europe Upgrades MTU Aero Engines to Add",
-    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-upgrades-mtu-aero-engines-to-add-ce7850ddd88cf124",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Analyst upgrade is secondary commentary rather than primary company news.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "FGR",
-    "source": "alpaca_news",
-    "headline": "RBC Capital Markets Adjusts Eiffage Price Target",
-    "url": "https://www.marketscreener.com/news/rbc-capital-markets-trims-eiffage-pt-maintains-outperform-rating-ce7850ddd88df020",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target adjustment without specific financial details.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
     "symbol": "BURE",
     "source": "alpaca_news",
     "headline": "Bure Equity's Subsidiary Allgon to Acquire Hetronic for $100 Million",
@@ -16497,6 +16387,116 @@
     "score": 0.1824,
     "action": "skip",
     "reason": "Routine dividend reinvestment transactions by executives.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "PEP",
+    "source": "alpaca_news",
+    "headline": "PepsiCo Foundation Reports 2026 Social Impact Metrics",
+    "url": "https://www.accessnewswire.com/newsroom/en/food-and-beverage-products/meet-the-pepsico-associates-powering-social-impact-in-2026-1566164",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Social impact metrics do not drive stock price.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "MAR",
+    "source": "alpaca_news",
+    "headline": "Marriott International Names Hotel Thaynes Opening Hotel of the Year",
+    "url": "https://www.einpresswire.com/article/965345548/hotel-thaynes-park-city-a-tribute-portfolio-hotel-named-marriott-s-opening-hotel-of-the-year",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Hotel award is immaterial to financial performance.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "ZM",
+    "source": "alpaca_news",
+    "headline": "Zoom Names Carahsoft 2026 Distributor Partner of the Year",
+    "url": "https://www.globenewswire.com/news-release/2026/12/29/3428152/0/en/zoom-names-carahsoft-2026-distributor-partner-of-the-year.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Distributor partner award is not a material financial catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "ULTA",
+    "source": "alpaca_news",
+    "headline": "blinc's Tubing\u2122 Brow Juice Wins Eyebrow Innovation of the Year",
+    "url": "https://www.einpresswire.com/article/965471466/blinc-s-tubing-brow-juice-wins-eyebrow-innovation-of-the-year-at-the-2026-beauty-innovation-awards",
+    "score": 0.182,
+    "action": "skip",
+    "reason": "Third-party product award is immaterial to Ulta earnings.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "BLK",
+    "source": "alpaca_news",
+    "headline": "BlackRock, Inc. Files Major Shareholder Announcement Regarding DSV A/S",
+    "url": "https://www.globenewswire.com/news-release/2026/12/29/3428130/0/en/dsv-1190-major-shareholder-announcement.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine regulatory shareholding disclosure for another company.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "WMT",
+    "source": "alpaca_news",
+    "headline": "States Reportedly Considering Fines Against Walmart and Amazon Over Low-Wage Worker Medicaid Usage",
+    "url": "https://insurancenewsnet.com/oarticle/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid-4",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Potential regulatory fines are negative news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "KR",
+    "source": "alpaca_news",
+    "headline": "Kroger Launches 'Quitter's Day' Promotion for Simple Truth\u2122 Protein Products",
+    "url": "https://www.prnewswire.com/news-releases/kroger-makes-sticking-to-new-years-resolutions-easy-with-expanded-simple-truth-protein-products-302975361.html",
+    "score": 0.182,
+    "action": "skip",
+    "reason": "Routine promotional discount is immaterial.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "CRWD",
+    "source": "alpaca_news",
+    "headline": "CrowdStrike CEO Comments on Anthropic Data Privacy Incident",
+    "url": "https://www.marketscreener.com/news/anthropic-ends-fraud-prevention-test-after-privacy-concerns-update-ce7959d8da80f521",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "CEO commentary on another company's incident.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "ROP",
+    "source": "alpaca_news",
+    "headline": "Roche Secures Preliminary Selection in Chinese Centralized Procurement Bidding",
+    "url": "https://www.moomoo.com/news/post/1008754872/inside-the-bid-opening-for-the-national-monoclonal-antibody-centralized",
+    "score": 0.1861,
+    "action": "skip",
+    "reason": "Mapped to wrong ticker symbol for Roche.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:17:12+00:00",
+    "symbol": "COST",
+    "source": "alpaca_news",
+    "headline": "John Lee Hooker Legacy Spirits Launches Bourbon at Costco",
+    "url": "https://www.einpresswire.com/article/965379548/john-lee-hooker-legacy-spirits-makes-costco-debut-with-award-winning-boogie-chillen-bourbon",
+    "score": 0.182,
+    "action": "skip",
+    "reason": "Single bourbon product addition is immaterial to Costco.",
     "why_not": "analyst: skip"
   }
 ]
