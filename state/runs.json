@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-18T12:14:33+00:00",
-    "et": "2026-12-18 07:14",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": true,
-    "emails": 1,
-    "emails_seen": [
-      {
-        "from": "squad_1@pg27.mesaschool.co",
-        "subject": "Change to pilot conditions: 5% limit per stock",
-        "handled": "applied rule change [llm]"
-      }
-    ],
-    "equity": 100125.73,
-    "ok": true,
-    "llm": {
-      "calls": 5,
-      "failures": 0,
-      "prompt_tokens": 839,
-      "completion_tokens": 131,
-      "errors": [
-        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
-      ]
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-18T12:44:04+00:00",
     "et": "2026-12-18 07:44",
     "dry_run": false,
@@ -14545,6 +14517,22 @@
   {
     "at": "2026-12-29T14:17:37+00:00",
     "et": "2026-12-29 09:17",
+    "dry_run": false,
+    "market_open": false,
+    "trading_day": true,
+    "equity": 100132.42,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-29T14:28:34+00:00",
+    "et": "2026-12-29 09:28",
     "dry_run": false,
     "market_open": false,
     "trading_day": true,
