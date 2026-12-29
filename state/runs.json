@@ -1,36 +1,5 @@
 [
   {
-    "at": "2026-12-18T17:19:22+00:00",
-    "et": "2026-12-18 12:19",
-    "dry_run": false,
-    "market_open": true,
-    "trading_day": true,
-    "news_raw": {
-      "alpaca_news": 71,
-      "unseen": 41,
-      "window_from": "2026-12-18T16:59:21+00:00"
-    },
-    "news_items": 30,
-    "decided_by": "llm",
-    "opened": [],
-    "equity": 100124.61,
-    "ok": true,
-    "llm": {
-      "calls": 19,
-      "failures": 0,
-      "prompt_tokens": 8954,
-      "completion_tokens": 7572,
-      "errors": [
-        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-3-flash-preview: unparseable JSON {\n  \"decisions\": [\n    {\n      \"id\": \"alp-147633714\",\n      \"symbol\": \"MYCR\",\n      \"action\": \"buy\",",
-        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-3-flash-preview: unparseable JSON {\n  \"decisions\": [\n    {\n      \"id\": \"alp-147633704\",\n      \"symbol\": \"CARL.B\",\n      \"action\": \"ski"
-      ]
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-18T17:30:07+00:00",
     "et": "2026-12-18 12:30",
     "dry_run": false,
@@ -14563,6 +14532,27 @@
     "news_raw": {
       "unseen": 0,
       "window_from": "2026-12-29T18:20:57+00:00"
+    },
+    "news_items": 0,
+    "equity": 99987.45,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-29T18:49:16+00:00",
+    "et": "2026-12-29 13:49",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "unseen": 0,
+      "window_from": "2026-12-29T18:30:07+00:00"
     },
     "news_items": 0,
     "equity": 99987.45,
