@@ -1,39 +1,6 @@
 [
   {
     "at": "2026-12-17T16:09:40+00:00",
-    "symbol": "SCHW",
-    "source": "alpaca_news",
-    "headline": "Charles Schwab Reports Outage on Thinkorswim Desktop Platform",
-    "url": "https://www.baystreet.ca/stockstowatch/24630/US-Brokerage-Charles-Schwab-Hit-By-Outage",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Service outage on desktop platform; negative operational news.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T16:09:40+00:00",
-    "symbol": "DAC",
-    "source": "alpaca_news",
-    "headline": "Danaos Corporation CFO Evangelos Chatzis Sells Shares",
-    "url": "https://www.moomoo.com/news/post/1007888287/danaos-insider-sold-shares-worth-2336080-according-to-a-recent",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Insider selling by CFO; negative indicator.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T16:09:40+00:00",
-    "symbol": "TGT",
-    "source": "alpaca_news",
-    "headline": "MONCLOS Personal Care Brand Reports Strong Sales Debut at Target",
-    "url": "https://www.prnewswire.com/news-releases/monclos-makes-strong-us-debut-at-target-generating-210-000-in-sales-within-two-weeks-and-ranking-no-2-among-personal-care-bestsellers-302970573.html",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Small initial sales debut of a third-party brand; immaterial to Target.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T16:09:40+00:00",
     "symbol": "SHOP",
     "source": "alpaca_news",
     "headline": "Piper Sandler Raises Shopify Price Target",
@@ -16497,6 +16464,39 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Standard Regulation FD disclosure without actionable material catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T16:57:15+00:00",
+    "symbol": "UGA",
+    "source": "sec_8k",
+    "headline": "United States Gasoline Fund, LP 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1396878/000110465926141256/0001104659-26-141256-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard regulatory disclosure without specific material trade catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T16:57:15+00:00",
+    "symbol": "USL",
+    "source": "sec_8k",
+    "headline": "United States 12 Month Oil Fund, LP 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1405528/000110465926141255/0001104659-26-141255-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine Regulation FD disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T16:57:15+00:00",
+    "symbol": "UNG",
+    "source": "sec_8k",
+    "headline": "United States Natural Gas Fund, LP 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376227/000110465926141254/0001104659-26-141254-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine Regulation FD disclosure.",
     "why_not": "analyst: skip"
   }
 ]
