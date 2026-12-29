@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T16:48:00+00:00",
-    "symbol": "JOMA",
-    "source": "alpaca_news",
-    "headline": "John Mattson Initiates New Share Buyback Program",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fnvidia-avancerar-i-teknikledd-uppgang-2026-12-17",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Routine share buyback announcement.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T16:48:00+00:00",
     "symbol": "BILI.A",
     "source": "alpaca_news",
     "headline": "Pareto Securities raises target price for Bilia",
@@ -16497,6 +16486,17 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Already moved too much today.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T18:21:46+00:00",
+    "symbol": "INUV",
+    "source": "sec_8k",
+    "headline": "Inuvo, Inc. 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/0001654954-26-010873-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Lack of details on the definitive agreement in the summary.",
     "why_not": "analyst: skip"
   }
 ]
