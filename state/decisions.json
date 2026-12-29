@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-12-17T16:38:26+00:00",
-    "symbol": "ANOD.B",
-    "source": "alpaca_news",
-    "headline": "Addnode Group Subsidiary Secures Extended Archive Contract",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
-    "score": 0.5871,
-    "action": "buy",
-    "reason": "Subsidiary secured an extended archive contract from a government agency.",
-    "why_not": "score 0.59 below bar 0.62"
-  },
-  {
-    "at": "2026-12-17T16:48:00+00:00",
-    "symbol": "CEVI",
-    "source": "alpaca_news",
-    "headline": "CellaVision Announces Capital Markets Day for February 2027",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_d01a160c-0506-4127-829e-00935f15c377",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Distant future event, not actionable.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T16:48:00+00:00",
-    "symbol": "NCAB",
-    "source": "alpaca_news",
-    "headline": "NCAB Group Announces New Medium-Term Financial Targets",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_961b07fc-9a5b-4803-9ef4-1619dc2dacee",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Medium-term targets do not drive immediate short-term trading.",
-    "why_not": "analyst: skip"
-  },
-  {
     "at": "2026-12-17T16:48:00+00:00",
     "symbol": "ITAB",
     "source": "alpaca_news",
@@ -16498,5 +16465,38 @@
     "action": "buy",
     "reason": "Plug Power secured a new 15 MW electrolyzer supply agreement for a green hydrogen project.",
     "why_not": "score 0.61 below bar 0.62"
+  },
+  {
+    "at": "2026-12-29T18:03:17+00:00",
+    "symbol": "RYAAY",
+    "source": "alpaca_news",
+    "headline": "Ryanair Reports Over 214 Million Passengers in 2026",
+    "url": "https://www.marketscreener.com/news/ryanair-expects-214-million-passengers-in-fy26-ce7959d8d881fe21",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Annual passenger count is a lagging metric and already known.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T18:03:17+00:00",
+    "symbol": "AAL",
+    "source": "alpaca_news",
+    "headline": "Chile orders Anglo American to address leak residues at Los Bronces mine",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/britische-aktien-nach-langem-wochenende-kaum-veraendert-anglo-american-fallen-ce7959d8dd89f325",
+    "score": 0.1778,
+    "action": "skip",
+    "reason": "Regulatory remediation order is negative news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T18:03:17+00:00",
+    "symbol": "ROR",
+    "source": "alpaca_news",
+    "headline": "BNP Paribas SA Reduces Stake in Rotork plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9946459",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Institutional stake reduction below threshold is negative.",
+    "why_not": "analyst: skip"
   }
 ]
