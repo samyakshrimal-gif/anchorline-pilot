@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T17:06:30+00:00",
-    "symbol": "BURE",
-    "source": "alpaca_news",
-    "headline": "Bure Equity's Subsidiary Allgon to Acquire Hetronic for $100 Million",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_8ac48b14-a43e-440d-a68a-5713dd0f8bdb",
-    "score": 0.451,
-    "action": "skip",
-    "reason": "Acquisition by subsidiary is too small relative to parent holding.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:06:30+00:00",
     "symbol": "EXO",
     "source": "alpaca_news",
     "headline": "Exor Participates in Tekion's $150 Million Series C Funding Round",
@@ -16497,6 +16486,17 @@
     "score": 0.182,
     "action": "skip",
     "reason": "Single bourbon product addition is immaterial to Costco.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T19:44:56+00:00",
+    "symbol": "HAVAU",
+    "source": "sec_8k",
+    "headline": "Harvard Ave Acquisition Corp 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042460/000121390026133494/0001213900-26-133494-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague filing without material price-moving catalyst.",
     "why_not": "analyst: skip"
   }
 ]
