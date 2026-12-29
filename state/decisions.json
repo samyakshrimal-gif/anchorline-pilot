@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T16:09:40+00:00",
-    "symbol": "CVS",
-    "source": "alpaca_news",
-    "headline": "CVS Pharmacy Launches Exclusive Disney x Blockbuster Collectibles",
-    "url": "https://www.prnewswire.com/news-releases/blockbuster-is-back-the-magic-of-disney-meets-the-nostalgia-of-blockbuster-in-new-vhs-inspired-collectibles-from-pmi-302970234.html",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Minor retail partnership with Disney collectibles; lacks material financial impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T16:09:40+00:00",
     "symbol": "SCHW",
     "source": "alpaca_news",
     "headline": "Charles Schwab Reports Outage on Thinkorswim Desktop Platform",
@@ -16498,5 +16487,16 @@
     "action": "buy",
     "reason": "Eastnine secured a significant long-term lease extension through February 2037 with Telia for its Vilnius office property, providing strong revenue visibility.",
     "why_not": "score 0.61 below bar 0.62"
+  },
+  {
+    "at": "2026-12-29T16:47:42+00:00",
+    "symbol": "USO",
+    "source": "sec_8k",
+    "headline": "United States Oil Fund, LP 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1327068/000110465926141251/0001104659-26-141251-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard Regulation FD disclosure without actionable material catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
