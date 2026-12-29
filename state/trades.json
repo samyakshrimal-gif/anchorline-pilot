@@ -1628,7 +1628,7 @@
     "id": "T20261229-ONDS",
     "symbol": "ONDS",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-29",
     "entry_time": "2026-12-29T14:50:18+00:00",
     "qty": 763,
@@ -1660,6 +1660,11 @@
     "entry_filled_at": "2026-12-29T14:50:22.888576548Z",
     "cost": 3952.34,
     "last_price": 5.035,
-    "unrealised_pl": -110.635
+    "exit_price": 4.99,
+    "exit_reason": "stop-loss hit",
+    "exit_time": "2026-12-29T16:17:18.921400497Z",
+    "pnl": -144.97,
+    "pnl_pct": -3.668,
+    "learned": true
   }
 ]

@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
     "wins": 21.064499999999995,
-    "losses": 17.3465,
-    "trades": 37,
-    "pnl": 136.23,
+    "losses": 19.3465,
+    "trades": 38,
+    "pnl": -8.74,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -300,9 +300,17 @@
         "pnl_pct": 0.227,
         "trust_before": 0.541,
         "trust_after": 0.548
+      },
+      {
+        "at": "2026-12-29T16:25:16+00:00",
+        "trade_id": "T20261229-ONDS",
+        "symbol": "ONDS",
+        "pnl_pct": -3.668,
+        "trust_before": 0.548,
+        "trust_after": 0.521
       }
     ],
-    "trust": 0.548
+    "trust": 0.521
   },
   "sec_8k": {
     "wins": 2.2,
@@ -379,9 +387,9 @@
   },
   "alpaca_news:contract": {
     "wins": 8.9395,
-    "losses": 5.547000000000001,
-    "trades": 13,
-    "pnl": 355.86,
+    "losses": 7.547000000000001,
+    "trades": 14,
+    "pnl": 210.89,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -486,9 +494,17 @@
         "pnl_pct": 0.227,
         "trust_before": 0.6,
         "trust_after": 0.617
+      },
+      {
+        "at": "2026-12-29T16:25:16+00:00",
+        "trade_id": "T20261229-ONDS",
+        "symbol": "ONDS",
+        "pnl_pct": -3.668,
+        "trust_before": 0.617,
+        "trust_after": 0.542
       }
     ],
-    "trust": 0.617
+    "trust": 0.542
   },
   "alpaca_news:m&a": {
     "wins": 7.757,
