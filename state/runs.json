@@ -1,36 +1,5 @@
 [
   {
-    "at": "2026-12-18T17:39:22+00:00",
-    "et": "2026-12-18 12:39",
-    "dry_run": false,
-    "market_open": true,
-    "trading_day": true,
-    "news_raw": {
-      "alpaca_news": 12,
-      "unseen": 12,
-      "window_from": "2026-12-18T17:20:18+00:00"
-    },
-    "news_items": 12,
-    "decided_by": "llm",
-    "opened": [],
-    "equity": 100120.97,
-    "ok": true,
-    "llm": {
-      "calls": 13,
-      "failures": 0,
-      "prompt_tokens": 4113,
-      "completion_tokens": 3268,
-      "errors": [
-        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "discovered fallback models: ['gemini-3-flash-preview', 'gemini-3.1-flash-lite', 'gemini-3.1-flash-lite-preview']",
-        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-3-flash-preview: unparseable JSON {\n  \"decisions\": [\n    {\n      \"id\": \"alp-147667723\",\n      \"symbol\": \"POLN\",\n      \"action\": \"skip\""
-      ]
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-18T17:49:19+00:00",
     "et": "2026-12-18 12:49",
     "dry_run": false,
@@ -14562,6 +14531,33 @@
       "failures": 0,
       "prompt_tokens": 0,
       "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-29T19:07:36+00:00",
+    "et": "2026-12-29 14:07",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 40,
+      "unseen": 40,
+      "window_from": "2026-12-29T18:48:33+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 99987.45,
+    "ok": true,
+    "llm": {
+      "calls": 10,
+      "failures": 0,
+      "prompt_tokens": 5326,
+      "completion_tokens": 2400,
+      "errors": [
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
     },
     "log": []
   }
