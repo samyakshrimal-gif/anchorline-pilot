@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T16:48:00+00:00",
-    "symbol": "ITAB",
-    "source": "alpaca_news",
-    "headline": "Issue and repurchase of Class C shares under incentive program in ITAB Group",
-    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fuppgifter-volvo-cars-problem-med-ex60-storre-an-tidigare-kant-2026-12-17",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Routine incentive program share issue.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T16:48:00+00:00",
     "symbol": "JOMA",
     "source": "alpaca_news",
     "headline": "John Mattson Initiates New Share Buyback Program",
@@ -16497,6 +16486,17 @@
     "score": 0.1858,
     "action": "skip",
     "reason": "Institutional stake reduction below threshold is negative.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T18:12:26+00:00",
+    "symbol": "QNME",
+    "source": "sec_8k",
+    "headline": "Quanome Technologies, Inc. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/0001213900-26-133423-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Already moved too much today.",
     "why_not": "analyst: skip"
   }
 ]
