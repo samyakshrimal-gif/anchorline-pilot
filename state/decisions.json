@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T14:50:27+00:00",
-    "symbol": "TER",
-    "source": "alpaca_news",
-    "headline": "Susquehanna Adjusts Teradyne Price Target to $500 From $550",
-    "url": "https://www.marketscreener.com/news/susquehanna-adjusts-teradyne-price-target-to-500-from-550-ce7850ddd981f122",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "No recognised catalyst pattern.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T14:50:27+00:00",
     "symbol": "HIG",
     "source": "alpaca_news",
     "headline": "Jefferies Adjusts Price Target on The Hartford",
@@ -16497,6 +16486,17 @@
     "score": 0.1868,
     "action": "skip",
     "reason": "Drone demonstration is promotional and immaterial.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-29T15:18:55+00:00",
+    "symbol": "NXNT",
+    "source": "sec_8k",
+    "headline": "Nexscient, Inc. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1976663/000147793226007783/0001477932-26-007783-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Unregistered sales of equity securities is dilutive and generally not bullish.",
     "why_not": "analyst: skip"
   }
 ]
