@@ -1623,5 +1623,41 @@
     "pnl": 8.84,
     "pnl_pct": 0.227,
     "learned": true
+  },
+  {
+    "id": "T20261229-ONDS",
+    "symbol": "ONDS",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-29",
+    "entry_time": "2026-12-29T14:50:18+00:00",
+    "qty": 763,
+    "entry_price": 5.18,
+    "planned_cost": 3963.79,
+    "take_profit": 5.56,
+    "stop_loss": 4.99,
+    "score": 0.659,
+    "conviction": 0.7,
+    "source_trust": 0.583,
+    "event_type": "contract",
+    "decided_by": "llm",
+    "reason": "Ondas secured a significant $15 million follow-on order for its IRONWAVE systems, which is material new business that can drive the stock higher.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Ondas Secures $15 Million Follow-On Order for IRONWAVE Systems",
+      "url": "https://www.morningstar.com/news/accesswire/1566078msn/ondas-secures-15-million-follow-on-order-for-combat-proven-ironwave",
+      "published": "2026-12-29T14:32:00Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "c8be8104-0106-4966-b53b-e326e420a882",
+    "entry_filled_at": "2026-12-29T14:50:22.888576548Z",
+    "cost": 3952.34
   }
 ]
