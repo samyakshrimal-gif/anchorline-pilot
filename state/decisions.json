@@ -1,127 +1,6 @@
 [
   {
     "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "CMPS",
-    "source": "alpaca_news",
-    "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
-    "url": "https://www.marketscreener.com/news/compass-pathways-plans-to-donate-comp360-to-va-for-veterans-if-fda-approved-ce7850ddd98ff220",
-    "score": 0.3729,
-    "action": "skip",
-    "reason": "Contingent on future FDA approval; move already exceeds 8%.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "AON",
-    "source": "alpaca_news",
-    "headline": "Aon Advises Enlight on Acquisition of EEF",
-    "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612170600PRIMZONEFULLFEED9897889",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Acting as an advisor rather than principal.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "AMS",
-    "source": "alpaca_news",
-    "headline": "Form 8.3 Disclosure by CGWL Regarding Advanced Medical Solutions Group plc",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422392/0/en/form-8-3-advanced-medical-solutions-group-plc-15-12-2026-cgwl.html",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Routine regulatory shareholding disclosure.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "RPI",
-    "source": "alpaca_news",
-    "headline": "Raspberry Pi Shares Rise Amid Tech Sector Optimism",
-    "url": "https://tnonline.uol.com.br/noticias/economia/bolsas-da-europa-fecham-em-alta-com-recuperacao-de-tecnologia-e-decisoes-do-bce-e-boe-1183147",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "General sector rally recap rather than company-specific catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "BYIT",
-    "source": "alpaca_news",
-    "headline": "Warburtons Deploys ControlUp ONE Platform Supplied by Bytes",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422402/0/en/warburtons-selects-controlup-one-to-simplify-it-operations-and-drive-digital-workspace-automation.html",
-    "score": 0.3921,
-    "action": "skip",
-    "reason": "Reseller partnership deployment; revenue materiality unclear.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "ARQQ",
-    "source": "alpaca_news",
-    "headline": "Arqit Quantum Inc. Announces Fiscal Year 2026 Financial Results",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423474/0/en/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026.html",
-    "score": 0.3729,
-    "action": "skip",
-    "reason": "Annual revenue remains very low ($990k) despite doubling.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "SSPG",
-    "source": "alpaca_news",
-    "headline": "SSP Group plc: PDMR Dealing Notification",
-    "url": "https://www.investegate.co.uk/announcement/rns/ssp-group--sspg/director-pdmr-shareholding/9931411",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine insider share purchase.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "ELIX",
-    "source": "alpaca_news",
-    "headline": "Elixirr International plc Offer Period and Regulatory Dispensations",
-    "url": "https://www.ticker.app/news/rns/2026-12-16/Disclosure-Table/6185H",
-    "score": 0.256,
-    "action": "skip",
-    "reason": "Regulatory dispensation during an offer period is not a definitive deal.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "FGP",
-    "source": "alpaca_news",
-    "headline": "FirstGroup plc Announces Appointment of CFO Ryan Mangold to MJ Gleeson plc Board",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70410678-firstgroup-plc-director-declaration-008.htm",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine external board appointment for an executive.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "FSG",
-    "source": "alpaca_news",
-    "headline": "Foresight VCT PLC Announces Transaction in Own Securities",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423808/0/en/transaction-in-own-shares.html",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Routine share buyback and cancellation for a VCT fund.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "PBEE",
-    "source": "alpaca_news",
-    "headline": "PensionBee Appoints Nicole DeFusco as Chief Marketing Officer U.S.",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423575/0/en/pensionbee-appoints-nicole-defusco-as-chief-marketing-officer-us.html",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine marketing officer appointment.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
     "symbol": "HTG",
     "source": "alpaca_news",
     "headline": "Hunting PLC Announces Share Buyback Results",
@@ -16498,5 +16377,126 @@
     "action": "skip",
     "reason": "Standard filing details lack immediate positive catalyst.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "TIETO",
+    "source": "alpaca_news",
+    "headline": "BlackRock Crosses Over 5% Stake Threshold in Tieto",
+    "url": "https://www.marketscreener.com/news/blackrock-crosses-over-5-stake-threshold-in-tieto-ce7959d8de8dfe20",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Passive institutional stake disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "SPCX",
+    "source": "alpaca_news",
+    "headline": "SpaceX Reportedly Used Anthropic AI Models to Train Grok",
+    "url": "https://www.marketscreener.com/news/spacex-covertly-used-anthropic-ai-models-to-train-grok-ce7959d8d180f22c",
+    "score": 0.247,
+    "action": "skip",
+    "reason": "Unconfirmed industry report.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "KESKOB",
+    "source": "alpaca_news",
+    "headline": "Kesko Updates Sustainability Strategy with Focus on Value Chain",
+    "url": "https://esgnews.com/kesko-sustainability-strategy-value-chain/",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Routine sustainability strategy update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "MFC",
+    "source": "alpaca_news",
+    "headline": "Manulife Investments Announces 2026 Annual Reinvested Distributions for ETFs and Mutual Funds",
+    "url": "https://www.newswire.ca/news-releases/manulife-investments-announces-final-reinvested-capital-gains-distributions-for-manulife-exchange-traded-funds-and-etf-series-of-manulife-funds-891374378.html",
+    "score": 0.2508,
+    "action": "skip",
+    "reason": "Routine ETF distribution announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "META",
+    "source": "alpaca_news",
+    "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+    "url": "https://www.barchart.com/story/news/9480319/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Executive apology for private remarks.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "BNS",
+    "source": "alpaca_news",
+    "headline": "Dynamic Announces Final Year-End Reinvested Distributions for Active ETFs",
+    "url": "https://www.newswire.ca/fr/news-releases/dynamique-annonce-les-montants-finaux-des-distributions-reinvesties-de-fin-d-annee-des-fnb-actifs-dynamique-et-de-la-serie-fnb-801650793.html",
+    "score": 0.2508,
+    "action": "skip",
+    "reason": "Routine ETF distribution announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "HUM",
+    "source": "alpaca_news",
+    "headline": "Humana Faces Ongoing Class Action Litigation Over Website Tracking Practices",
+    "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Litigation news is negative.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "CI",
+    "source": "alpaca_news",
+    "headline": "Cigna Faces Ongoing Class Action Lawsuit Over Data Privacy Allegations",
+    "url": "https://insurancenewsnet.com/oarticle/suits-showing-health-insurance-portal-may-not-be-so-private",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Lawsuit updates are negative.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "2222",
+    "source": "alpaca_news",
+    "headline": "Reported Strike on Tanker at Jazan Refinery",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/oil-prices-retreat-despite-fresh-houthi-strikes-1036856256",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Bad news (attacks) is always skip for long-only strategy.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "MOJO",
+    "source": "sec_8k",
+    "headline": "EQUATOR Beverage Co 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1414953/000157587226000870/0001575872-26-000870-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard Regulation FD disclosure lacks specific material trading catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:04:47+00:00",
+    "symbol": "HUH1V",
+    "source": "alpaca_news",
+    "headline": "Huhtam\u00e4ki Oyj to Acquire Grupo Celulosas Moldeadas",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261230hs27816/huhtamaki-expands-european-molded-fiber-footprint-with-the-acquisition-of-grupo-celulosas-moldeadas",
+    "score": 0.6604,
+    "action": "buy",
+    "reason": "Huhtam\u00e4ki agreed to acquire Grupo Celulosas Moldeadas, expanding its fiber packaging business.",
+    "why_not": "not a tradable listed US stock"
   }
 ]

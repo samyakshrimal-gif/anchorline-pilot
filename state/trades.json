@@ -1702,8 +1702,8 @@
     "entry_order_id": "a83e11c5-d3a8-4b27-89db-61dd143fdab9",
     "entry_filled_at": "2026-12-30T14:54:11.849035244Z",
     "cost": 3862.6,
-    "last_price": 108.56,
-    "unrealised_pl": -63.0
+    "last_price": 108.78,
+    "unrealised_pl": -55.3
   },
   {
     "id": "T20261230-KTOS",
@@ -1740,7 +1740,43 @@
     "entry_order_id": "b4292e38-ad5c-477d-af91-dd9d2e90db02",
     "entry_filled_at": "2026-12-30T14:54:14.984432082Z",
     "cost": 3901.04,
-    "last_price": 32.31,
-    "unrealised_pl": 8.47
+    "last_price": 32.19,
+    "unrealised_pl": -6.05
+  },
+  {
+    "id": "T20261230-PG",
+    "symbol": "PG",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-30",
+    "entry_time": "2026-12-30T16:04:46+00:00",
+    "qty": 22,
+    "entry_price": 174.81,
+    "planned_cost": 3844.39,
+    "take_profit": 186.98,
+    "stop_loss": 167.76,
+    "score": 0.6929,
+    "conviction": 0.75,
+    "source_trust": 0.587,
+    "event_type": "m&a",
+    "decided_by": "llm",
+    "reason": "Procter & Gamble acquired skincare brand Drmtlgy to strengthen its beauty portfolio, a positive growth catalyst.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Procter & Gamble Acquires Skincare Brand Drmtlgy",
+      "url": "https://www.milanofinanza.it/fashion/procter-gamble-rileva-la-label-di-skincare-drmtlgy-202612301137257872",
+      "published": "2026-12-30T16:02:26Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "889b198f-8c8c-476b-9b02-0735798e3578",
+    "entry_filled_at": "2026-12-30T16:04:46.721071359Z",
+    "cost": 3845.82
   }
 ]
