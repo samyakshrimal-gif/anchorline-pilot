@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-20T00:48:38+00:00",
-    "et": "2026-12-19 19:48",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": false,
-    "equity": 100114.6,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-20T01:17:50+00:00",
     "et": "2026-12-19 20:17",
     "dry_run": false,
@@ -14707,6 +14691,36 @@
       "failures": 0,
       "prompt_tokens": 0,
       "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-30T19:06:20+00:00",
+    "et": "2026-12-30 14:06",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 40,
+      "unseen": 40,
+      "window_from": "2026-12-30T18:47:18+00:00"
+    },
+    "news_items": 30,
+    "decided_by": "llm",
+    "opened": [
+      "HUT"
+    ],
+    "equity": 99835.41,
+    "ok": true,
+    "llm": {
+      "calls": 11,
+      "failures": 0,
+      "prompt_tokens": 5293,
+      "completion_tokens": 2497,
+      "errors": [
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
+        "gemini-flash-lite-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u"
+      ]
     },
     "log": []
   }
