@@ -1,61 +1,6 @@
 [
   {
     "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "ATRL",
-    "source": "alpaca_news",
-    "headline": "AtkinsR\u00e9alis Welcomes B.C. Instruments as New 'Canadians for CANDU' Ambassador",
-    "url": "https://www.newswire.ca/news-releases/atkinsrealis-welcomes-b-c-instruments-as-new-canadians-for-candu-ambassador-820674449.html",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Campaign ambassador appointment is not material.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "CRC",
-    "source": "alpaca_news",
-    "headline": "UBS Adjusts California Resources Price Target to $56 From $61, Maintains Buy Rating",
-    "url": "https://www.marketscreener.com/news/ubs-adjusts-california-resources-price-target-to-56-from-61-maintains-buy-rating-ce7850dddb8cf323",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target change.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "HIMS",
-    "source": "alpaca_news",
-    "headline": "Hims & Hers Integrates Apple Health App for Weight Loss Users",
-    "url": "https://www.moomoo.com/hant/news/post/1007915404",
-    "score": 0.5679,
-    "action": "skip",
-    "reason": "Sanity check overrode buy (reason describes bad news): Integration with Apple Health app enhances weight loss user experience and platform reach.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "TRLV",
-    "source": "alpaca_news",
-    "headline": "Trulieve Cannabis Corp. Named in Federal Litigation Regarding Industry Regulatory and Commercial Practices",
-    "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/mmj-big-marijuanas-legalization-victory-could-become-a-rico-and-product-lia-1555094",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Bad news / litigation is always skip.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "AXSM",
-    "source": "alpaca_news",
-    "headline": "RBC Analyst Notes Attractive Entry Point for Axsome Therapeutics Following Stock Decline",
-    "url": "https://www.marketscreener.com/news/axsome-therapeutics-recent-stock-slump-offers-an-attractive-entry-point-rbc-says-ce7850ddda81f327",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst commentary.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
     "symbol": "RPM",
     "source": "alpaca_news",
     "headline": "UBS Adjusts Price Target on RPM International to $126 From $128, Keeps Buy Rating",
@@ -16498,5 +16443,60 @@
     "action": "buy",
     "reason": "TGS secured a new ocean bottom node seismic contract in Latin America.",
     "why_not": "score 0.61 below bar 0.62"
+  },
+  {
+    "at": "2026-12-30T17:11:55+00:00",
+    "symbol": "BAER",
+    "source": "alpaca_news",
+    "headline": "Julius Baer Settles Long-Standing Madoff-Related Legal Dispute",
+    "url": "https://www.newsmax.com/finance/streettalk/julius-baer-bernie-madoff-clients/2026/12/30/id/1281135/",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Legal settlement/bad news is skip",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:11:55+00:00",
+    "symbol": "STLA",
+    "source": "alpaca_news",
+    "headline": "Stellantis to Sell 49% Stake in Battery Manufacturing JV to Samsung SDI",
+    "url": "https://www.marketscreener.com/news/stellantis-to-sell-49-stake-in-battery-manufacturing-jv-to-samsung-sdi-ce7959d8df8cf72c",
+    "score": 0.2704,
+    "action": "skip",
+    "reason": "Asset sale does not clearly drive immediate upward price action.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:11:55+00:00",
+    "symbol": "KER",
+    "source": "alpaca_news",
+    "headline": "Kering and Gucci Face Backlash Following Leaked Executive Comments",
+    "url": "https://www.newsmax.com/world/globaltalk/gucci-fashion-backlash-kering/2026/12/30/id/1281113/",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Negative backlash is skip",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:11:55+00:00",
+    "symbol": "EBK",
+    "source": "alpaca_news",
+    "headline": "EnBW Energie Baden-W\u00fcrttemberg AG Instrument Deletion from XETRA",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70492196-xetr-deletion-of-instruments-from-xetra-30-12-2026-029.htm",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Instrument deletion from exchange.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:11:55+00:00",
+    "symbol": "CCH",
+    "source": "alpaca_news",
+    "headline": "Coca-Cola HBC Unit Completes Bond Buyback and Secures Debt Amendment Approval",
+    "url": "https://www.euro2day.gr/news/enterprises/article/2387021/cocacola-hbc-epanagorazei-omologa-6824-ekat-kai-al.html",
+    "score": 0.3158,
+    "action": "skip",
+    "reason": "Routine debt management and bond buyback lacks strong near-term catalyst.",
+    "why_not": "analyst: skip"
   }
 ]
