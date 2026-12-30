@@ -1,127 +1,6 @@
 [
   {
     "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "BEP.UN",
-    "source": "alpaca_news",
-    "headline": "Brookfield Provides $400 Million GPU-Backed Credit Line to Sharon AI",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/sharon-ai-erhaelt-von-brookfield-eine-mit-gpus-besicherte-kreditlinie-ueber-400-mio-usd-ce7850d2d98ffe21",
-    "score": 0.3371,
-    "action": "skip",
-    "reason": "Credit facility extension to Sharon AI.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "BKD",
-    "source": "alpaca_news",
-    "headline": "BofA Securities Adjusts Brookdale Senior Living Price Target",
-    "url": "https://www.moomoo.com/hans/news/post/1008054885",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target reduction.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "ED",
-    "source": "alpaca_news",
-    "headline": "Mizuho Adjusts Price Target on Consolidated Edison to $117 From $124",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-consolidated-edison-to-117-from-124-ce7850d2d881f022",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target reduction.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "GEN",
-    "source": "alpaca_news",
-    "headline": "Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38",
-    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-gen-digital-to-39-from-38-ce7850d2d888f125",
-    "score": 0.392,
-    "action": "skip",
-    "reason": "Analyst price target increase.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "MGM",
-    "source": "alpaca_news",
-    "headline": "Macquarie Adjusts Price Target on MGM Resorts International to $44 From $46",
-    "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-mgm-resorts-international-to-44-from-46-ce7850d2d88af126",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target reduction.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "SHW",
-    "source": "alpaca_news",
-    "headline": "Citigroup Adjusts Price Target on Sherwin-Williams to $410 From $370",
-    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-sherwin-williams-to-410-from-370-ce7850d2d888ff24",
-    "score": 0.392,
-    "action": "skip",
-    "reason": "Analyst price target increase.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "ARE",
-    "source": "alpaca_news",
-    "headline": "Voyageur Services and Aecon Announce Indigenous-Led Partnership",
-    "url": "https://www.einnews.com/pr_news/963311810/voyageur-services-and-aecon-form-indigenous-led-partnership-for-integrated-solutions-for-civil-energy-defence-projects",
-    "score": 0.2071,
-    "action": "skip",
-    "reason": "Partnership announcement involves Aecon, symbol ARE mismatch.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "SPG",
-    "source": "alpaca_news",
-    "headline": "Piper Sandler Adjusts Simon Property Price Target to $262 From $254",
-    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-simon-property-price-target-to-262-from-254-ce7850d2d888ff2d",
-    "score": 0.392,
-    "action": "skip",
-    "reason": "Analyst price target increase.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "CP",
-    "source": "alpaca_news",
-    "headline": "Government of Canada Announces Investment in CentrePort Canada Rail Infrastructure",
-    "url": "https://www.newswire.ca/news-releases/the-government-of-canada-invests-74-5-million-to-support-trade-diversification-and-unlock-private-sector-investments-829525391.html",
-    "score": 0.262,
-    "action": "skip",
-    "reason": "General rail infrastructure funding lacks immediate material impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "MMS",
-    "source": "alpaca_news",
-    "headline": "Maximus Inc. Appoints Kevin Robbins to Board of Directors",
-    "url": "https://www.businesswire.com/newsroom",
-    "score": 0.262,
-    "action": "skip",
-    "reason": "Routine board member appointment is not price-moving.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "EXPE",
-    "source": "alpaca_news",
-    "headline": "Wells Fargo and Citic Securities Adjust Expedia Group Price Targets",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-expedia-group-price-target-to-247-from-278-ce7850d2d888f427",
-    "score": 0.327,
-    "action": "skip",
-    "reason": "Routine analyst price target adjustments without clear catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
     "symbol": "VVV",
     "source": "alpaca_news",
     "headline": "Valvoline Inc. Named One of America's Most Responsible Companies for 2027 by Newsweek",
@@ -16497,6 +16376,127 @@
     "score": 0.1824,
     "action": "skip",
     "reason": "Routine lock-up extension for a portfolio holding.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "GRVE",
+    "source": "sec_8k",
+    "headline": "GROOVE BOTANICALS INC. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/918573/000147793226007829/0001477932-26-007829-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine regulatory filing without specific positive catalysts.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "ICE",
+    "source": "alpaca_news",
+    "headline": "ICE U.S. Dollar Index Reaches 22-Month High",
+    "url": "https://www.moomoo.com/news/post/1008852996/dollar-gains-on-euro-and-pound-boosting-ice-index-to",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Macro index level news, not a direct corporate catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "CMS",
+    "source": "alpaca_news",
+    "headline": "CMS Energy Corporation Declares Dividends on Preferred Stock and Junior Subordinated Notes",
+    "url": "https://www.moomoo.com/hant/news/post/1008791307/cms-energy-corp-4-200-dep-shs-rep-1-1000",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Routine scheduled dividend declaration.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "GWO",
+    "source": "alpaca_news",
+    "headline": "Great-West Lifeco Inc. Announces Interest Rate Reset for Limited Recourse Capital Notes",
+    "url": "https://www.newswire.ca/news-releases/great-west-announces-interest-rate-reset-on-limited-recourse-capital-notes-series-1-814162210.html",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Interest rate reset for existing notes, not a primary growth catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "BNS",
+    "source": "alpaca_news",
+    "headline": "Scotia Global Asset Management Announces Final Year-End Reinvested Distributions for Scotia ETFs",
+    "url": "https://www.newswire.ca/news-releases/scotia-global-asset-management-announces-final-year-end-reinvested-distributions-for-the-scotia-etfs-820587747.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine year-end ETF distributions.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "IVZ",
+    "source": "alpaca_news",
+    "headline": "Invesco Ltd. Reduces Holding in Coca-Cola Europacific Partners",
+    "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-europacific-partners-di---ccep/holding-s-in-company/9948835",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Standard ownership stake disclosure below threshold.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "BEN",
+    "source": "alpaca_news",
+    "headline": "Franklin Templeton Canada Announces Final December 2026 ETF Cash and Reinvested Distributions",
+    "url": "https://www.newswire.ca/news-releases/franklin-templeton-canada-announces-final-december-etf-cash-distributions-and-annual-reinvested-distributions-857756611.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine ETF cash and reinvested distributions.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "HIG",
+    "source": "alpaca_news",
+    "headline": "The Hartford Insurance Group (NYSE:HIG) Stock Downgraded by Weiss Ratings",
+    "url": "https://insurancenewsnet.com/oarticle/the-hartford-insurance-group-nysehig-stock-gets-downgrade-from-weiss-ratings",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Bad news / downgrade; system is long-only.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "GS",
+    "source": "alpaca_news",
+    "headline": "Goldman Sachs Acts as Exclusive Financial Advisor for Sharon AI Financing",
+    "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+    "score": 0.2054,
+    "action": "skip",
+    "reason": "Advisory role on external financing is immaterial for Goldman's near-term price.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "SHEL",
+    "source": "alpaca_news",
+    "headline": "Shell plc Announces Transaction in Own Shares",
+    "url": "https://www.morningstar.com/news/globe-newswire/1001330245/transaction-in-own-shares",
+    "score": 0.2508,
+    "action": "skip",
+    "reason": "Routine share buyback continuation.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:16:18+00:00",
+    "symbol": "CME",
+    "source": "alpaca_news",
+    "headline": "US District Court Rules Against CFTC in Case Involving CME Group",
+    "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/us-judge-blocks-kalshi-coinbase-stock-perpetuals/2499212",
+    "score": 0.3124,
+    "action": "skip",
+    "reason": "Legal victory involving a niche product may not move stock significantly short-term.",
     "why_not": "analyst: skip"
   }
 ]
