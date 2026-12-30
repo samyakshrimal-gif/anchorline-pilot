@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T17:16:59+00:00",
-    "symbol": "RHM",
-    "source": "alpaca_news",
-    "headline": "Rheinmetall Secures \u20ac1 Billion Artillery Ammunition Order from Bundeswehr",
-    "url": "https://www.marketscreener.com/news/rheinmetall-secures-1-07-billion-german-artillery-ammunition-contract-ce7850ddd88ff12d",
-    "score": 0.6846,
-    "action": "buy",
-    "reason": "Rheinmetall secured a major 1 billion euro artillery ammunition order from the German Bundeswehr.",
-    "why_not": "not a tradable listed US stock"
-  },
-  {
-    "at": "2026-12-17T17:16:59+00:00",
     "symbol": "TEMN",
     "source": "alpaca_news",
     "headline": "Temenos Secures Peruvian Financial Platform Yape as New Customer",
@@ -16497,6 +16486,17 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Filing involves unregistered equity sales and definitive agreements, not a clear positive catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T15:24:11+00:00",
+    "symbol": "NUVR",
+    "source": "sec_8k",
+    "headline": "Nuvera Communications, Inc. 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/71557/000143774926040870/0001437749-26-040870-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine executive departure without immediate clear positive catalyst for price increase.",
     "why_not": "analyst: skip"
   }
 ]
