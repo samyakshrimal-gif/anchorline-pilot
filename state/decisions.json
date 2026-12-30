@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "PIPR",
-    "source": "alpaca_news",
-    "headline": "Piper Sandler Adjusts UnitedHealth Group Price Target",
-    "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-unitedhealth-price-target-to-507-from-504-ce7850ddda8cf324",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target adjustments are not actionable.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
     "symbol": "FLY",
     "source": "alpaca_news",
     "headline": "Morgan Stanley Adjusts Firefly Aerospace Price Target to $26",
@@ -16497,6 +16486,17 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Unregistered equity sales dilute shareholders.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:52:15+00:00",
+    "symbol": "CHPGR",
+    "source": "sec_8k",
+    "headline": "ChampionsGate Acquisition Corp 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026133916/0001213900-26-133916-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine filing with no actionable material catalyst.",
     "why_not": "analyst: skip"
   }
 ]
