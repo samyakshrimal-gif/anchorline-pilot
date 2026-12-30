@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-17T18:30:25+00:00",
-    "symbol": "SUNE",
-    "source": "sec_8k",
-    "headline": "SUNation Energy, Inc. 8-K: Other events",
-    "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
-    "score": 0.1925,
-    "action": "skip",
-    "reason": "Vague 8-K filing without material details for a short-term trade.",
-    "why_not": "analyst: skip"
-  },
-  {
     "at": "2026-12-17T19:07:13+00:00",
     "symbol": "PIPR",
     "source": "alpaca_news",
@@ -16498,5 +16487,16 @@
     "action": "buy",
     "reason": "Formycon signed an exclusive European commercialization licensing agreement for biosimilar FYB206.",
     "why_not": "score 0.58 below bar 0.62"
+  },
+  {
+    "at": "2026-12-30T16:42:56+00:00",
+    "symbol": "EFOI",
+    "source": "sec_8k",
+    "headline": "ENERGY FOCUS, INC/DE 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Unregistered equity sales dilute shareholders.",
+    "why_not": "analyst: skip"
   }
 ]
