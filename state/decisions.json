@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "LUN",
-    "source": "alpaca_news",
-    "headline": "Aff\u00e4rsv\u00e4rlden Portfolio Adds Lundin Mining as New Holding",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Frekordkvartal-for-micron-okar-aterkopen-med-36-miljarder-2026-12-18",
-    "score": 0.262,
-    "action": "skip",
-    "reason": "Publication portfolio addition lacks material market impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
     "symbol": "DK",
     "source": "alpaca_news",
     "headline": "Mizuho Securities Upgrades Delek US to Outperform",
@@ -16497,6 +16486,17 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Management departure does not justify a long trade.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:34:58+00:00",
+    "symbol": "NU",
+    "source": "alpaca_news",
+    "headline": "Nu Holdings Insider Executes Stock Sale",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/nu-holdings-insider-verkaufte-laut-aktueller-sec-mitteilung-aktien-im-wert-von-3-363-mio-usd-ce7959d8df80fe26",
+    "score": 0.1789,
+    "action": "skip",
+    "reason": "Insider selling is negative and this system only goes long.",
     "why_not": "analyst: skip"
   }
 ]
