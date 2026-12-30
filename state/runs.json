@@ -1,28 +1,5 @@
 [
   {
-    "at": "2026-12-19T11:07:51+00:00",
-    "et": "2026-12-19 06:07",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": false,
-    "emails": 1,
-    "emails_seen": [
-      {
-        "from": "other@mail.alpaca.markets",
-        "handled": "broker trade notification: logged, no action needed"
-      }
-    ],
-    "equity": 100114.6,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-19T11:38:37+00:00",
     "et": "2026-12-19 06:38",
     "dry_run": false,
@@ -14466,6 +14443,22 @@
     "et": "2026-12-30 09:23",
     "dry_run": false,
     "market_open": false,
+    "trading_day": true,
+    "equity": 99987.36,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-30T14:32:20+00:00",
+    "et": "2026-12-30 09:32",
+    "dry_run": false,
+    "market_open": true,
     "trading_day": true,
     "equity": 99987.36,
     "ok": true,
