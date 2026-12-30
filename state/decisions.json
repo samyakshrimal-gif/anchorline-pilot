@@ -1,127 +1,6 @@
 [
   {
     "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "RPM",
-    "source": "alpaca_news",
-    "headline": "UBS Adjusts Price Target on RPM International to $126 From $128, Keeps Buy Rating",
-    "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-rpm-international-to-126-from-128-keeps-buy-rating-ce7850dddb8cf225",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target adjustment.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "FMCC",
-    "source": "alpaca_news",
-    "headline": "Freddie Mac Releases Weekly Primary Mortgage Market Survey Results",
-    "url": "https://www.otcmarkets.com/stock/FMCC/news/Mortgage-Rates-Fall-to-715?id=545758",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "General market survey report.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "MGM",
-    "source": "alpaca_news",
-    "headline": "Wells Fargo Adjusts MGM Resorts International Price Target",
-    "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-mgm-resorts-international-price-target-to-27-from-28-ce7850ddd889f125",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target cut.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "PLUS",
-    "source": "alpaca_news",
-    "headline": "Analyst Maintains Price Target for ePlus Inc.",
-    "url": "https://www.voxmarkets.com/articles/sidoti-company-looking-forward-to-next-year-we-expect-enterprise-ai-adoption-will-be-a-growing-tailwind-for-plus-in-2027-maintain-117-price-target",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst report maintaining price target.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "ALMR",
-    "source": "alpaca_news",
-    "headline": "Global Alzheimer's Platform Foundation Welcomes AbbVie to Bio-Hermes-002 Study",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423573/0/en/global-alzheimer-s-platform-foundation-welcomes-abbvie-to-bio-hermes-002-expanding-biomarker-study-partnership.html",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Move already exceeds 8% threshold.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "SHAK",
-    "source": "alpaca_news",
-    "headline": "Piper Sandler Initiates Coverage of Shake Shack Inc.",
-    "url": "https://www.moomoo.com/hans/news/flash/1007905919/shake-shack-inc-piper-sandler-initiates-coverage-with-overweight-rating",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst coverage initiations are not primary corporate events.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "DIR.UN",
-    "source": "alpaca_news",
-    "headline": "Dream Industrial REIT Announces Non-Cash Special Distribution",
-    "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Non-cash special distribution payable in additional units.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "LMND",
-    "source": "alpaca_news",
-    "headline": "Lemonade Utilizes Pi Security Platform for Product Security",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423768/0/en/pi-security-leads-the-way-in-shaping-a-new-market-category-agentic-product-security-platforms-apsp.html",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine security platform integration.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "CBU",
-    "source": "alpaca_news",
-    "headline": "Community Financial System Announces Fourth Quarter and Full Year 2026 Earnings Conference Call",
-    "url": "https://natlawreview.com/press-releases/community-financial-system-announces-fourth-quarter-and-full-year-2026",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Earnings call scheduling notice.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "KD",
-    "source": "alpaca_news",
-    "headline": "Kyndryl Adopts Autonomous Enterprise Capabilities to Advance Agentic AI",
-    "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23358/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine operational software integration.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "ALLY",
-    "source": "alpaca_news",
-    "headline": "Ally Financial Schedules Release of Fourth Quarter and Full Year 2026 Financial Results",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fhemliga-klubben-for-cyberforsvar-svenska-bolag-lamnas-utanfor-2026-12-17",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Earnings release scheduling notice.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
     "symbol": "ALRM",
     "source": "alpaca_news",
     "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX Program in Collaboration with EnergyHub",
@@ -16498,5 +16377,126 @@
     "action": "skip",
     "reason": "Routine debt management and bond buyback lacks strong near-term catalyst.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "EVOK",
+    "source": "alpaca_news",
+    "headline": "Trading in evoke plc Shares Temporarily Suspended",
+    "url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/suspension-evoke-plc/9948168",
+    "score": 0.1778,
+    "action": "skip",
+    "reason": "Trading suspended.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "CAML",
+    "source": "alpaca_news",
+    "headline": "Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC",
+    "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Major holding disclosure following acquisition.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "KMR",
+    "source": "alpaca_news",
+    "headline": "Kenmare Resources plc: Exempt Principal Trader Disclosure",
+    "url": "https://www.investegate.co.uk/announcement/rns/kenmare-resources-cdi---kmr/form-38-5a-kenmare-resources-plc-/9948570",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine principal trader disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "BYIT",
+    "source": "alpaca_news",
+    "headline": "Camissa Asset Management Reduces Stake in Bytes Technology Group plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/bytes-technology-group--byit/holding-s-in-company/9948956",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Stake reduction by institutional holder.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "VSVS",
+    "source": "alpaca_news",
+    "headline": "Public Opening Position Disclosure by Man Group PLC regarding Vesuvius plc",
+    "url": "https://www.globenewswire.com/news-release/2026/12/29/3427921/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine public opening position disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "VSVS",
+    "source": "alpaca_news",
+    "headline": "Aberforth Partners LLP Form 8.3 Disclosure regarding Vesuvius plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-aktien/vesuvius-plc.htm",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine position disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "CREI",
+    "source": "alpaca_news",
+    "headline": "Custodian Property Income REIT plc Announces Share Buyback",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70489095-custodian-property-income-reit-plc-share-buyback-015.htm",
+    "score": 0.1858,
+    "action": "skip",
+    "reason": "Routine share buyback transaction.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "PTSB",
+    "source": "alpaca_news",
+    "headline": "The Vanguard Group, Inc. Files Form 8.3 Disclosure for Permanent TSB Group Holdings plc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-permanent-tsb-group-holdings-plc-1036856434",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "BCS",
+    "source": "alpaca_news",
+    "headline": "Barclays PLC Increases Stake in Changfeng Pharmaceutical",
+    "url": "https://www.moomoo.com/hans/news/post/1008851907",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Stake increase in another firm.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "BOWL",
+    "source": "alpaca_news",
+    "headline": "BlackRock Increases Stake in Hollywood Bowl Group plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/hollywood-bowl-group--bowl/holding-s-in-company/9948969",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Minor institutional stake crossing a disclosure threshold does not drive immediate price upside.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:41:10+00:00",
+    "symbol": "LZM",
+    "source": "alpaca_news",
+    "headline": "Lifezone Metals Enters Binding Agreement to Sell 84% Stake in Tembo Nickel Project for $831 Million",
+    "url": "https://www.marketscreener.com/news/lifezone-metals-to-sell-tanzania-nickel-project-stake-for-831-million-shares-up-pre-bell-ce7959d8db81fe22",
+    "score": 0.6929,
+    "action": "buy",
+    "reason": "Lifezone Metals entered a binding agreement to sell an 84% stake in its Tembo Nickel project for $831 million, unlocking significant value.",
+    "why_not": "price 3.755 below minimum"
   }
 ]
