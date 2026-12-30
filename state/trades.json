@@ -1671,7 +1671,7 @@
     "id": "T20261230-NRG",
     "symbol": "NRG",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-30",
     "entry_time": "2026-12-30T14:54:11+00:00",
     "qty": 35,
@@ -1703,7 +1703,12 @@
     "entry_filled_at": "2026-12-30T14:54:11.849035244Z",
     "cost": 3862.6,
     "last_price": 106.67,
-    "unrealised_pl": -129.15
+    "exit_price": 106.37,
+    "exit_reason": "stop-loss hit",
+    "exit_time": "2026-12-30T19:23:35.812236708Z",
+    "pnl": -139.65,
+    "pnl_pct": -3.615,
+    "learned": true
   },
   {
     "id": "T20261230-KTOS",
@@ -1740,8 +1745,8 @@
     "entry_order_id": "b4292e38-ad5c-477d-af91-dd9d2e90db02",
     "entry_filled_at": "2026-12-30T14:54:14.984432082Z",
     "cost": 3901.04,
-    "last_price": 32.035,
-    "unrealised_pl": -24.805
+    "last_price": 31.9,
+    "unrealised_pl": -41.14
   },
   {
     "id": "T20261230-PG",
@@ -1778,8 +1783,8 @@
     "entry_order_id": "889b198f-8c8c-476b-9b02-0735798e3578",
     "entry_filled_at": "2026-12-30T16:04:46.721071359Z",
     "cost": 3845.82,
-    "last_price": 173.98,
-    "unrealised_pl": -18.26
+    "last_price": 173.985,
+    "unrealised_pl": -18.15
   },
   {
     "id": "T20261230-HUT",
@@ -1816,7 +1821,7 @@
     "entry_order_id": "726e637a-d75e-49bd-87df-6c619d7ddc0c",
     "entry_filled_at": "2026-12-30T19:06:57.933621771Z",
     "cost": 3937.54,
-    "last_price": 53.2,
-    "unrealised_pl": -0.74
+    "last_price": 52.965,
+    "unrealised_pl": -18.13
   }
 ]

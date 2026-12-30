@@ -1,28 +1,6 @@
 [
   {
     "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "VVV",
-    "source": "alpaca_news",
-    "headline": "Valvoline Inc. Named One of America's Most Responsible Companies for 2027 by Newsweek",
-    "url": "https://www.businesswire.com/newsroom/industry/automotive",
-    "score": 0.262,
-    "action": "skip",
-    "reason": "ESG award recognition is immaterial for short-term trading.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
-    "symbol": "BB",
-    "source": "alpaca_news",
-    "headline": "RBC Capital Markets Adjusts BlackBerry Price Target to $11",
-    "url": "https://www.marketscreener.com/news/rbc-capital-adjusts-price-target-on-blackberry-to-11-from-9-keeps-sector-perform-rating-ce7850d2d989fe26",
-    "score": 0.327,
-    "action": "skip",
-    "reason": "Already up over 15% and target is below current price.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T14:49:13+00:00",
     "symbol": "LUN",
     "source": "alpaca_news",
     "headline": "Aff\u00e4rsv\u00e4rlden Portfolio Adds Lundin Mining as New Holding",
@@ -16497,6 +16475,28 @@
     "score": 0.3124,
     "action": "skip",
     "reason": "Legal victory involving a niche product may not move stock significantly short-term.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:25:33+00:00",
+    "symbol": "EAIQ",
+    "source": "sec_8k",
+    "headline": "Eyeonix AIQ, Inc. 8-K: Entry into a material definitive agreement; Completion of acquisition or disposition of assets",
+    "url": "https://www.sec.gov/Archives/edgar/data/1807689/000117152026000366/0001171520-26-000366-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Microcap filing without clear positive catalysts for immediate short-term gain.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T19:25:33+00:00",
+    "symbol": "CPMD",
+    "source": "sec_8k",
+    "headline": "CANNAPHARMARX, INC. 8-K: Departure or appointment of directors or officers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081938/000168316826009817/0001683168-26-009817-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Management departure does not justify a long trade.",
     "why_not": "analyst: skip"
   }
 ]
