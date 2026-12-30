@@ -1666,5 +1666,77 @@
     "pnl": -144.97,
     "pnl_pct": -3.668,
     "learned": true
+  },
+  {
+    "id": "T20261230-NRG",
+    "symbol": "NRG",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-30",
+    "entry_time": "2026-12-30T14:54:11+00:00",
+    "qty": 35,
+    "entry_price": 110.36,
+    "planned_cost": 3881.85,
+    "take_profit": 118.67,
+    "stop_loss": 106.47,
+    "score": 0.7061,
+    "conviction": 0.8,
+    "source_trust": 0.532,
+    "event_type": "contract",
+    "decided_by": "llm",
+    "reason": "NRG signed a major 15-year power purchase agreement for AI data center load with a $3.2B natural gas plant investment.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "NRG Energy Announces Power Purchase Agreement and Development of 1.2 GW Natural Gas Plant in Texas",
+      "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+      "published": "2026-12-30T14:32:01Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "a83e11c5-d3a8-4b27-89db-61dd143fdab9",
+    "entry_filled_at": "2026-12-30T14:54:11.849035244Z",
+    "cost": 3862.6
+  },
+  {
+    "id": "T20261230-KTOS",
+    "symbol": "KTOS",
+    "side": "long",
+    "status": "open",
+    "entry_date": "2026-12-30",
+    "entry_time": "2026-12-30T14:54:12+00:00",
+    "qty": 121,
+    "entry_price": 32.24,
+    "planned_cost": 3936.13,
+    "take_profit": 34.81,
+    "stop_loss": 31.23,
+    "score": 0.6736,
+    "conviction": 0.75,
+    "source_trust": 0.532,
+    "event_type": "contract",
+    "decided_by": "llm",
+    "reason": "Kratos secured a substantial $84.6 million new contract order, providing a direct positive fundamental catalyst for the stock.",
+    "news": {
+      "source": "alpaca_news",
+      "publisher": "fiscal.ai",
+      "headline": "Kratos Defense & Security Solutions Receives $84.6 Million Order",
+      "url": "https://www.wallstreet-online.de/aktien/branche",
+      "published": "2026-12-30T14:31:53Z"
+    },
+    "supporting_news": [],
+    "rules_at_entry": {
+      "max_position_pct": 5.0,
+      "target_position_pct": 4.0,
+      "min_cash_pct": 10.0,
+      "max_hold_trading_days": 3
+    },
+    "entry_order_id": "b4292e38-ad5c-477d-af91-dd9d2e90db02",
+    "entry_filled_at": "2026-12-30T14:54:14.984432082Z",
+    "cost": 3901.04
   }
 ]
