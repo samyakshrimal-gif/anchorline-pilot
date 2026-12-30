@@ -1,94 +1,6 @@
 [
   {
     "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "FLY",
-    "source": "alpaca_news",
-    "headline": "Morgan Stanley Adjusts Firefly Aerospace Price Target to $26",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-firefly-aerospace-pt-to-26-from-37-maintains-equalweight-rating-ce7850ddda8af721",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Price target was lowered.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "JEF",
-    "source": "alpaca_news",
-    "headline": "Jefferies Adjusts Price Target for The Progressive Corporation",
-    "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-progressive-to-230-from-231-ce7850ddd88df320",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target adjustments are not actionable.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "JEF",
-    "source": "alpaca_news",
-    "headline": "Jefferies Adjusts Price Target for Arthur J. Gallagher & Co.",
-    "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-arthur-j-gallagher-price-target-to-327-from-319-ce7850ddd88df321",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Analyst price target adjustments are not actionable.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "SFM",
-    "source": "alpaca_news",
-    "headline": "Stiller's Soda Launches in Sprouts Farmers Market Stores",
-    "url": "https://www.bevnet.com/news/2026/distribution-stillers-does-sprouts-cwench-extends-u-s-footprint",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Minor product launch, unlikely to move stock significantly.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "GM",
-    "source": "alpaca_news",
-    "headline": "General Motors Expands Energy Pass Charging Network with Red E Sites",
-    "url": "https://www.marketscreener.com/news/general-motors-energy-pass-adds-red-e-fast-charging-sites-ce7850dddd88f121",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Minor network expansion, not materially impactful.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "TMUS",
-    "source": "alpaca_news",
-    "headline": "Morgan Stanley Adjusts T-Mobile US Price Target to $180 From $196",
-    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-t-mobile-us-price-target-to-180-from-196-ce7850ddda8cf424",
-    "score": 0.1779,
-    "action": "skip",
-    "reason": "Price target lowered.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "MH",
-    "source": "alpaca_news",
-    "headline": "McGraw Hill Announces Prepayment of $50 Million Term Loan Principal",
-    "url": "https://www.marketscreener.com/news/mcgraw-hill-reveals-prepayment-of-50-million-term-loan-principal-ce7850dddb81fe20",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Debt prepayment is standard capital management.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "EIF",
-    "source": "alpaca_news",
-    "headline": "Exchange Income Corporation Declares December Dividend",
-    "url": "https://www.marketscreener.com/news/exchange-income-declares-december-dividend-ce7850ddda8ff220",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine dividend declaration.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
     "symbol": "ATRL",
     "source": "alpaca_news",
     "headline": "AtkinsR\u00e9alis Welcomes B.C. Instruments as New 'Canadians for CANDU' Ambassador",
@@ -16498,5 +16410,93 @@
     "action": "skip",
     "reason": "Routine filing with no actionable material catalyst.",
     "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "TPRO",
+    "source": "alpaca_news",
+    "headline": "Technoprobe S.p.A. Corporate Reorganization and Analyst Rating Confirmation",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-technoprobe-equita-conferma-buy-202612301716013597",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Analyst ratings do not justify short-term trades.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "SBS",
+    "source": "alpaca_news",
+    "headline": "Sabesp Addresses Pipeline Leak Affecting Water Supply in S\u00e3o Paulo Metropolitan Region",
+    "url": "https://jornaldebarueri.com.br/cotidiano/vazamento-adutora-sabesp-barueri-regiao",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Pipeline leak is negative news; long-only system.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "SBS",
+    "source": "alpaca_news",
+    "headline": "S\u00e3o Paulo Government Establishes Task Force to Monitor Water Supply During New Year's Eve",
+    "url": "https://noticiasdaspraias.com/2026/12/30/sabesp-realiza-forca-tarefa-24-horas-por-dia-para-evitar-falta-de-agua-no-litoral-norte/",
+    "score": 0.1778,
+    "action": "skip",
+    "reason": "Task force response to a leak is operational, not a buy catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "HAG",
+    "source": "alpaca_news",
+    "headline": "DZ Bank Raises Price Target for HENSOLDT AG",
+    "url": "https://www.finanzen.ch/analyse/hensoldt-kaufen-1125684",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Analyst price target changes are not primary catalysts.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "PBR.A",
+    "source": "alpaca_news",
+    "headline": "Petrobras Updates Diversity Targets for Leadership Roles",
+    "url": "https://esgnews.com/petrobras-strengthens-dei-commitment/",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Diversity target updates do not drive short-term stock prices.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "PBR.A",
+    "source": "alpaca_news",
+    "headline": "Petrobras-led Mero Oil Field Reaches 800,000 Barrels Per Day Production",
+    "url": "https://www.bnamericas.com/en/news/output-at-brazils-mero-oil-field-tops-800000bd",
+    "score": 0.377,
+    "action": "skip",
+    "reason": "Production milestone is positive but incremental for a major oil producer.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "FMBH",
+    "source": "sec_8k",
+    "headline": "FIRST MID BANCSHARES, INC. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008313/0001171843-26-008313-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine 8-K filing without material details provided.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T17:02:33+00:00",
+    "symbol": "TGS",
+    "source": "alpaca_news",
+    "headline": "TGS Secures Ocean Bottom Node (OBN) Contract in Latin America",
+    "url": "https://www.marinetechnologynews.com/news/lines-seismic-campaign-latin-668468",
+    "score": 0.6086,
+    "action": "buy",
+    "reason": "TGS secured a new ocean bottom node seismic contract in Latin America.",
+    "why_not": "score 0.61 below bar 0.62"
   }
 ]
