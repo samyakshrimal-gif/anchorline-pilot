@@ -1714,7 +1714,7 @@
     "id": "T20261230-KTOS",
     "symbol": "KTOS",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-30",
     "entry_time": "2026-12-30T14:54:12+00:00",
     "qty": 121,
@@ -1745,14 +1745,20 @@
     "entry_order_id": "b4292e38-ad5c-477d-af91-dd9d2e90db02",
     "entry_filled_at": "2026-12-30T14:54:14.984432082Z",
     "cost": 3901.04,
-    "last_price": 32.14,
-    "unrealised_pl": -12.1
+    "last_price": 32.24,
+    "exit_order_id": "c8dc9454-3b5c-4f3e-94aa-c4d1814063bf",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 32.24,
+    "exit_time": "2026-12-30T20:40:53.104628877Z",
+    "pnl": 0.0,
+    "pnl_pct": 0.0,
+    "learned": true
   },
   {
     "id": "T20261230-PG",
     "symbol": "PG",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-30",
     "entry_time": "2026-12-30T16:04:46+00:00",
     "qty": 22,
@@ -1783,14 +1789,20 @@
     "entry_order_id": "889b198f-8c8c-476b-9b02-0735798e3578",
     "entry_filled_at": "2026-12-30T16:04:46.721071359Z",
     "cost": 3845.82,
-    "last_price": 174.07,
-    "unrealised_pl": -16.28
+    "last_price": 173.96,
+    "exit_order_id": "f0d77626-c3c2-4eeb-84ea-c01941aa2857",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 173.94,
+    "exit_time": "2026-12-30T20:40:56.675370229Z",
+    "pnl": -19.14,
+    "pnl_pct": -0.498,
+    "learned": true
   },
   {
     "id": "T20261230-HUT",
     "symbol": "HUT",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "entry_date": "2026-12-30",
     "entry_time": "2026-12-30T19:06:56+00:00",
     "qty": 74,
@@ -1821,7 +1833,13 @@
     "entry_order_id": "726e637a-d75e-49bd-87df-6c619d7ddc0c",
     "entry_filled_at": "2026-12-30T19:06:57.933621771Z",
     "cost": 3937.54,
-    "last_price": 53.255,
-    "unrealised_pl": 3.33
+    "last_price": 53.54,
+    "exit_order_id": "7702ae2e-c4c2-4b55-a4cb-4053ceead9b7",
+    "exit_reason": "planned exit after 1 trading days",
+    "exit_price": 53.4869,
+    "exit_time": "2026-12-30T20:41:06.238502486Z",
+    "pnl": 20.49,
+    "pnl_pct": 0.52,
+    "learned": true
   }
 ]

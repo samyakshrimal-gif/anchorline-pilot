@@ -1,9 +1,9 @@
 {
   "alpaca_news": {
-    "wins": 21.064499999999995,
-    "losses": 21.3465,
-    "trades": 39,
-    "pnl": -148.39,
+    "wins": 21.824499999999997,
+    "losses": 22.595499999999998,
+    "trades": 42,
+    "pnl": -147.04,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -316,9 +316,33 @@
         "pnl_pct": -3.615,
         "trust_before": 0.521,
         "trust_after": 0.497
+      },
+      {
+        "at": "2026-12-30T20:41:06+00:00",
+        "trade_id": "T20261230-KTOS",
+        "symbol": "KTOS",
+        "pnl_pct": 0.0,
+        "trust_before": 0.497,
+        "trust_after": 0.491
+      },
+      {
+        "at": "2026-12-30T20:41:06+00:00",
+        "trade_id": "T20261230-PG",
+        "symbol": "PG",
+        "pnl_pct": -0.498,
+        "trust_before": 0.491,
+        "trust_after": 0.482
+      },
+      {
+        "at": "2026-12-30T20:41:06+00:00",
+        "trade_id": "T20261230-HUT",
+        "symbol": "HUT",
+        "pnl_pct": 0.52,
+        "trust_before": 0.482,
+        "trust_after": 0.491
       }
     ],
-    "trust": 0.497
+    "trust": 0.491
   },
   "sec_8k": {
     "wins": 2.2,
@@ -337,10 +361,10 @@
     "trust": 0.5
   },
   "alpaca_news:product": {
-    "wins": 5.145,
+    "wins": 5.904999999999999,
     "losses": 4.7695,
-    "trades": 6,
-    "pnl": -133.48,
+    "trades": 7,
+    "pnl": -112.99,
     "history": [
       {
         "at": "2026-12-16T16:08:46+00:00",
@@ -389,14 +413,22 @@
         "pnl_pct": 0.434,
         "trust_before": 0.481,
         "trust_after": 0.519
+      },
+      {
+        "at": "2026-12-30T20:41:06+00:00",
+        "trade_id": "T20261230-HUT",
+        "symbol": "HUT",
+        "pnl_pct": 0.52,
+        "trust_before": 0.519,
+        "trust_after": 0.553
       }
     ],
-    "trust": 0.519
+    "trust": 0.553
   },
   "alpaca_news:contract": {
     "wins": 8.9395,
-    "losses": 9.547,
-    "trades": 15,
+    "losses": 10.047,
+    "trades": 16,
     "pnl": 71.24,
     "history": [
       {
@@ -518,15 +550,23 @@
         "pnl_pct": -3.615,
         "trust_before": 0.542,
         "trust_after": 0.484
+      },
+      {
+        "at": "2026-12-30T20:41:06+00:00",
+        "trade_id": "T20261230-KTOS",
+        "symbol": "KTOS",
+        "pnl_pct": 0.0,
+        "trust_before": 0.484,
+        "trust_after": 0.471
       }
     ],
-    "trust": 0.484
+    "trust": 0.471
   },
   "alpaca_news:m&a": {
     "wins": 7.757,
-    "losses": 4.135,
-    "trades": 8,
-    "pnl": 24.48,
+    "losses": 4.8839999999999995,
+    "trades": 9,
+    "pnl": 5.34,
     "history": [
       {
         "at": "2026-12-16T20:41:43+00:00",
@@ -591,9 +631,17 @@
         "pnl_pct": -4.258,
         "trust_before": 0.784,
         "trust_after": 0.652
+      },
+      {
+        "at": "2026-12-30T20:41:06+00:00",
+        "trade_id": "T20261230-PG",
+        "symbol": "PG",
+        "pnl_pct": -0.498,
+        "trust_before": 0.652,
+        "trust_after": 0.614
       }
     ],
-    "trust": 0.652
+    "trust": 0.614
   },
   "alpaca_news:regulatory": {
     "wins": 5.872,
