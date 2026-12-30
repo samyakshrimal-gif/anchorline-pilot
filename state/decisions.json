@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T17:16:59+00:00",
-    "symbol": "LHA",
-    "source": "alpaca_news",
-    "headline": "Lufthansa Systems Expands Partnership with Rocket Software",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423516/0/en/lufthansa-systems-expands-the-use-of-rocket-software-to-streamline-global-airline-operations-and-improve-reliability-in-remote-geographies.html",
-    "score": 0.2621,
-    "action": "skip",
-    "reason": "Routine software partnership expansion, not immediately material.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:16:59+00:00",
     "symbol": "RHM",
     "source": "alpaca_news",
     "headline": "Rheinmetall Secures \u20ac1 Billion Artillery Ammunition Order from Bundeswehr",
@@ -16497,6 +16486,17 @@
     "score": 0.2474,
     "action": "skip",
     "reason": "Price target was lowered by analyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T15:14:40+00:00",
+    "symbol": "AREBW",
+    "source": "sec_8k",
+    "headline": "AMERICAN REBEL HOLDINGS INC 8-K: Entry into a material definitive agreement; Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226058734/0001493152-26-058734-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Filing involves unregistered equity sales and definitive agreements, not a clear positive catalyst.",
     "why_not": "analyst: skip"
   }
 ]
