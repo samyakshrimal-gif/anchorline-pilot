@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-19T09:40:26+00:00",
-    "et": "2026-12-19 04:40",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": false,
-    "equity": 100114.6,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-19T10:09:33+00:00",
     "et": "2026-12-19 05:09",
     "dry_run": false,
@@ -14476,5 +14460,21 @@
     "log": [
       "report sent to ['squad_1@pg27.mesaschool.co']"
     ]
+  },
+  {
+    "at": "2026-12-30T14:00:48+00:00",
+    "et": "2026-12-30 09:00",
+    "dry_run": false,
+    "market_open": false,
+    "trading_day": true,
+    "equity": 99987.36,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
   }
 ]
