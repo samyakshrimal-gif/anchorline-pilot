@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "VTU",
-    "source": "alpaca_news",
-    "headline": "Vertu Motors Acquires Two UK Car Dealerships for \u00a315.6 Million",
-    "url": "https://www.marketscreener.com/news/vertu-motors-buys-two-uk-car-dealerships-for-gbp15-6-million-ce7850ddd98bf420",
-    "score": 0.451,
-    "action": "skip",
-    "reason": "Small acquisition relative to scale; price data missing.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
     "symbol": "CMPS",
     "source": "alpaca_news",
     "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
@@ -16497,6 +16486,17 @@
     "score": 0.3225,
     "action": "skip",
     "reason": "Filing details lack specific financial impact for immediate trading.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T15:43:28+00:00",
+    "symbol": "MAGN",
+    "source": "sec_8k",
+    "headline": "Magnera Corp 8-K: Entry into a material definitive agreement; Departure or appointment of directors or officers; Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard filing details lack immediate positive catalyst.",
     "why_not": "analyst: skip"
   }
 ]
