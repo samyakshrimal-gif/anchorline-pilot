@@ -1,28 +1,6 @@
 [
   {
     "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "HTG",
-    "source": "alpaca_news",
-    "headline": "Hunting PLC Announces Share Buyback Results",
-    "url": "https://www.investegate.co.uk/announcement/rns/hunting--htg/transaction-in-own-shares/9931648",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Routine ongoing share buyback execution.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
-    "symbol": "GBG",
-    "source": "alpaca_news",
-    "headline": "Bank of America Corporation reduces stake in GB Group plc",
-    "url": "https://www.investegate.co.uk/announcement/rns/gb-group--gbg/holding-s-in-company/9928847",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Institutional holder reducing stake is negative.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:35:25+00:00",
     "symbol": "AVON",
     "source": "alpaca_news",
     "headline": "Avon Protection Named as Industry Partner for U.S. Army High-Cut Helmet Modernization",
@@ -16498,5 +16476,27 @@
     "action": "buy",
     "reason": "Huhtam\u00e4ki agreed to acquire Grupo Celulosas Moldeadas, expanding its fiber packaging business.",
     "why_not": "not a tradable listed US stock"
+  },
+  {
+    "at": "2026-12-30T16:14:06+00:00",
+    "symbol": "INRE",
+    "source": "sec_8k",
+    "headline": "Inland Real Estate Income Trust, Inc. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1528985/000119312526514338/0001193125-26-514338-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague 8-K filing without material details.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T16:14:06+00:00",
+    "symbol": "INTC",
+    "source": "alpaca_news",
+    "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+    "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520",
+    "score": 0.2054,
+    "action": "skip",
+    "reason": "Rumor of potential acquisition is speculative.",
+    "why_not": "analyst: skip"
   }
 ]
