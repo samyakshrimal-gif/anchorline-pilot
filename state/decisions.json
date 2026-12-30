@@ -1,93 +1,5 @@
 [
   {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "ALRM",
-    "source": "alpaca_news",
-    "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX Program in Collaboration with EnergyHub",
-    "url": "https://finviz.com/news/434797/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine partnership program launch.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "INTA",
-    "source": "alpaca_news",
-    "headline": "Intapp Expands Capabilities of AI Coworker 'Intapp Celeste'",
-    "url": "https://www.businesswire.com/newsroom/industry/construction-property/reit",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Minor software feature expansion.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "SHAK",
-    "source": "alpaca_news",
-    "headline": "Shake Shack Announces Partnership to Enter Indonesian Market",
-    "url": "https://www.businesswire.com/newsroom/industry/retail/restaurant-bar",
-    "score": 0.6004,
-    "action": "buy",
-    "reason": "Shake Shack partnered to open its first flagship restaurant in Indonesia in 2027, expanding its international footprint.",
-    "why_not": "daily new-trade limit reached"
-  },
-  {
-    "at": "2026-12-17T19:07:13+00:00",
-    "symbol": "CLOV",
-    "source": "alpaca_news",
-    "headline": "Clover Health Subsidiary Counterpart Health Collaborates with b.well Connected Health",
-    "url": "https://www.prnewswire.com/news-releases/leading-healthcare-organizations-connect-to-bwell-expanding-its-national-health-data-network-to-more-than-144-million-lives-302970976.html",
-    "score": 0.5221,
-    "action": "buy",
-    "reason": "Subsidiary partnership with b.well Connected Health enhances interoperability and product offerings.",
-    "why_not": "daily new-trade limit reached"
-  },
-  {
-    "at": "2026-12-17T19:16:50+00:00",
-    "symbol": "RNST",
-    "source": "sec_8k",
-    "headline": "RENASANT CORP 8-K: Departure or appointment of directors or officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/715072/000071507226000095/0000715072-26-000095-index.htm",
-    "score": 0.1925,
-    "action": "skip",
-    "reason": "Routine management or director changes lack immediate material price impact.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:16:50+00:00",
-    "symbol": "ABG",
-    "source": "alpaca_news",
-    "headline": "Judge Orders CDK to Ease Asbury Automotive's Data Migration to Tekion",
-    "url": "https://stockanalysis.com/private/tekion/",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Legal ruling on data migration is administrative rather than a direct catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:16:50+00:00",
-    "symbol": "PTRN",
-    "source": "alpaca_news",
-    "headline": "Pattern China Reports Strong Partner Brand Performance for 2026 Double 11 Festival",
-    "url": "https://www.pattern.com/blog/double-11-china-2026-global-brands",
-    "score": 0.3079,
-    "action": "skip",
-    "reason": "Retrospective festival sales data is likely already factored in.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T19:16:50+00:00",
-    "symbol": "CIFR",
-    "source": "alpaca_news",
-    "headline": "Cipher Digital Announces Key Development Milestones for Texas Data Center Sites",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423643/0/en/cipher-digital-achieves-key-milestones-across-texas-portfolio.html",
-    "score": 0.4379,
-    "action": "skip",
-    "reason": "Move today exceeds 8% threshold, avoiding chase.",
-    "why_not": "analyst: skip"
-  },
-  {
     "at": "2026-12-17T19:16:50+00:00",
     "symbol": "MDU",
     "source": "alpaca_news",
@@ -16498,5 +16410,93 @@
     "action": "buy",
     "reason": "Lifezone Metals entered a binding agreement to sell an 84% stake in its Tembo Nickel project for $831 million, unlocking significant value.",
     "why_not": "price 3.755 below minimum"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "BNP",
+    "source": "alpaca_news",
+    "headline": "BNP Paribas SA Discloses Derivative Dealings in DCC Energy plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5a-ept-ri-dcc-energy-plc-bnp-sa/9948327",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "BNP",
+    "source": "alpaca_news",
+    "headline": "BNP Paribas Launches New Tranche of Enjoy Cash Collect Certificates",
+    "url": "https://www.milanofinanza.it/investimenti-trading/nuova-serie-di-enjoy-cash-collect-da-bnp-202612301714013111",
+    "score": 0.182,
+    "action": "skip",
+    "reason": "Standard product launch, minor impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "SGRO",
+    "source": "alpaca_news",
+    "headline": "Form 8.3 Public Dealing Disclosure by Invesco Ltd. regarding SEGRO plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491671-invesco-ltd-invesco-ltd-form-8-3-segro-plc-public-dealing-disclosure-008.htm",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine shareholding disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "RMV",
+    "source": "alpaca_news",
+    "headline": "Rightmove plc Announces Notification of Major Holdings",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70489675-rightmove-plc-holding-s-in-company-008.htm",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine major holdings disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "IMB",
+    "source": "alpaca_news",
+    "headline": "Dodge & Cox Files Form 8.3 Disclosure for Imperial Brands PLC",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491755-dodge-cox-dodge-cox-form-8-3-imperial-brands-plc-008.htm",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "TATE",
+    "source": "alpaca_news",
+    "headline": "Tate & Lyle PLC: Rule 8 Disclosure of Dealings",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/form-8-3-the-vanguard-group-inc-tate-&-lyle-plc-1036856421",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Routine takeover code disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "OCDO",
+    "source": "alpaca_news",
+    "headline": "Ocado Group plc Announces Admission of New Shares to Trading",
+    "url": "https://www.investegate.co.uk/announcement/rns/ocado-group--ocdo/admission-to-trading/9948647",
+    "score": 0.1824,
+    "action": "skip",
+    "reason": "Minor employee share incentive issuance.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-30T18:09:38+00:00",
+    "symbol": "AAL",
+    "source": "alpaca_news",
+    "headline": "Anglo American Commits $100 Million in Relief Funding Following Los Bronces Mine Spill",
+    "url": "https://www.marketscreener.com/news/anglo-american-to-provide-100-million-in-relief-funding-after-chilean-mine-spill-ce7959d8d08bf026",
+    "score": 0.1778,
+    "action": "skip",
+    "reason": "Negative news involving mine shutdown and spill.",
+    "why_not": "analyst: skip"
   }
 ]
