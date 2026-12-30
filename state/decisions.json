@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-17T17:16:59+00:00",
-    "symbol": "UQA",
-    "source": "alpaca_news",
-    "headline": "UNIQA Insurance Group AG: Director's Dealings by Mag. Kurt Svoboda",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-uniqa-insurance-group-ag-mag-kurt-svoboda-kauf-1036845720",
-    "score": 0.2429,
-    "action": "skip",
-    "reason": "Routine insider purchase, insufficient scale to move stock.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-17T17:16:59+00:00",
     "symbol": "LHA",
     "source": "alpaca_news",
     "headline": "Lufthansa Systems Expands Partnership with Rocket Software",
@@ -16498,5 +16487,16 @@
     "action": "buy",
     "reason": "Quantum X Labs successfully validated its encryption technology on Rigetti's quantum processor.",
     "why_not": "score 0.60 below bar 0.62"
+  },
+  {
+    "at": "2026-12-30T15:04:25+00:00",
+    "symbol": "4013",
+    "source": "alpaca_news",
+    "headline": "Al Rajhi Capital Adjusts Price Target for Dr. Sulaiman Al Habib Medical Services Group",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/dr-sulaiman-al-habib-medical-services-group-company-al-rajhi-capital-gibt-eine-kauf-bewertung-ab-ce7959d8d18af324",
+    "score": 0.2474,
+    "action": "skip",
+    "reason": "Price target was lowered by analyst.",
+    "why_not": "analyst: skip"
   }
 ]
