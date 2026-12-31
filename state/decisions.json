@@ -1,126 +1,5 @@
 [
   {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "ICE",
-    "source": "alpaca_news",
-    "headline": "Intercontinental Exchange Completes Acquisition of MarketAxess",
-    "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/intercontinental-exchange-completes-acquisition-of-marketaxess-creating-a-premier-fixed-income-marketplace-20261217751978r1",
-    "score": 0.2063,
-    "action": "skip",
-    "reason": "Acquisition completion is already priced in.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "BX",
-    "source": "alpaca_news",
-    "headline": "Blackstone Executive Discusses AI Integration in Software Sector",
-    "url": "https://www.moomoo.com/news/post/1008041604/the-software-doomsday-storm-triggered-by-claude-is-far-from",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Executive commentary is not a material event.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "MSFT",
-    "source": "alpaca_news",
-    "headline": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
-    "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Market share report is retrospective and not a new material event.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "AMZN",
-    "source": "alpaca_news",
-    "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
-    "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/",
-    "score": 0.1958,
-    "action": "skip",
-    "reason": "Video game sequel announcement is immaterial to Amazon's overall financial performance.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "HOOD",
-    "source": "alpaca_news",
-    "headline": "Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok",
-    "url": "https://www.techub.news/flash/ce0f6b12-f88a-44f2-9b5c-70ea5121a97f",
-    "score": 0.6183,
-    "action": "buy",
-    "reason": "Robinhood launched a new AI connector feature integrating multiple AI platforms.",
-    "why_not": "score 0.62 below bar 0.62"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "NOK",
-    "source": "alpaca_news",
-    "headline": "Nokia Participates in CENGN Living Lab Smart Building Project",
-    "url": "https://www.einpresswire.com/article/963545281/eight-new-cengn-living-lab-projects-announced-valued-at-4-9-million-for-canadian-startups",
-    "score": 0.5971,
-    "action": "buy",
-    "reason": "Nokia partnered with Morguard for a commercial smart building living lab project.",
-    "why_not": "score 0.60 below bar 0.62"
-  },
-  {
-    "at": "2026-12-18T16:20:38+00:00",
-    "symbol": "PRT",
-    "source": "sec_8k",
-    "headline": "PermRock Royalty Trust 8-K: Results of operations and financial condition",
-    "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
-    "score": 0.1925,
-    "action": "skip",
-    "reason": "Routine earnings filing.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:20:38+00:00",
-    "symbol": "ENBP",
-    "source": "sec_8k",
-    "headline": "ENB Financial Corp 8-K: Departure or appointment of directors or officers",
-    "url": "https://www.sec.gov/Archives/edgar/data/1437479/000117494726001057/0001174947-26-001057-index.htm",
-    "score": 0.1925,
-    "action": "skip",
-    "reason": "Routine management changes.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "MULTI",
-    "source": "alpaca_news",
-    "headline": "Multiconsult and Rejlers Merger Receives Required Clearances",
-    "url": "https://www.marketscreener.com/news/multiconsult-rejlers-merger-set-to-close-in-january-2027-ce7850ddd18df423",
-    "score": 0.2063,
-    "action": "skip",
-    "reason": "Merger closing too far out (January 2027).",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "TRUE.B",
-    "source": "alpaca_news",
-    "headline": "Truecaller Acquires Indian AI Phone Assistant Developer TaskGenie",
-    "url": "https://ch.marketscreener.com/boerse-nachrichten/truecaller-uebernimmt-indischen-entwickler-des-ki-telefonassistenten-taskgenie-ce7850ddd18ef723",
-    "score": 0.2063,
-    "action": "skip",
-    "reason": "Acquisition size and financial impact unclear.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "EMIL.B",
-    "source": "alpaca_news",
-    "headline": "Emilshus Acquires Six Commercial Properties in Sweden",
-    "url": "https://de.marketscreener.com/boerse-nachrichten/emilshus-uebernimmt-sechs-schwedische-gewerbeimmobilien-fuer-276-mio-sek-ce7850ddd08bff2c",
-    "score": 0.2063,
-    "action": "skip",
-    "reason": "Routine property acquisition, minimal short-term price impact.",
-    "why_not": "analyst: skip"
-  },
-  {
     "at": "2026-12-18T16:40:34+00:00",
     "symbol": "ATT",
     "source": "alpaca_news",
@@ -16497,6 +16376,127 @@
     "score": 0.2575,
     "action": "skip",
     "reason": "Generic material agreement filing lacking details and actionable upside catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "KER",
+    "source": "alpaca_news",
+    "headline": "Kering Acquires 20% Stake in Raselli Franco Group",
+    "url": "https://www.milanofinanza.it/news/m-a-da-recordati-a-iveco-operazioni-per-74-miliardi-in-italia-nel-2026-i-big-deal-pesano-il-70-202612301605461658",
+    "score": 0.2584,
+    "action": "skip",
+    "reason": "Minor stake acquisition, unlikely to materially move Kering's share price.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "SPM",
+    "source": "alpaca_news",
+    "headline": "AlphaValue/Baader Europe Downgrades Saipem to Sell",
+    "url": "https://www.marketscreener.com/news/alphavalue-baader-europe-downgrades-saipem-to-sell-ce7959d9db8df525",
+    "score": 0.172,
+    "action": "skip",
+    "reason": "Analyst downgrade (Sell), not eligible for long position.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "BG",
+    "source": "alpaca_news",
+    "headline": "BAWAG Group AG: Director's Dealings Notification",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70497985-pta-dd-bawag-group-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+    "score": 0.1774,
+    "action": "skip",
+    "reason": "Insider share transfer to family foundation, not a market purchase.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "SBS",
+    "source": "alpaca_news",
+    "headline": "SABESP Reports Record Sanitation Investments and Social Tariff Expansion",
+    "url": "https://jornalcomunicacaoativa.com.br/2026/12/investimento-historico-no-saneamento-de-sp-e-acompanhado-por-avancos-sociais-e-tarifa-abaixo-do-que-seria-cobrado-com-a-sabesp-estatal/",
+    "score": 0.237,
+    "action": "skip",
+    "reason": "Routine infrastructure investment update, not a near-term catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "ASSA.B",
+    "source": "alpaca_news",
+    "headline": "ASSA ABLOY Reports Q4 One-Off Costs and Divestment Gain",
+    "url": "https://www.nasdaq.com/articles/assa-abloy-book-sek-500-mln-one-costs-global-technologies-division-q4",
+    "score": 0.237,
+    "action": "skip",
+    "reason": "Mixed one-off costs and divestment gains reported ahead of full results.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "EQT",
+    "source": "alpaca_news",
+    "headline": "EQT Portfolio Company Cerba HealthCare to Change Ownership",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70498345-eqt-portfolio-company-cerba-healthcare-to-change-ownership-008.htm",
+    "score": 0.2584,
+    "action": "skip",
+    "reason": "Vague portfolio company transition announcement lacking financial impact details.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "ELPC",
+    "source": "alpaca_news",
+    "headline": "Copel Implements Satellite Communication for Service Vehicles",
+    "url": "https://www.minutorural.com.br/noticia/22750/copel-instala-comunicacao-via-satelite-em-1-280-veiculos-para-agilizar-atendimento-no-parana",
+    "score": 0.2478,
+    "action": "skip",
+    "reason": "Operational fleet upgrade, immaterial to short-term stock price.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "IWG",
+    "source": "alpaca_news",
+    "headline": "IWG CFO Charlie Steel Sells 19,145 Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/iwg--iwg/director-pdmr-shareholding/9951432",
+    "score": 0.172,
+    "action": "skip",
+    "reason": "Insider selling by CFO.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "PBR.A",
+    "source": "alpaca_news",
+    "headline": "Petrobras Concludes Acquisition of Stake in Jubarte Shared Reservoir",
+    "url": "https://www.bnamericas.com/pt/noticias/petrobras-conclui-a-aquisicao-de-parte-do-ring-fence-de-argonauta-e-amplia-presenca-na-bacia-de-campos",
+    "score": 0.3234,
+    "action": "skip",
+    "reason": "Finalizing acquisition of a small reservoir stake is immaterial for Petrobras.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "RMBI",
+    "source": "sec_8k",
+    "headline": "Richmond Mutual Bancorporation, Inc. 8-K: Material impairments; Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Material impairments reported, negative news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:07:36+00:00",
+    "symbol": "QNME",
+    "source": "sec_8k",
+    "headline": "Quanome Technologies, Inc. 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026134379/0001213900-26-134379-index.htm",
+    "score": 0.2575,
+    "action": "skip",
+    "reason": "Generic 8-K filing lacks substantive details on the event.",
     "why_not": "analyst: skip"
   }
 ]

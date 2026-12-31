@@ -1,23 +1,5 @@
 [
   {
-    "at": "2026-12-21T05:03:08+00:00",
-    "et": "2026-12-21 00:03",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": true,
-    "equity": 100114.6,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": [
-      "1 unrelated or bulk emails skipped (not logged)"
-    ]
-  },
-  {
     "at": "2026-12-21T05:32:17+00:00",
     "et": "2026-12-21 00:32",
     "dry_run": false,
@@ -14866,6 +14848,34 @@
       "failures": 0,
       "prompt_tokens": 0,
       "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-31T17:05:28+00:00",
+    "et": "2026-12-31 12:05",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 9,
+      "sec_8k": 2,
+      "unseen": 11,
+      "window_from": "2026-12-31T16:46:24+00:00"
+    },
+    "news_items": 11,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 99848.73,
+    "ok": true,
+    "llm": {
+      "calls": 7,
+      "failures": 0,
+      "prompt_tokens": 2373,
+      "completion_tokens": 976,
+      "errors": [
+        "gemini-flash-latest: ReadTimeout"
+      ]
     },
     "log": []
   }
