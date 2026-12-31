@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-18T16:50:53+00:00",
-    "symbol": "ADSE",
-    "source": "alpaca_news",
-    "headline": "ADS-TEC Energy Reports Over 300% Growth in Battery Storage Order Intake",
-    "url": "https://www.businesswire.com/newsroom/industry/technology/batteries",
-    "score": 0.6845,
-    "action": "buy",
-    "reason": "ADS-TEC Energy reported over 300% growth in battery storage order intake exceeding EUR 40 million, signaling strong near-term commercial demand.",
-    "why_not": "too illiquid"
-  },
-  {
-    "at": "2026-12-18T16:50:53+00:00",
     "symbol": "E",
     "source": "alpaca_news",
     "headline": "Enilive Acquires OIL! Tank Station Chain from Prax",
@@ -16497,6 +16486,17 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Material agreement filings without specific positive financial terms.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T19:48:34+00:00",
+    "symbol": "INBP",
+    "source": "sec_8k",
+    "headline": "INTEGRATED BIOPHARMA INC 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1016504/000143774926040970/0001437749-26-040970-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Vague filing without specific material catalyst.",
     "why_not": "analyst: skip"
   }
 ]
