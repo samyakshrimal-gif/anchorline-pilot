@@ -1,41 +1,5 @@
 [
   {
-    "at": "2026-12-21T14:53:04+00:00",
-    "et": "2026-12-21 09:53",
-    "dry_run": false,
-    "market_open": true,
-    "trading_day": true,
-    "news_raw": {
-      "alpaca_news": 150,
-      "sec_8k": 74,
-      "unseen": 224,
-      "window_from": "2026-12-20T18:43:17+00:00"
-    },
-    "news_items": 30,
-    "decided_by": "llm",
-    "opened": [
-      "HRMY",
-      "GILD",
-      "PVLA"
-    ],
-    "equity": 100105.53,
-    "ok": true,
-    "llm": {
-      "calls": 21,
-      "failures": 0,
-      "prompt_tokens": 5334,
-      "completion_tokens": 2478,
-      "errors": [
-        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-flash-latest: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are u",
-        "gemini-flash-latest: ReadTimeout"
-      ]
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-21T15:04:16+00:00",
     "et": "2026-12-21 10:04",
     "dry_run": false,
@@ -14983,6 +14947,22 @@
   {
     "at": "2026-12-31T21:11:59+00:00",
     "et": "2026-12-31 16:11",
+    "dry_run": false,
+    "market_open": false,
+    "trading_day": true,
+    "equity": 99848.73,
+    "ok": true,
+    "llm": {
+      "calls": 0,
+      "failures": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-31T21:21:13+00:00",
+    "et": "2026-12-31 16:21",
     "dry_run": false,
     "market_open": false,
     "trading_day": true,
