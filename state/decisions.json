@@ -1,28 +1,6 @@
 [
   {
     "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "LOW",
-    "source": "alpaca_news",
-    "headline": "Hisense Announces Holiday Pricing for Appliances at Lowe's",
-    "url": "https://www.prnewswire.com/news-releases/hisense-makes-holiday-hosting-easier-with-two-lowes-exclusive-kitchen-upgrades-302971702.html",
-    "score": 0.1958,
-    "action": "skip",
-    "reason": "Promotional pricing for specific appliances is immaterial to overall revenue.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "VRT",
-    "source": "alpaca_news",
-    "headline": "Vertiv Expands Partnership with IIT Madras to Promote Digital Manufacturing in Rural India",
-    "url": "https://www.varindia.com/news/vertiv-and-iit-madras-to-train-5-000-students-in-digital-manufacturing-in-kerala",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Corporate social responsibility initiative is immaterial to short-term financial performance.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
     "symbol": "ICE",
     "source": "alpaca_news",
     "headline": "Intercontinental Exchange Completes Acquisition of MarketAxess",
@@ -16497,6 +16475,28 @@
     "score": 0.302,
     "action": "skip",
     "reason": "Legal settlement resolves past disputes but lacks immediate stock-moving catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:46:28+00:00",
+    "symbol": "BCBP",
+    "source": "sec_8k",
+    "headline": "BCB BANCORP INC 8-K: Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1228454/000119312526515956/0001193125-26-515956-index.htm",
+    "score": 0.2575,
+    "action": "skip",
+    "reason": "Administrative bylaws and rights modification filing without clear positive catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:46:28+00:00",
+    "symbol": "HNOI",
+    "source": "sec_8k",
+    "headline": "HNO International, Inc. 8-K: Entry into a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/1342916/000134291626000077/0001342916-26-000077-index.htm",
+    "score": 0.2575,
+    "action": "skip",
+    "reason": "Generic material agreement filing lacking details and actionable upside catalyst.",
     "why_not": "analyst: skip"
   }
 ]
