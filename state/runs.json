@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-21T07:58:19+00:00",
-    "et": "2026-12-21 02:58",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": true,
-    "equity": 100114.6,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-21T08:27:39+00:00",
     "et": "2026-12-21 03:27",
     "dry_run": false,
@@ -14914,6 +14898,31 @@
       "errors": [
         "gemini-flash-latest: daily/minute quota used up"
       ]
+    },
+    "log": []
+  },
+  {
+    "at": "2026-12-31T18:04:46+00:00",
+    "et": "2026-12-31 13:04",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 4,
+      "sec_8k": 1,
+      "unseen": 4,
+      "window_from": "2026-12-31T17:45:43+00:00"
+    },
+    "news_items": 4,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 99848.73,
+    "ok": true,
+    "llm": {
+      "calls": 3,
+      "failures": 0,
+      "prompt_tokens": 925,
+      "completion_tokens": 263
     },
     "log": []
   }

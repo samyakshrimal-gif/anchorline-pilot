@@ -1,50 +1,6 @@
 [
   {
     "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "SNBN",
-    "source": "alpaca_news",
-    "headline": "Swiss Federal Council Reappoints SNB Governing Board",
-    "url": "https://www.finanzen.ch/nachrichten/aktien/schweizerische-nationalbank-aktie-bundesrat-bestatigt-direktorium-fuer-neue-amtsperiode-1036847254",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Routine board reappointments.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "NONG",
-    "source": "alpaca_news",
-    "headline": "SpareBank 1 Nord-Norge acquires own equity certificates for employees",
-    "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Routine equity certificate acquisition for employees.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "SNG",
-    "source": "alpaca_news",
-    "headline": "Analyst Firm MPCM Raises Price Target for Singulus Technologies AG",
-    "url": "https://www.finanzen.at/analyse/singulus-technologies-buy-1125594",
-    "score": 0.392,
-    "action": "skip",
-    "reason": "Analyst price target increase.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "ATO",
-    "source": "alpaca_news",
-    "headline": "Atos Group Appoints Mahesh Chandra as Head of North America",
-    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424437/0/fr/atos-group-nomme-mahesh-chandra-directeur-am%C3%A9rique-du-nord.html",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Routine management changes are not material enough for short-term price movement.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
     "symbol": "DEO",
     "source": "alpaca_news",
     "headline": "Diageo Promotes 'The Cocktail Collection' with New Consumer Research",
@@ -16497,6 +16453,50 @@
     "score": 0.1925,
     "action": "skip",
     "reason": "Standard Reg FD disclosure without specific material financial news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T18:05:01+00:00",
+    "symbol": "BT.A",
+    "source": "alpaca_news",
+    "headline": "BT Group plc Announces Total Voting Rights",
+    "url": "https://www.investegate.co.uk/announcement/rns/bt-group--bt.a/total-voting-rights/9950630",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine voting rights disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T18:05:01+00:00",
+    "symbol": "SBRY",
+    "source": "alpaca_news",
+    "headline": "J Sainsbury plc Enters Partnership with Rezolve AI",
+    "url": "https://www.quantisnow.com/insight/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-6844192",
+    "score": 0.2334,
+    "action": "skip",
+    "reason": "Minor commercial partnership announcement lacking material financial scale.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T18:05:01+00:00",
+    "symbol": "SAN",
+    "source": "alpaca_news",
+    "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
+    "url": "https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/hybrid-election/9951493",
+    "score": 0.1774,
+    "action": "skip",
+    "reason": "Routine debt or hybrid instrument redemption confirmation.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T18:05:01+00:00",
+    "symbol": "OSB",
+    "source": "alpaca_news",
+    "headline": "OSB Group PLC Announces Total Voting Rights",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428898/0/en/osb-group-plc-total-voting-rights.html",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Standard monthly voting rights notification.",
     "why_not": "analyst: skip"
   }
 ]
