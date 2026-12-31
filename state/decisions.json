@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "CVS",
-    "source": "alpaca_news",
-    "headline": "Mizuho Securities Adjusts CVS Health Price Target to $262",
-    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-cvs-health-price-target-to-262-from-256-ce7850d2db8ff227",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target change.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
     "symbol": "PM",
     "source": "alpaca_news",
     "headline": "BofA Securities Adjusts Price Target on Philip Morris International to $218",
@@ -16497,6 +16486,17 @@
     "score": 0.1774,
     "action": "skip",
     "reason": "Routine ETF distribution announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:25:51+00:00",
+    "symbol": "CYN",
+    "source": "sec_8k",
+    "headline": "Cyngn Inc. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1874097/000121390026134360/0001213900-26-134360-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Move today exceeds 8% threshold and filing lacks immediate material growth catalyst.",
     "why_not": "analyst: skip"
   }
 ]
