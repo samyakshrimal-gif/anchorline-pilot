@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "DEO",
-    "source": "alpaca_news",
-    "headline": "Diageo Promotes 'The Cocktail Collection' with New Consumer Research",
-    "url": "https://www.prnewswire.com/news-releases/show-up-not-show-off-what-holiday-guests-really-want-according-to-new-research-302971805.html",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Marketing research is not a material event for stock price.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
     "symbol": "NREST",
     "source": "alpaca_news",
     "headline": "Notice of Extra General Meeting in Nordrest Holding AB",
@@ -16497,6 +16486,17 @@
     "score": 0.1725,
     "action": "skip",
     "reason": "Standard monthly voting rights notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T19:02:00+00:00",
+    "symbol": "ZSTK",
+    "source": "sec_8k",
+    "headline": "ZeroStack Corp. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006718/0001062993-26-006718-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Routine Regulation FD disclosure and financial statements.",
     "why_not": "analyst: skip"
   }
 ]
