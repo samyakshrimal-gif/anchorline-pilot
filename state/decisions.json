@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-18T15:59:49+00:00",
-    "symbol": "SBFG",
-    "source": "sec_8k",
-    "headline": "SB FINANCIAL GROUP, INC. 8-K: Other events",
-    "url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm",
-    "score": 0.1925,
-    "action": "skip",
-    "reason": "Routine 8-K filing without actionable catalyst.",
-    "why_not": "analyst: skip"
-  },
-  {
     "at": "2026-12-18T16:11:07+00:00",
     "symbol": "COP",
     "source": "alpaca_news",
@@ -16498,5 +16487,16 @@
     "action": "buy",
     "reason": "Ondas received German regulatory approval for its Stemme acquisition, clearing a key milestone for the ULTRA drone.",
     "why_not": "score 0.59 below bar 0.62"
+  },
+  {
+    "at": "2026-12-31T15:35:51+00:00",
+    "symbol": "UBS",
+    "source": "alpaca_news",
+    "headline": "UBS Asset Management Files Regulatory Disclosure Regarding DCC Energy Stake",
+    "url": "https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/irish-takeover-panel-dcc-energy-plc/9951380",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine regulatory disclosure about another company's stake, not material to UBS stock price.",
+    "why_not": "analyst: skip"
   }
 ]
