@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-21T02:07:57+00:00",
-    "et": "2026-12-20 21:07",
-    "dry_run": false,
-    "market_open": false,
-    "trading_day": false,
-    "equity": 100114.6,
-    "ok": true,
-    "llm": {
-      "calls": 0,
-      "failures": 0,
-      "prompt_tokens": 0,
-      "completion_tokens": 0
-    },
-    "log": []
-  },
-  {
     "at": "2026-12-21T02:37:11+00:00",
     "et": "2026-12-20 21:37",
     "dry_run": false,
@@ -14813,5 +14797,34 @@
       "completion_tokens": 0
     },
     "log": []
+  },
+  {
+    "at": "2026-12-31T16:03:49+00:00",
+    "et": "2026-12-31 11:03",
+    "dry_run": false,
+    "market_open": true,
+    "trading_day": true,
+    "news_raw": {
+      "alpaca_news": 5,
+      "unseen": 5,
+      "window_from": "2026-12-31T15:44:47+00:00"
+    },
+    "news_items": 5,
+    "decided_by": "llm",
+    "opened": [],
+    "equity": 99848.73,
+    "ok": true,
+    "llm": {
+      "calls": 4,
+      "failures": 0,
+      "prompt_tokens": 1108,
+      "completion_tokens": 435,
+      "errors": [
+        "gemini-flash-latest: ReadTimeout"
+      ]
+    },
+    "log": [
+      "1 unrelated or bulk emails skipped (not logged)"
+    ]
   }
 ]

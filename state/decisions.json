@@ -1,61 +1,6 @@
 [
   {
     "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "COP",
-    "source": "alpaca_news",
-    "headline": "Mizuho Adjusts Price Target on ConocoPhillips to $166",
-    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-conocophillips-to-166-from-149-ce7850d2db8df524",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target changes do not justify a trade.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "TFC",
-    "source": "alpaca_news",
-    "headline": "Truist Securities Adjusts Nike Price Target",
-    "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-nike-to-24-from-29-maintains-sell-rating-ce7850ddd08af22c",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst rating and price target adjustment.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "MO",
-    "source": "alpaca_news",
-    "headline": "BofA Securities Adjusts Price Target on Altria to $88 From $85",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-altria-to-88-from-85-maintains-buy-rating-ce7850d2db89f327",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target change.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "PEP",
-    "source": "alpaca_news",
-    "headline": "BofA Securities Adjusts PepsiCo Price Target to $153",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-pepsico-price-target-to-153-from-145-maintains-neutral-rating-ce7850d2d880f22c",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target change.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
-    "symbol": "MDLZ",
-    "source": "alpaca_news",
-    "headline": "BofA Securities Adjusts Price Target on Mondelez International to $75 From $73",
-    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-mondelez-international-to-75-from-73-maintains-buy-rating-ce7850d2d880f221",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst price target change.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:11:07+00:00",
     "symbol": "CVS",
     "source": "alpaca_news",
     "headline": "Mizuho Securities Adjusts CVS Health Price Target to $262",
@@ -16497,6 +16442,61 @@
     "score": 0.1725,
     "action": "skip",
     "reason": "Routine regulatory disclosure about another company's stake, not material to UBS stock price.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:06:13+00:00",
+    "symbol": "BLK",
+    "source": "alpaca_news",
+    "headline": "BlackRock, Inc. Files Major Holdings Notification for LEG Immobilien SE",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036857600",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine holdings disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:06:13+00:00",
+    "symbol": "SPGI",
+    "source": "alpaca_news",
+    "headline": "S&P Global Energy Publishes 2026 Energy Storage Inverter (PCS) Report",
+    "url": "https://www.prnewswire.com/news-releases/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage-302976910.html",
+    "score": 0.1828,
+    "action": "skip",
+    "reason": "Standard industry report release.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:06:13+00:00",
+    "symbol": "IQMX",
+    "source": "alpaca_news",
+    "headline": "IQM Quantum Computers Plc Transfers Own Shares Following Warrant Exercise",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428834/0/en/transfer-of-iqm-quantum-computers-plc-s-own-shares-during-week-53-2026.html",
+    "score": 0.1774,
+    "action": "skip",
+    "reason": "Minor share transfer from warrant exercise.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:06:13+00:00",
+    "symbol": "BAM",
+    "source": "alpaca_news",
+    "headline": "Brookfield Asset Management Participates in CDK Global Recapitalization",
+    "url": "https://www.businesswire.com/newsroom",
+    "score": 0.2584,
+    "action": "skip",
+    "reason": "Recapitalization of a private entity has small impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T16:06:13+00:00",
+    "symbol": "JPM",
+    "source": "alpaca_news",
+    "headline": "J.P. Morgan Asset Management Announces Final December 2026 Distributions for JPMorgan ETFs",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428888/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-pour-les-fnb-jpmorgan.html",
+    "score": 0.1774,
+    "action": "skip",
+    "reason": "Routine ETF distribution announcement.",
     "why_not": "analyst: skip"
   }
 ]
