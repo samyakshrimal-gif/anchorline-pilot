@@ -1,17 +1,6 @@
 [
   {
     "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "REJL.B",
-    "source": "alpaca_news",
-    "headline": "Rejlers and Multiconsult Proceed with Merger Following Regulatory Approvals",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_c02cac92-3ef4-4800-8557-a556f81d8d4e",
-    "score": 0.4663,
-    "action": "skip",
-    "reason": "Merger approvals received.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
     "symbol": "SNBN",
     "source": "alpaca_news",
     "headline": "Swiss Federal Council Reappoints SNB Governing Board",
@@ -16497,6 +16486,17 @@
     "score": 0.1725,
     "action": "skip",
     "reason": "Routine voting rights update with no material trading impact.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:55:44+00:00",
+    "symbol": "COLB",
+    "source": "sec_8k",
+    "headline": "COLUMBIA BANKING SYSTEM, INC. 8-K: Regulation FD disclosure",
+    "url": "https://www.sec.gov/Archives/edgar/data/887343/000088734326000197/0000887343-26-000197-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Standard Reg FD disclosure without specific material financial news.",
     "why_not": "analyst: skip"
   }
 ]
