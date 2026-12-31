@@ -1,28 +1,6 @@
 [
   {
     "at": "2026-12-18T16:50:53+00:00",
-    "symbol": "DOU",
-    "source": "alpaca_news",
-    "headline": "Douglas AG Reports Recent Director's Dealings",
-    "url": "https://www.finanznachrichten.de/nachrichten-aktien/douglas-ag.htm",
-    "score": 0.262,
-    "action": "skip",
-    "reason": "Routine insider transaction disclosure.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:50:53+00:00",
-    "symbol": "TTE",
-    "source": "alpaca_news",
-    "headline": "Mizuho Downgrades TotalEnergies to Neutral",
-    "url": "https://www.moomoo.com/hans/news/post/1008053257/mizuho-downgrades-totalenergies-to-neutral-from-outperform-price-target-is",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst downgrades are skipped.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:50:53+00:00",
     "symbol": "ADSE",
     "source": "alpaca_news",
     "headline": "ADS-TEC Energy Reports Over 300% Growth in Battery Storage Order Intake",
@@ -16497,6 +16475,28 @@
     "score": 0.172,
     "action": "skip",
     "reason": "Legal setbacks are negative news.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T19:39:16+00:00",
+    "symbol": "CTTH",
+    "source": "sec_8k",
+    "headline": "CTT PHARMACEUTICAL HOLDINGS, INC. 8-K: Entry into a material definitive agreement; Other events",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226007851/0001477932-26-007851-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Generic filing details lack immediate bullish catalyst.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T19:39:16+00:00",
+    "symbol": "CDIX",
+    "source": "sec_8k",
+    "headline": "Cardiff Lexington Corp 8-K: Entry into a material definitive agreement; Termination of a material definitive agreement",
+    "url": "https://www.sec.gov/Archives/edgar/data/811222/000168316826009845/0001683168-26-009845-index.htm",
+    "score": 0.1925,
+    "action": "skip",
+    "reason": "Material agreement filings without specific positive financial terms.",
     "why_not": "analyst: skip"
   }
 ]
