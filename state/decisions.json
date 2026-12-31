@@ -1,138 +1,6 @@
 [
   {
     "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "ATT",
-    "source": "alpaca_news",
-    "headline": "Attendo's Climate Targets Win SBTi Validation",
-    "url": "https://www.marketscreener.com/news/attendo-s-climate-targets-win-sbti-validation-ce7850ddd180f423",
-    "score": 0.1894,
-    "action": "skip",
-    "reason": "ESG target validation rarely drives immediate stock price gains.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "BA.",
-    "source": "alpaca_news",
-    "headline": "UK Government Releases BAE Systems from 1999 Acquisition Undertakings",
-    "url": "https://www.marketscreener.com/news/uk-minister-agrees-to-release-bae-systems-from-undertakings-for-1999-acquisition-ce7850d2db8ff027",
-    "score": 0.1894,
-    "action": "skip",
-    "reason": "Removal of historical 1999 undertakings is not immediately material.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "CRTO",
-    "source": "alpaca_news",
-    "headline": "Wedbush Downgrades Criteo S.A. to Neutral",
-    "url": "https://www.marketscreener.com/news/wedbush-downgrades-criteo-sa-to-neutral-from-outperform-adjusts-price-target-to-27-50-from-21-ce7850d2d98cf523",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Analyst downgrade to neutral.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "ANTIN",
-    "source": "alpaca_news",
-    "headline": "EU Approves Vicinity Energy's Purchase by Antin Infrastructure Partners",
-    "url": "https://www.marketscreener.com/news/eu-approves-vicinity-energy-s-purchase-by-antin-infrastructure-partners-harrison-street-am-kenon-ce7850d2d981f122",
-    "score": 0.1894,
-    "action": "skip",
-    "reason": "Regulatory approval for third-party acquisition.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "ENDUR",
-    "source": "alpaca_news",
-    "headline": "End\u00far Acquires B\u00e4ckstr\u00f6m Anl\u00e4ggning for 620 Million SEK",
-    "url": "https://ch.marketscreener.com/boerse-nachrichten/end-r-uebernimmt-baeckstroem-anlaeggning-fuer-620-mio-sek-ce7850ddd18bff24",
-    "score": 0.2063,
-    "action": "skip",
-    "reason": "Bolt-on acquisition, impact likely priced in or minor.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "FPAR.A",
-    "source": "alpaca_news",
-    "headline": "Fastpartner Divests Healthcare Property in Sollentuna",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F2_cff74fab-9868-4128-8c08-3548fe6332a7",
-    "score": 0.2063,
-    "action": "skip",
-    "reason": "Routine property divestment.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "HEM",
-    "source": "alpaca_news",
-    "headline": "SB1 Markets Initiates Coverage of Hemnet with Sell Recommendation",
-    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_22a81a34-2275-4af9-8d66-8aff51c5acb5",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Sell rating initiation.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "EGTX",
-    "source": "alpaca_news",
-    "headline": "Linc Rejects ANI Pharmaceuticals' Takeover Bid for Egetis Therapeutics",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_1a7b46f7-8603-4839-8a61-781d1b001c55",
-    "score": 0.2063,
-    "action": "skip",
-    "reason": "Takeover bid rejected.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "HAYPP",
-    "source": "alpaca_news",
-    "headline": "Board member of Haypp Group resigns at own request",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_f1ce8023-17e8-4ccd-97ff-5959961275e8",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Board member resignation.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "SOAG",
-    "source": "alpaca_news",
-    "headline": "SpareBank 1 \u00d8stfold Akershus Announces Mandatory Notification of Trade",
-    "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
-    "score": 0.197,
-    "action": "skip",
-    "reason": "Routine regulatory share trade notification.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "AIR",
-    "source": "alpaca_news",
-    "headline": "VietJet Resumes Aircraft Deliveries from Airbus and Boeing Following Settlement",
-    "url": "https://www.moomoo.com/hans/news/post/1008029344/market-chatter-boeing-airbus-aircraft-deliveries-to-vietjet-set-to",
-    "score": 0.3371,
-    "action": "skip",
-    "reason": "Normal course business resumption.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
-    "symbol": "AIR",
-    "source": "alpaca_news",
-    "headline": "Airbus Delivers First of Two A350-900 Aircraft to Aircalin",
-    "url": "https://www.marketscreener.com/news/airbus-delivers-first-of-two-a350-900-aircraft-to-new-caledonia-s-aircalin-ce7850d2db8ef32d",
-    "score": 0.2608,
-    "action": "skip",
-    "reason": "Standard aircraft delivery.",
-    "why_not": "analyst: skip"
-  },
-  {
-    "at": "2026-12-18T16:40:34+00:00",
     "symbol": "REJL.B",
     "source": "alpaca_news",
     "headline": "Rejlers and Multiconsult Proceed with Merger Following Regulatory Approvals",
@@ -16497,6 +16365,138 @@
     "score": 0.2575,
     "action": "skip",
     "reason": "Generic 8-K filing lacks substantive details on the event.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "RFX",
+    "source": "alpaca_news",
+    "headline": "Ramsdens Holdings PLC Announces Dividend",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
+    "score": 0.1774,
+    "action": "skip",
+    "reason": "Routine dividend announcement.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "CVSG",
+    "source": "alpaca_news",
+    "headline": "CVS Group plc: Admission of New Ordinary Shares",
+    "url": "https://www.investegate.co.uk/announcement/rns/cvs-group--cvsg/admission-of-further-securities-to-trading/9949686",
+    "score": 0.172,
+    "action": "skip",
+    "reason": "Routine employee share scheme admission.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "PAY",
+    "source": "alpaca_news",
+    "headline": "PayPoint plc Receives Notification of Major Holding",
+    "url": "https://www.globenewswire.com/news-release/2026/12/30/3428453/0/en/holding-s-in-shares.html",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Standard major holding notification.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "JDW",
+    "source": "alpaca_news",
+    "headline": "J D Wetherspoon Issues Corrected PDMR Dealing Notice",
+    "url": "https://www.investegate.co.uk/announcement/rns/wetherspoon-j-d---jdw/director-pdmr-shareholding-replacement/9949302",
+    "score": 0.172,
+    "action": "skip",
+    "reason": "Administrative correction to insider dealing notice.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "IRES",
+    "source": "alpaca_news",
+    "headline": "BlackRock Discloses 4.87% Interest in Irish Residential Properties REIT plc",
+    "url": "https://www.investegate.co.uk/announcement/rns/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/form-8-3-irish-residential-properties-reit-plc/9951413",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine institutional stake disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "IRES",
+    "source": "alpaca_news",
+    "headline": "Millennium Group Management Discloses 9.01% Holding in Irish Residential Properties REIT plc",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70498559-holding-s-in-company-015.htm",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine institutional stake disclosure.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "HFD",
+    "source": "alpaca_news",
+    "headline": "Halfords Group plc: Total Voting Rights",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70497587-halfords-group-plc-total-voting-rights-015.htm",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine total voting rights update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "MTRO",
+    "source": "alpaca_news",
+    "headline": "Metro Bank Provides \u00a375 Million Revolving Credit Facility to Syncona",
+    "url": "https://www.investegate.co.uk/announcement/rns/syncona-limited-npv--sync/debt-facility/9949538",
+    "score": 0.2984,
+    "action": "skip",
+    "reason": "Credit facility provision is standard banking business, lacks immediate catalysts.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "PAG",
+    "source": "alpaca_news",
+    "headline": "Paragon Banking Group PLC Announces Total Voting Rights",
+    "url": "https://www.investegate.co.uk/announcement/rns/paragon-banking-group--pag/total-voting-rights/9951328",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine total voting rights update.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "RZLV",
+    "source": "alpaca_news",
+    "headline": "Rezolve AI Announces Preliminary 2026 Financial Results and Strategic Growth Outlook",
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+    "score": 0.367,
+    "action": "skip",
+    "reason": "Preliminary results and forward projections lack audited final figures.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "CLIG",
+    "source": "alpaca_news",
+    "headline": "Director Transaction Notification for City of London Investment Group PLC",
+    "url": "https://www.investegate.co.uk/announcement/rns/city-of-london-investment-group--clig/director-pdmr-shareholding/9949404",
+    "score": 0.172,
+    "action": "skip",
+    "reason": "Insider selling is negative news and this system is long-only.",
+    "why_not": "analyst: skip"
+  },
+  {
+    "at": "2026-12-31T17:37:05+00:00",
+    "symbol": "PRV",
+    "source": "alpaca_news",
+    "headline": "Porvair plc Announces Total Voting Rights",
+    "url": "https://www.investegate.co.uk/announcement/rns/porvair--prv/total-voting-rights/9951329",
+    "score": 0.1725,
+    "action": "skip",
+    "reason": "Routine voting rights update with no material trading impact.",
     "why_not": "analyst: skip"
   }
 ]
